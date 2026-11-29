@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T19:11:44",
+  "updated": "2026-11-29T19:36:49",
   "tech": [
     {
       "tag": "AI",
@@ -26,87 +26,87 @@
   "economy": [
     {
       "tag": "Economy",
+      "title": "What's behind the recent stock market swings, and what's coming next?",
+      "summary": "NPR's Emily Feng speaks with Joseph Adinolfi of Marketwatch about the recent ups and downs in the stock market and what could be ahead for investors.",
+      "source": "",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6054115/whats-behind-the-recent-stock-market-swings-and-whats-coming-next"
+    },
+    {
+      "tag": "Economy",
+      "title": "Why the US government is increasingly acquiring stakes in private companies",
+      "summary": "NPR's Emily Feng talks with Scott Lincicome of the Cato Institute about the US government's growing number of deals to acquire ownership stakes in private companies.",
+      "source": "",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6054064/why-the-us-government-is-increasingly-acquiring-stakes-in-private-companies"
+    },
+    {
+      "tag": "Economy",
       "title": "Can luxury save Macy's?",
       "summary": "This week's celebration of Macy's 100th Thanksgiving parade finds the department store at a turning point. After years of losing sales, the retailer is reimagining itself — as a higher-end destination.",
       "source": "",
       "link": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury"
-    },
-    {
-      "tag": "Economy",
-      "title": "Record spending expected on Black Friday",
-      "summary": "Americans are expected to spend more money on Black Friday than any other day this year. How is inflation and the current economic situation affecting that?",
-      "source": "",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6047460/record-spending-expected-on-black-friday"
-    },
-    {
-      "tag": "Economy",
-      "title": "Why Americans are still Black Friday shopping despite strained wallets",
-      "summary": "NPR's A Martinez asks Georgia Tech Professor Chris Gaffney why Americans continue to spend during the holidays, despite trouble spots in the economy.",
-      "source": "",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6054846/why-americans-are-still-black-friday-shopping-despite-strained-wallets"
     }
   ],
   "science": [
     {
       "tag": "Science",
-      "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
-      "summary": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially mimic some of the benefits of eating less and help people stay healthier for longer.",
+      "title": "LSD and psilocybin leave surprisingly different marks on the brain",
+      "summary": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, discovering that each drug produced a unique pattern of brain activity, with…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm"
     },
     {
       "tag": "Science",
-      "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
-      "summary": "The world’s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador’s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching rates. The discovery offers a rare glimmer of hope for a critically endangered…",
+      "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+      "summary": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
     },
     {
       "tag": "Science",
-      "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
-      "summary": "Astronomers have discovered an extraordinarily primitive galaxy from 13 billion years ago that may carry the chemical fingerprints of the universe’s first stars. The discovery could solve a decades-old mystery surrounding ancient galaxies near the Milky Way and reveal how the building blocks of…",
+      "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+      "summary": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the evolution of human memory, social relationships, and our sense of identity.",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm"
     }
   ],
   "politics": {
     "national": [
       {
         "tag": "National",
-        "title": "Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list",
-        "summary": "We look at President Trump's messaging over Thanksgiving, as well as what Congress can get done before the holidays.",
+        "title": "Politics chat: Is a new era of bipartisanship dawning in Congress?",
+        "summary": "Nvidia's CEO Jensen Huang faces tough questions from lawmakers this week. And will some Republicans back Democrats who want to blunt President Trump's tariffs?",
         "source": "",
-        "link": "https://www.npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list"
+        "link": "https://www.npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress"
       },
       {
         "tag": "National",
-        "title": "New wave of Democratic attorneys general may reshape the justice system",
-        "summary": "The Democratic victories could have major effects for what alleged crimes are investigated, lawsuits filed and court cases heard across the U.S.",
+        "title": "5 ways states could expand voting access after Democrats' election gains",
+        "summary": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country.",
         "source": "",
-        "link": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas"
+        "link": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats"
       },
       {
         "tag": "National",
-        "title": "With Abbott out, what does the future look like for data centers in Texas?",
-        "summary": "Texas has been one of the most welcoming states for data centers, but that might change with a new governor coming in.",
+        "title": "Spaniards vote in contentious election that could see far-right gains",
+        "summary": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
         "source": "",
-        "link": "https://www.npr.org/2026/11/27/nx-s1-6048749/with-abbott-out-what-does-the-future-look-like-for-data-centers-in-texas"
+        "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "Gina Hinojosa | Texas Governor, Political Beliefs, Family, Education, & Biography - Britannica",
+        "title": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics - The New York Times",
         "summary": "",
-        "source": "Britannica",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwQjI5ZEFRQzVMV2VnMUl1XzVOdC1VSVVjWDJuWE5FUVFwYXZXUTE3M1JhSjF1bmJVMkVtTVhYQW5mZHJhZkVLYVFKbXNtb0toSzVmb2xqbU1aQ25UUjRz?oc=5"
+        "source": "The New York Times",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOekFDSnU2Z0Q5UnVwdEJrc0lNanN2YUJWR01PdE9PUmc2Q1JTS2xMbThCYXdJbDNxZ3VKdGFJVTk0dFdrN3VKN094VlhqZ3FTM0JlRk9yQ3VRbHZWbE5UNjJwbEw1LVUtaUlqblRRTllIOHl6dm43U3JrbmJ6WVNEZWEzNjZpYzdQa3VjclRmMW1TNUk?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "Small Business Saturday offers chance to shop at local North Texas stores - CBS News",
+        "title": "GOP governors invite Texans to move to their states to flee blue wave - The Washington Post",
         "summary": "",
-        "source": "CBS News",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWnhpZ2o5MURVNGdOWmFPeDlGSVM3akM3Vl9VMXk5dW41QUNXa25IZWZZMkhSVjJSODBTdi1Sb01oT3VWdDljNXc2cUdnUDdsamZoUnRrYTVsWHg2ZVp3S3RGcUFKZDdYcWV6WlBzb1FzR0VPV2xENnc0WVExWldLdUFmVHJ1ZDNDQk9OTzNRLWdxZ05HdmtkS0x0azhsSzNjcVdPOG1WcXlNOG1TSVVr?oc=5"
+        "source": "The Washington Post",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRUJCZzZfS3RMUkJJZlhkeUptbEhtaXp2Qmtuc3hsTFptSHRPZkpLZ0ZlclYyZXZ1WnNVMXlCLU9fU0tjY2JHUW9HWjQ5ay1ibFg2Z0hoOGVmNTByRnhiSERNbThNeEFUWHYzdEwtcTZQU3p5ZXRhZjg5dEp0aWJoY0t1QkRCWGZOaXZRaldxY1VsaGJhdmUwRXNlT21FWUh6b29VcVNTc19VeFZvTF9hWW1n?oc=5"
       }
     ]
   },
@@ -128,6 +128,13 @@
     "items": [
       {
         "tag": "Tracking",
+        "title": "Facing rising threats, Hindus update temple security with the help of synagogues - Religion News Service",
+        "summary": "",
+        "source": "Religion News Service",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSm5Pb3lNWUdodEhiTGMybm9Kc0w2aGpDVzUxeGZEcnR1SDlERVdPZE1xMEJDUG1OTWhCTEx5T0liMDJWb2o4dS1DYkw1aHZsNVR2VE1hUzk3eHlCejkxTXNwNnptcHhSTEpiNEdyX0VJQTE3MUNPcl9vTlN5OF9maVpTaXdTNnVYb1NWaHVqRXlSSnB4TkxGRHNHUlVIWGJSd3EwemNIQnBJc281M2lSU1NQSTNvcHc?oc=5"
+      },
+      {
+        "tag": "Tracking",
         "title": "India Accuses US Religious Freedom Commission of Bias, Cites Silence on Anti-Indian Hate Crimes - INDIA New England News",
         "summary": "",
         "source": "INDIA New England News",
@@ -135,38 +142,31 @@
       },
       {
         "tag": "Tracking",
-        "title": "Anti-Indian racism on the rise in Kingston, study finds - Kingston Whig-Standard",
+        "title": "Indian-American-elect Amish Shah targets tariffs, anti-Indian hate - DD News",
         "summary": "",
-        "source": "Kingston Whig-Standard",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVUtmV3JmUEdqV0d4WEZjZm9EVGI5RkNJQjFfT2hqaVNKX2otYUVrNFdHb0ZFWDRGMmQ2c0JQYTBsTGFYZ3NyQzFEUXg4ZzZSSHhQRm9iTWxGVlUzaTJNcEluMXl0WHZEWVNIY1hmUGhqQ1NrWFJGeF81ZWZ2bXFsWTA0NDFHSjROMFpuS3pTUUpUdjVhUDJZT251LVMzU0ZIcEs3SzVFMGZOaWpEUWlR?oc=5"
-      },
-      {
-        "tag": "Tracking",
-        "title": "US lawmaker Grace Meng warns of rising anti-South Asian hate after India is called a 'hell hole' - India Weekly",
-        "summary": "",
-        "source": "India Weekly",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdnQ4NUxrdF92ZnBmMmZxdl81bmJRdzh3NUl6SnBYSzNTckJ2NVJTOFk0bXJfbXk1UWh0bE9BRFN4WkRyaXRkU2FLUU9lUDU1RUhaUEU3ZTZfX0hDalo1VlpyMm8zT0planRjVkxUWlhKZHNyVElpWEx0Yl9LNWtGN0xGM3E4YnE5eXdpallPRmExczZKRUFZSkpGTTB1SjQ3V0hxWEVhN0VhQmZ3OGpfWDB2TFF4LVRmMVVlcnB5bm4?oc=5"
+        "source": "DD News",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSTg0cE42SDRIaDVvQmJZelBqaXpRVVcyTmRqQ0FjTlZOekk2UWdEeTFkNWFlOGlINl9BcmdtSnJPeGRhYTYweHZkMFpnNm5RWEtjdWV6eGt3TktoUi15MW90eHpfbGVXc2JVOEw1VWxfWUNmeHBtNVlEWndYenpyUlNjcGprZDNQU3BSaEZqeG1BSWJrNEE?oc=5"
       }
     ]
   },
   "sports": {
     "mavericks": {
-      "headline": "3 Overreactions as Mavs Rally From Down 21 to Beat Suns, Land NBA Cup's Top Seed - Sports Illustrated",
+      "headline": "Could Tyler Herro Be the Missing Piece for the Dallas Mavericks? - Sports Illustrated",
       "summary": "",
       "source": "Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWWZCeTZFX0J6Zk1Sb3R1NEVmNDVDZXBkekczT1VRZ1VtQl9VRHFHajI1ZGR3VExhY3hzdFZkTjJndXBSbThiQ2U2NnZkWVNmdEl1UERXZjJxa19idVJJelMxdS1fSHVaMWZvQzB2eWJJMUFBdnVxSjd1N3ZFenNpSnJlMy1YT0ltUGswS01KWEV5Mzh4cVdwVnA5ZTZlWWxSRXdmeDZNZ1hsWFdYZ3BNbmVDQWVIck0xeS01ZVV5ZkRZNFk?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX1B4SGtXYmQ4RWxLMGh6UjZacUVXWWJkbXdBaGVFSTZnZHp4RVpRZURaSlM4RVNFOHFQaEM0YzJZZmxHQmd2U3Y1STlGQmFqemF2ZUtkSV93ZWlHQzZqc3NJMmRTeTlObmdjXzhkTlBOR1N4YWJ6MUNOLTA4UTJuVTlfbThGdXk3?oc=5"
     },
     "cowboys": {
-      "headline": "4 Cowboys Offseason Additions Who Don't Need to Return in 2027 - Sports Illustrated",
+      "headline": "They Call Him Bazooka Joe—and He Just Blew Up the Dallas Cowboys’ Season - WSJ",
       "summary": "",
-      "source": "Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLWtaU0ZDak9hYURZVzZLNy12ZEgzcWdqblNKVWlRa1VLYlFrSlI1WkdmcnBoVW42VGZ2MlhzTXd6Z2JzbDJwT1ppUWNYbm9qanh5TXZJNmlzN2tRTU05Wl9PNWR0VTJFcWI2UVluTG1rNXhZdzlZRWZuSkZkdERxZVQ2ZS1MVGJUNWJabmphSklHNXVpVmFmd053?oc=5"
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zUEdoOE5EWXh4WDhuX1AwZ2N4ZWNDSTJ3QjJpckNWdnFNUURGY3RaZjNlc1d3Tl9PYzI2T0tIWHpVb0FsMjB5QmpwaWw2TUtxOFUtZm1NZjFPaFU1M1N2N2JLdVFtWnNQSW9ScnNQbDctRGtkY2plUVZn?oc=5"
     },
     "longhorns": {
-      "headline": "Arch Manning, Texas Longhorns' report card mixed in win over Texas A&M - Austin American-Statesman",
+      "headline": "3 Things You Didn't See on TV in Texas Longhorns' Win Over Texas A&M - Sports Illustrated",
       "summary": "",
-      "source": "Austin American-Statesman",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUkszODR6cWtpb0pGRU8tR2pkRi10Y0h4X1pyRTVtajQ1eFdFT2toZ3lxdHpRWC1KN2ZvdTR1S1RKYmFZNnNZMXozU2EwdWpuNWJCS1VHdEZfTmk1Q3FXbEFYZWEzWnFoSHR0R2JtX0pVWnBQQVdhUlA1bkhjSkFrZURBZndMTHZoOENsVlNGUDZZN0F3NExibmEtNDlOdG5jT0NsSktmOHBKdUdRT0lV?oc=5"
+      "source": "Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbzZRTG56ZmVBX0YyZTdOSGhkUUlHNG4zemMyX2REN0RINUdsME5wbzNYMWNycWpLMEtGVUpRRWlpRVVuWWp5SVpWTjNWRWhKclo0WUVCMVoyRERwcDA4NnkyS01YcFVjYmQ2M2NhM1NMUlZQN2ZrNUxDRUxRNWZWN002RVdna3NETHRXVHUzcElVc1NXZXhwYkh3b09peGlGMU1HeGRRNGNadGs?oc=5"
     }
   }
 }
