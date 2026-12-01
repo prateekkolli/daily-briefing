@@ -1,96 +1,96 @@
 {
-  "updated": "2026-11-29T19:36:49",
+  "updated": "2026-12-01T00:28:26",
   "tech": [
     {
       "tag": "AI",
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+      "title": "A mystery cybersecurity paper is sowing panic in the AI world",
+      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research,…",
       "source": "",
-      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
     },
     {
       "tag": "AI",
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI…",
       "source": "",
-      "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
     },
     {
       "tag": "AI",
-      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-      "summary": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more…",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering…",
       "source": "",
-      "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
     }
   ],
   "economy": [
+    {
+      "tag": "Economy",
+      "title": "Holiday season spending expected to break records",
+      "summary": "Thanksgiving weekend shopping data shows that the holiday season is on track to break spending records.",
+      "source": "",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6057153/holiday-season-spending-expected-to-break-records"
+    },
+    {
+      "tag": "Economy",
+      "title": "What Black Friday spending surge says about the state of the U.S. economy",
+      "summary": "NPR's Steve Inskeep speaks with David Wessel of the Brookings Institution about what early holiday shopping data say about consumer sentiment and the health of the economy.",
+      "source": "",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6055662/what-black-friday-spending-surge-says-about-the-state-of-the-u-s-economy"
+    },
     {
       "tag": "Economy",
       "title": "What's behind the recent stock market swings, and what's coming next?",
       "summary": "NPR's Emily Feng speaks with Joseph Adinolfi of Marketwatch about the recent ups and downs in the stock market and what could be ahead for investors.",
       "source": "",
       "link": "https://www.npr.org/2026/11/29/nx-s1-6054115/whats-behind-the-recent-stock-market-swings-and-whats-coming-next"
-    },
-    {
-      "tag": "Economy",
-      "title": "Why the US government is increasingly acquiring stakes in private companies",
-      "summary": "NPR's Emily Feng talks with Scott Lincicome of the Cato Institute about the US government's growing number of deals to acquire ownership stakes in private companies.",
-      "source": "",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6054064/why-the-us-government-is-increasingly-acquiring-stakes-in-private-companies"
-    },
-    {
-      "tag": "Economy",
-      "title": "Can luxury save Macy's?",
-      "summary": "This week's celebration of Macy's 100th Thanksgiving parade finds the department store at a turning point. After years of losing sales, the retailer is reimagining itself — as a higher-end destination.",
-      "source": "",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury"
     }
   ],
   "science": [
+    {
+      "tag": "Science",
+      "title": "600 years of collective happiness research points to one surprisingly simple secret",
+      "summary": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through meaningful activities, gratitude, generosity, and…",
+      "source": "",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm"
+    },
+    {
+      "tag": "Science",
+      "title": "This bullet-stopping metal foam could make cars dramatically safer",
+      "summary": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energy more effectively without adding weight and could also help protect electric vehicle batteries…",
+      "source": "",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm"
+    },
     {
       "tag": "Science",
       "title": "LSD and psilocybin leave surprisingly different marks on the brain",
       "summary": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, discovering that each drug produced a unique pattern of brain activity, with…",
       "source": "",
       "link": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm"
-    },
-    {
-      "tag": "Science",
-      "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
-      "summary": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic…",
-      "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
-    },
-    {
-      "tag": "Science",
-      "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
-      "summary": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the evolution of human memory, social relationships, and our sense of identity.",
-      "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm"
     }
   ],
   "politics": {
     "national": [
       {
         "tag": "National",
-        "title": "Politics chat: Is a new era of bipartisanship dawning in Congress?",
-        "summary": "Nvidia's CEO Jensen Huang faces tough questions from lawmakers this week. And will some Republicans back Democrats who want to blunt President Trump's tariffs?",
+        "title": "The future of abortion policy in Texas",
+        "summary": "Democrats in Texas won races for governor, attorney general and a U.S. Senator. But without control of the state Senate, lifting the abortion ban is unlikely. But there could be some other changes.",
         "source": "",
-        "link": "https://www.npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress"
+        "link": "https://www.npr.org/2026/11/30/nx-s1-6039271/the-future-of-abortion-policy-in-texas"
       },
       {
         "tag": "National",
-        "title": "5 ways states could expand voting access after Democrats' election gains",
-        "summary": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country.",
+        "title": "These identical twins are making history, with one replacing the other in Congress",
+        "summary": "In January, Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother, Republican Rep. Troy Nehls.",
         "source": "",
-        "link": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats"
+        "link": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins"
       },
       {
         "tag": "National",
-        "title": "Spaniards vote in contentious election that could see far-right gains",
-        "summary": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
+        "title": "Anthropic has found a theoretical way to crack advanced encryption",
+        "summary": "Experts say the attack poses no immediate risk to the public, and may never be truly useable.",
         "source": "",
-        "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
+        "link": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
       }
     ],
     "texas": [
@@ -103,10 +103,10 @@
       },
       {
         "tag": "Texas",
-        "title": "GOP governors invite Texans to move to their states to flee blue wave - The Washington Post",
+        "title": "These identical twins are making history, with one replacing the other in Congress - Houston Public Media",
         "summary": "",
-        "source": "The Washington Post",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRUJCZzZfS3RMUkJJZlhkeUptbEhtaXp2Qmtuc3hsTFptSHRPZkpLZ0ZlclYyZXZ1WnNVMXlCLU9fU0tjY2JHUW9HWjQ5ay1ibFg2Z0hoOGVmNTByRnhiSERNbThNeEFUWHYzdEwtcTZQU3p5ZXRhZjg5dEp0aWJoY0t1QkRCWGZOaXZRaldxY1VsaGJhdmUwRXNlT21FWUh6b29VcVNTc19VeFZvTF9hWW1n?oc=5"
+        "source": "Houston Public Media",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaVZWZUotbFJaUjY1RzZGdU9lek5pa3RQakdENE5mR0dscFpxeWFWXzZGTkhVMm1nSkJNdEFJREJOYko5dlN6MG96RlhlOFlsekoxUUFzS0FvekZPUzBIT2w4MHd3SENmS0xnTmJvN2pkOG5OeG9NekQxaWJJN1l2ckhYQnlCcmhsVTloN1dFRE8ySDVpWWJMc1pjbXktNUZRWmdzUEFZZkc5ZDhGamtDZmw3ekVfRXZNbDFTVGRKT0ZtTkx1S1lZd1FlYTFIRjN0VmNNTEctM29kY1BIYXVGejNiRTlfLXRBalBzZ3JRZ9IB9wFBVV95cUxQTkh0TmNTenhYckpta2JhWlNQaDRfNENiZEpHaFotZlc0UEdfaTl3b2JzYjJGSHRrQlBFOHFiMlhrdHBGZERWbnN1UDVvejl5OGNyejhpaW84clA2VU5VWXAtS09YRDloMV9zUmZZeF9CQ3cxTkF5T0dnSVpNSmlMT2RBSE9Ld1VJTDF6QzJya2JLOVhKR0VudVd6cTd1d2FxelhIWE1YLWUyaU8xWEFtVlk1TW82MnZpSmxJUWRQa0lmeHRQTzlfWjRPVlJXMXNaRmVUdmpENkIwNXdBQ0k4OUM2SFU1MEZvOHI5SjhlR0NCX2J3bkxN?oc=5"
       }
     ]
   },
@@ -128,13 +128,6 @@
     "items": [
       {
         "tag": "Tracking",
-        "title": "Facing rising threats, Hindus update temple security with the help of synagogues - Religion News Service",
-        "summary": "",
-        "source": "Religion News Service",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSm5Pb3lNWUdodEhiTGMybm9Kc0w2aGpDVzUxeGZEcnR1SDlERVdPZE1xMEJDUG1OTWhCTEx5T0liMDJWb2o4dS1DYkw1aHZsNVR2VE1hUzk3eHlCejkxTXNwNnptcHhSTEpiNEdyX0VJQTE3MUNPcl9vTlN5OF9maVpTaXdTNnVYb1NWaHVqRXlSSnB4TkxGRHNHUlVIWGJSd3EwemNIQnBJc281M2lSU1NQSTNvcHc?oc=5"
-      },
-      {
-        "tag": "Tracking",
         "title": "India Accuses US Religious Freedom Commission of Bias, Cites Silence on Anti-Indian Hate Crimes - INDIA New England News",
         "summary": "",
         "source": "INDIA New England News",
@@ -142,31 +135,38 @@
       },
       {
         "tag": "Tracking",
-        "title": "Indian-American-elect Amish Shah targets tariffs, anti-Indian hate - DD News",
+        "title": "Anti-Indian racism on the rise in Kingston, study finds - Kingston Whig-Standard",
         "summary": "",
-        "source": "DD News",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSTg0cE42SDRIaDVvQmJZelBqaXpRVVcyTmRqQ0FjTlZOekk2UWdEeTFkNWFlOGlINl9BcmdtSnJPeGRhYTYweHZkMFpnNm5RWEtjdWV6eGt3TktoUi15MW90eHpfbGVXc2JVOEw1VWxfWUNmeHBtNVlEWndYenpyUlNjcGprZDNQU3BSaEZqeG1BSWJrNEE?oc=5"
+        "source": "Kingston Whig-Standard",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVUtmV3JmUEdqV0d4WEZjZm9EVGI5RkNJQjFfT2hqaVNKX2otYUVrNFdHb0ZFWDRGMmQ2c0JQYTBsTGFYZ3NyQzFEUXg4ZzZSSHhQRm9iTWxGVlUzaTJNcEluMXl0WHZEWVNIY1hmUGhqQ1NrWFJGeF81ZWZ2bXFsWTA0NDFHSjROMFpuS3pTUUpUdjVhUDJZT251LVMzU0ZIcEs3SzVFMGZOaWpEUWlR?oc=5"
+      },
+      {
+        "tag": "Tracking",
+        "title": "Commentary: MAGA melts down over Indians, again - Los Angeles Times",
+        "summary": "",
+        "source": "Los Angeles Times",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVUQ5QndrTHQ5ZU5uZHE0MDh5YzZFaDJsOXVmLTluSERTeGFBbU9pX2VVczRfaTZBQ24weThLNTNaWmRuMGdEQ2VSOFlyR0F0SENKMUxsQ3VJV2NyTm9RZDM4RGd5QkpzOUVJYWNfZ3UyNm0xd3ZaYjlPb3hmdU5zeklUU1NvX3RzUFFSVGEyZ1hpRWQ3cTl2cjJUMHo1bWZPclU0bnZwNXdnd2RIZGhfSlBlNA?oc=5"
       }
     ]
   },
   "sports": {
     "mavericks": {
-      "headline": "Could Tyler Herro Be the Missing Piece for the Dallas Mavericks? - Sports Illustrated",
+      "headline": "Boston Celtics vs Dallas Mavericks Nov 30, 2026 Game Summary - NBA.com",
       "summary": "",
-      "source": "Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX1B4SGtXYmQ4RWxLMGh6UjZacUVXWWJkbXdBaGVFSTZnZHp4RVpRZURaSlM4RVNFOHFQaEM0YzJZZmxHQmd2U3Y1STlGQmFqemF2ZUtkSV93ZWlHQzZqc3NJMmRTeTlObmdjXzhkTlBOR1N4YWJ6MUNOLTA4UTJuVTlfbThGdXk3?oc=5"
+      "source": "NBA.com",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CclpMN1pYa0w4aER5T2pmVlItcUdBR1dxVTg4d1BCSk1lNmd0Vlo4Rm5sellUS0gxUC1OdmVjYXNLczJ4dlJESEVLaVc2SHNudjltYzRYUFo5QQ?oc=5"
     },
     "cowboys": {
-      "headline": "They Call Him Bazooka Joe—and He Just Blew Up the Dallas Cowboys’ Season - WSJ",
+      "headline": "TJ Bass to miss time, Cowboys OL options explained - Dallas Cowboys | Official Site of the Dallas Cowboys",
       "summary": "",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zUEdoOE5EWXh4WDhuX1AwZ2N4ZWNDSTJ3QjJpckNWdnFNUURGY3RaZjNlc1d3Tl9PYzI2T0tIWHpVb0FsMjB5QmpwaWw2TUtxOFUtZm1NZjFPaFU1M1N2N2JLdVFtWnNQSW9ScnNQbDctRGtkY2plUVZn?oc=5"
+      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaS02ejU0NGZ1WXJzR3NVZnFURVpoSEVTdlV0NS1fRFpoWFFVa2dFUnEtQjBxQnNTU0s5UFdvSjhTb3h3Y3FZQzhpbG9PU3dKVWp5aHJfNVhnSFQzU0pIbERRR1JNVk03bXExazZtRExnNGNFS3ZHeG9IMUdMbFhmMDlob0N5WGsxdEI1bw?oc=5"
     },
     "longhorns": {
-      "headline": "3 Things You Didn't See on TV in Texas Longhorns' Win Over Texas A&M - Sports Illustrated",
+      "headline": "3 former Texas Longhorns who realized the grass wasn't greener in the transfer portal - Hook'em Headlines",
       "summary": "",
-      "source": "Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbzZRTG56ZmVBX0YyZTdOSGhkUUlHNG4zemMyX2REN0RINUdsME5wbzNYMWNycWpLMEtGVUpRRWlpRVVuWWp5SVpWTjNWRWhKclo0WUVCMVoyRERwcDA4NnkyS01YcFVjYmQ2M2NhM1NMUlZQN2ZrNUxDRUxRNWZWN002RVdna3NETHRXVHUzcElVc1NXZXhwYkh3b09peGlGMU1HeGRRNGNadGs?oc=5"
+      "source": "Hook'em Headlines",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVo2SkYyLTFseXVLdVJsSUlfZkZpUzVtMEFINW44cVJGYkstSU9JS1lBZUJGRW84SW5jWjZWdGZ2RmxxRGdoVEJ4aWxTbDZCZk9PMEFNeHJjM250MEl2RjhEcmQ4S0FuMFMxc3dsRGVJaTVFcjR3MF83R0tnM2FLU0NJbGt2TktQQ1BRcG5ka2g3V2dKbWxGS0NjWWtkb0U2NFVyTHJNNA?oc=5"
     }
   }
 }
