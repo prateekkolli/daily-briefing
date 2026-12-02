@@ -1,112 +1,112 @@
 {
-  "updated": "2026-12-01T00:28:26",
+  "updated": "2026-12-02T09:34:20",
   "tech": [
     {
       "tag": "AI",
-      "title": "A mystery cybersecurity paper is sowing panic in the AI world",
-      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research,…",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\"…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
     },
     {
       "tag": "AI",
-      "title": "The College Board says SAT test taker data was breached with help from AI",
-      "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI…",
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
     },
     {
       "tag": "AI",
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering…",
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+      "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
     }
   ],
   "economy": [
+    {
+      "tag": "Economy",
+      "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
+      "summary": "New Yorker staff writer Jason Zengerle discusses his profile of Bessent, who made a fortune working for billionaire George Soros before becoming MAGA. He's now tasked with steering the U.S. economy.",
+      "source": "",
+      "link": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary"
+    },
+    {
+      "tag": "Economy",
+      "title": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
+      "summary": "\"Elf Annie\" built a business selling live phone calls with Santa. Now she's facing a question familiar to workers far beyond the North Pole. What happens when AI can do your job for less?",
+      "source": "",
+      "link": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth"
+    },
     {
       "tag": "Economy",
       "title": "Holiday season spending expected to break records",
       "summary": "Thanksgiving weekend shopping data shows that the holiday season is on track to break spending records.",
       "source": "",
       "link": "https://www.npr.org/2026/11/30/nx-s1-6057153/holiday-season-spending-expected-to-break-records"
-    },
-    {
-      "tag": "Economy",
-      "title": "What Black Friday spending surge says about the state of the U.S. economy",
-      "summary": "NPR's Steve Inskeep speaks with David Wessel of the Brookings Institution about what early holiday shopping data say about consumer sentiment and the health of the economy.",
-      "source": "",
-      "link": "https://www.npr.org/2026/11/30/nx-s1-6055662/what-black-friday-spending-surge-says-about-the-state-of-the-u-s-economy"
-    },
-    {
-      "tag": "Economy",
-      "title": "What's behind the recent stock market swings, and what's coming next?",
-      "summary": "NPR's Emily Feng speaks with Joseph Adinolfi of Marketwatch about the recent ups and downs in the stock market and what could be ahead for investors.",
-      "source": "",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6054115/whats-behind-the-recent-stock-market-swings-and-whats-coming-next"
     }
   ],
   "science": [
     {
       "tag": "Science",
-      "title": "600 years of collective happiness research points to one surprisingly simple secret",
-      "summary": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through meaningful activities, gratitude, generosity, and…",
+      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+      "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
     },
     {
       "tag": "Science",
-      "title": "This bullet-stopping metal foam could make cars dramatically safer",
-      "summary": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energy more effectively without adding weight and could also help protect electric vehicle batteries…",
+      "title": "New drug burns fat even on a diet packed with fat and sugar",
+      "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm"
     },
     {
       "tag": "Science",
-      "title": "LSD and psilocybin leave surprisingly different marks on the brain",
-      "summary": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, discovering that each drug produced a unique pattern of brain activity, with…",
+      "title": "A star exploded nearly 850 years ago but somehow survived",
+      "summary": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
     }
   ],
   "politics": {
     "national": [
       {
         "tag": "National",
-        "title": "The future of abortion policy in Texas",
-        "summary": "Democrats in Texas won races for governor, attorney general and a U.S. Senator. But without control of the state Senate, lifting the abortion ban is unlikely. But there could be some other changes.",
+        "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
+        "summary": "The Supreme Court heard arguments Tuesday over whether confiscating a plane was an excessive fine for bringing alcohol to a dry village in Alaska.",
         "source": "",
-        "link": "https://www.npr.org/2026/11/30/nx-s1-6039271/the-future-of-abortion-policy-in-texas"
+        "link": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine"
       },
       {
         "tag": "National",
-        "title": "These identical twins are making history, with one replacing the other in Congress",
-        "summary": "In January, Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother, Republican Rep. Troy Nehls.",
+        "title": "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
+        "summary": "A year after a law compelled the release of millions of files related to Jeffrey Epstein, a second bill that aims to address problems with how those files were released is headed to the Senate.",
         "source": "",
-        "link": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins"
+        "link": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors"
       },
       {
         "tag": "National",
-        "title": "Anthropic has found a theoretical way to crack advanced encryption",
-        "summary": "Experts say the attack poses no immediate risk to the public, and may never be truly useable.",
+        "title": "House sends sweeping permitting bill that's split environmentalists to Trump's desk",
+        "summary": "The bill sets out to cut red tape to help speed construction of both clean energy and fossil fuel projects. To do so, it weakens several bedrock environmental and historic preservation laws.",
         "source": "",
-        "link": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+        "link": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics - The New York Times",
+        "title": "Texas agency says some pregnant inmates should not be jailed - The Texas Tribune",
         "summary": "",
-        "source": "The New York Times",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOekFDSnU2Z0Q5UnVwdEJrc0lNanN2YUJWR01PdE9PUmc2Q1JTS2xMbThCYXdJbDNxZ3VKdGFJVTk0dFdrN3VKN094VlhqZ3FTM0JlRk9yQ3VRbHZWbE5UNjJwbEw1LVUtaUlqblRRTllIOHl6dm43U3JrbmJ6WVNEZWEzNjZpYzdQa3VjclRmMW1TNUk?oc=5"
+        "source": "The Texas Tribune",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTDJSMG05Z1BTOEdHT3RLRGlWUWFpTDNvM3MzYU83ZlktZWdyUmtvR3U2elE5NnFseDJPN1M2NnI0cFZlMVR5UTZqczRZU3BrVnVuUTA4YXNROFZla3JsZjdQZ00zZWxpM0cyeExkVlJvbE53ZElGeXNvUDN2blpPS2FtVVJwdHJ4YVRFQlM3aUhXVGc?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "These identical twins are making history, with one replacing the other in Congress - Houston Public Media",
+        "title": "Former first lady Jill Biden visits Austin following historic Democratic wins in Texas - KEYE",
         "summary": "",
-        "source": "Houston Public Media",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaVZWZUotbFJaUjY1RzZGdU9lek5pa3RQakdENE5mR0dscFpxeWFWXzZGTkhVMm1nSkJNdEFJREJOYko5dlN6MG96RlhlOFlsekoxUUFzS0FvekZPUzBIT2w4MHd3SENmS0xnTmJvN2pkOG5OeG9NekQxaWJJN1l2ckhYQnlCcmhsVTloN1dFRE8ySDVpWWJMc1pjbXktNUZRWmdzUEFZZkc5ZDhGamtDZmw3ekVfRXZNbDFTVGRKT0ZtTkx1S1lZd1FlYTFIRjN0VmNNTEctM29kY1BIYXVGejNiRTlfLXRBalBzZ3JRZ9IB9wFBVV95cUxQTkh0TmNTenhYckpta2JhWlNQaDRfNENiZEpHaFotZlc0UEdfaTl3b2JzYjJGSHRrQlBFOHFiMlhrdHBGZERWbnN1UDVvejl5OGNyejhpaW84clA2VU5VWXAtS09YRDloMV9zUmZZeF9CQ3cxTkF5T0dnSVpNSmlMT2RBSE9Ld1VJTDF6QzJya2JLOVhKR0VudVd6cTd1d2FxelhIWE1YLWUyaU8xWEFtVlk1TW82MnZpSmxJUWRQa0lmeHRQTzlfWjRPVlJXMXNaRmVUdmpENkIwNXdBQ0k4OUM2SFU1MEZvOHI5SjhlR0NCX2J3bkxN?oc=5"
+        "source": "KEYE",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbXk0OGJpNXZpSnlnQzRYTHcyZ2w0d2ZqZGdBTlZfcWNsUW9yYlVsYXhndGM1eGR6YmJNRHNHWlVsR1h2ZUVySGhHb3RQRF95T1RiaUNSNzVCUlUwLXhxOUE4MVBHcXptcHpnd1QxT1BCZ0VkX3M3MlZKT1A5dHlMUzVwMUQ5M0tNcFpFc05QTHg2T0ZJS0NsTEV1SmtQVXRnR0lSNXY3aXpiQ2s5My1leThMVHNLcmJiSFpr?oc=5"
       }
     ]
   },
@@ -151,22 +151,22 @@
   },
   "sports": {
     "mavericks": {
-      "headline": "Boston Celtics vs Dallas Mavericks Nov 30, 2026 Game Summary - NBA.com",
+      "headline": "Statement from Dallas Mavericks Governor Patrick Dumont Regarding Dallas City Council Vote to Advance Development of Downtown Arena and Entertainment District…",
       "summary": "",
       "source": "NBA.com",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CclpMN1pYa0w4aER5T2pmVlItcUdBR1dxVTg4d1BCSk1lNmd0Vlo4Rm5sellUS0gxUC1OdmVjYXNLczJ4dlJESEVLaVc2SHNudjltYzRYUFo5QQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNTjU2RS16ZVJVZzY3ZlRWemJNLVdNSnFpdlB6b2Z4MmtiSDJ4QUowbExIT2dLdEh3OXlFT2hZNGNaWXlaSWllNEdBQ1VtYUlqUUpCZmQwUXRsa0kwMWxGbEIwTm9YN2ZwWGJUaHJqcjkzN0x4MGFURXVWRzQ5NTEzN1U2S24tNTdKeS0zTzVHb0x5WE0ydnVsS09oV0Z6R193OUpRRlJfV1J2di1yTWdQckI1VmJZODBTeFRWVGdZYk10d1R3OTNreUxSaVNvdmtfZk1iM1hIVGxUdDF1X0FBN2ZBVi16U2d3NUZUNDZQRkV3bXlESnJIWFdlZWRza3hXMWdWaGJOenRSZ1FBOGpFeG04a2luY1k?oc=5"
     },
     "cowboys": {
-      "headline": "TJ Bass to miss time, Cowboys OL options explained - Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "headline": "Past/Present: Jason Witten named offensive coordinator at University of Oklahoma - Dallas Cowboys | Official Site of the Dallas Cowboys",
       "summary": "",
       "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaS02ejU0NGZ1WXJzR3NVZnFURVpoSEVTdlV0NS1fRFpoWFFVa2dFUnEtQjBxQnNTU0s5UFdvSjhTb3h3Y3FZQzhpbG9PU3dKVWp5aHJfNVhnSFQzU0pIbERRR1JNVk03bXExazZtRExnNGNFS3ZHeG9IMUdMbFhmMDlob0N5WGsxdEI1bw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcW0xM1VTb29qY2ZzVzN2ZC1XdVhCd2haajJJd3B4c0IzN3FfU3RBb0twT1RRNUZzbEpRMmdnOFA1TzRYM2pnT2lWZFF2dzRsYUdSRHdzRi1EM2F2d21lc2FySFdJQWtEOHp1aWVuMnluWmtrdGQ1TGkxT3J3WW1obWlEZFB4LUF6QXZ3WmtTSVNMYThkYkItajB5cUhaci1DZm9VZzgxbHRwT2QzdVI0S1R3Sko?oc=5"
     },
     "longhorns": {
-      "headline": "3 former Texas Longhorns who realized the grass wasn't greener in the transfer portal - Hook'em Headlines",
+      "headline": "Where Texas Lands in Final CFP Rankings Before SEC Championship - Sports Illustrated",
       "summary": "",
-      "source": "Hook'em Headlines",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVo2SkYyLTFseXVLdVJsSUlfZkZpUzVtMEFINW44cVJGYkstSU9JS1lBZUJGRW84SW5jWjZWdGZ2RmxxRGdoVEJ4aWxTbDZCZk9PMEFNeHJjM250MEl2RjhEcmQ4S0FuMFMxc3dsRGVJaTVFcjR3MF83R0tnM2FLU0NJbGt2TktQQ1BRcG5ka2g3V2dKbWxGS0NjWWtkb0U2NFVyTHJNNA?oc=5"
+      "source": "Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeGlDZGFOUzdGVk9kZUNPMDRXc1k0V2ZUeDNsbmdvejZNMW5jVFB2RHdxRHFXNWtsbXY2TmtwRXdPNjZaRW1tVFo1RHNLVm43aE4zYkhxam1WQjd2VGw3ZlQtdUpoWWwwV1FKd0hNejhOOW1qVm5QWVYzbGtkbDZIcDlIV0hDcGxCSTBoYUhWOTVPd09HNER2ZDQtaVliYnRadGxHckxLaXg?oc=5"
     }
   }
 }
