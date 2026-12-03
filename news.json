@@ -1,29 +1,36 @@
 {
-  "updated": "2026-12-02T09:34:20",
+  "updated": "2026-12-03T13:57:07",
   "tech": [
     {
       "tag": "AI",
-      "title": "Google will allow you to opt out of AI training without losing your search history",
-      "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\"…",
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple,…",
       "source": "",
-      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
     },
     {
       "tag": "AI",
-      "title": "Anthropic seemed poised to end privacy — then its research dropped",
-      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet…",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
     },
     {
       "tag": "AI",
-      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-      "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to…",
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI…",
       "source": "",
-      "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
     }
   ],
   "economy": [
+    {
+      "tag": "Economy",
+      "title": "Job hunting? Employers prefer critical-thinking skills to AI chops",
+      "summary": "With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up.",
+      "source": "",
+      "link": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking"
+    },
     {
       "tag": "Economy",
       "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
@@ -37,13 +44,6 @@
       "summary": "\"Elf Annie\" built a business selling live phone calls with Santa. Now she's facing a question familiar to workers far beyond the North Pole. What happens when AI can do your job for less?",
       "source": "",
       "link": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth"
-    },
-    {
-      "tag": "Economy",
-      "title": "Holiday season spending expected to break records",
-      "summary": "Thanksgiving weekend shopping data shows that the holiday season is on track to break spending records.",
-      "source": "",
-      "link": "https://www.npr.org/2026/11/30/nx-s1-6057153/holiday-season-spending-expected-to-break-records"
     }
   ],
   "science": [
@@ -63,50 +63,50 @@
     },
     {
       "tag": "Science",
-      "title": "A star exploded nearly 850 years ago but somehow survived",
-      "summary": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar…",
+      "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+      "summary": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist. The system contains two dead stars and a red dwarf that somehow survived the dramatic transformation of its closest stellar companion. Its unexpected…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm"
     }
   ],
   "politics": {
     "national": [
       {
         "tag": "National",
-        "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
-        "summary": "The Supreme Court heard arguments Tuesday over whether confiscating a plane was an excessive fine for bringing alcohol to a dry village in Alaska.",
+        "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
+        "summary": "The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells' parents sit down for an interview with NPR.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine"
+        "link": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells"
       },
       {
         "tag": "National",
-        "title": "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
-        "summary": "A year after a law compelled the release of millions of files related to Jeffrey Epstein, a second bill that aims to address problems with how those files were released is headed to the Senate.",
+        "title": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
+        "summary": "The CEO will face questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligence.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors"
+        "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
       },
       {
         "tag": "National",
-        "title": "House sends sweeping permitting bill that's split environmentalists to Trump's desk",
-        "summary": "The bill sets out to cut red tape to help speed construction of both clean energy and fossil fuel projects. To do so, it weakens several bedrock environmental and historic preservation laws.",
+        "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
+        "summary": "People who say they were harmed by President Trump's immigration crackdown are increasingly turning to an obscure law from the 1940s in hopes of eventually suing the federal government.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja"
+        "link": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "Texas agency says some pregnant inmates should not be jailed - The Texas Tribune",
+        "title": "Under Democratic control, Texas could pass state methane plan - The Texas Tribune",
         "summary": "",
         "source": "The Texas Tribune",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTDJSMG05Z1BTOEdHT3RLRGlWUWFpTDNvM3MzYU83ZlktZWdyUmtvR3U2elE5NnFseDJPN1M2NnI0cFZlMVR5UTZqczRZU3BrVnVuUTA4YXNROFZla3JsZjdQZ00zZWxpM0cyeExkVlJvbE53ZElGeXNvUDN2blpPS2FtVVJwdHJ4YVRFQlM3aUhXVGc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sTmdqMzJoQWx3c0t0SmgzUVdQRGd6cmdZdGFkV3RUeUJZNkxxR2k5MU80YkNtQUkzMjVSN3FqTlY5ampEVG5LcjVGbkpJV0t4QXkwbXh2dWZtNWdOdzFSdVpaclVoRU9zODIxcjhfVkxoa19FQU5ULS13?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "Former first lady Jill Biden visits Austin following historic Democratic wins in Texas - KEYE",
+        "title": "Texas Republicans know who to blame for their losses. They just won’t say it out loud. - MS NOW",
         "summary": "",
-        "source": "KEYE",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbXk0OGJpNXZpSnlnQzRYTHcyZ2w0d2ZqZGdBTlZfcWNsUW9yYlVsYXhndGM1eGR6YmJNRHNHWlVsR1h2ZUVySGhHb3RQRF95T1RiaUNSNzVCUlUwLXhxOUE4MVBHcXptcHpnd1QxT1BCZ0VkX3M3MlZKT1A5dHlMUzVwMUQ5M0tNcFpFc05QTHg2T0ZJS0NsTEV1SmtQVXRnR0lSNXY3aXpiQ2s5My1leThMVHNLcmJiSFpr?oc=5"
+        "source": "MS NOW",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xdVdYdXJwUkd6RUhWX2I2UHZ6WEZKVUUwd1hfTzhaaUpLaFZ2XzFMeGJTN3dRR2F4TkhZWlA1Q3psUmhaTzItRm8yVHFvQ1QzVzRDV2pmOWVrX2tTRTZORDVnWlNUSWV5T1ZRYmRwVXJNaHkxWVp5YQ?oc=5"
       }
     ]
   },
@@ -135,38 +135,38 @@
       },
       {
         "tag": "Tracking",
-        "title": "Anti-Indian racism on the rise in Kingston, study finds - Kingston Whig-Standard",
+        "title": "Sikh man beaten in attack at gas station in Dallas - AsAmNews",
         "summary": "",
-        "source": "Kingston Whig-Standard",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVUtmV3JmUEdqV0d4WEZjZm9EVGI5RkNJQjFfT2hqaVNKX2otYUVrNFdHb0ZFWDRGMmQ2c0JQYTBsTGFYZ3NyQzFEUXg4ZzZSSHhQRm9iTWxGVlUzaTJNcEluMXl0WHZEWVNIY1hmUGhqQ1NrWFJGeF81ZWZ2bXFsWTA0NDFHSjROMFpuS3pTUUpUdjVhUDJZT251LVMzU0ZIcEs3SzVFMGZOaWpEUWlR?oc=5"
+        "source": "AsAmNews",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTVQyQzVwekZzeWd6SWFfU2s1cDU2a0NhZGZmR1VqX2wwbllUQl9IaktDdTM0S3hTaVA3UEIzOUplUkRzWnN5eVlBUUJQbW1FN0xnY0xqSnc3UkN6TVBJaWhhMzRXRlNjbzlheEFUR0lTMlJYM2J1bjN6UDVLeWMxYWt5Z1R0eTFwZ3YzdkdQYkdfUQ?oc=5"
       },
       {
         "tag": "Tracking",
-        "title": "Commentary: MAGA melts down over Indians, again - Los Angeles Times",
+        "title": "How Fake Beef Ban Protests In Australia And Canada Are Fuelling Anti-Indian Hate - The Times of India",
         "summary": "",
-        "source": "Los Angeles Times",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVUQ5QndrTHQ5ZU5uZHE0MDh5YzZFaDJsOXVmLTluSERTeGFBbU9pX2VVczRfaTZBQ24weThLNTNaWmRuMGdEQ2VSOFlyR0F0SENKMUxsQ3VJV2NyTm9RZDM4RGd5QkpzOUVJYWNfZ3UyNm0xd3ZaYjlPb3hmdU5zeklUU1NvX3RzUFFSVGEyZ1hpRWQ3cTl2cjJUMHo1bWZPclU0bnZwNXdnd2RIZGhfSlBlNA?oc=5"
+        "source": "The Times of India",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNb2QzSXhXRzE5Z2EwS0c1VmZxM0dMb2UxeWhnSlBXTVJzWFdMSnNwbHZRT3NkVWJKWmZEMTBNMHlNcll2eGI4bWdxaVYtT0dxc1JUdjdXY3JnRGphR25LWjM2RHBaNnhVT0hKSWQxamFFdHdYN1lSNllDRWJfZ2l0Q2h6RjJXNXRqeDllbnZpdTBqdWJwUGd4cDNWNHZfbU8ySEhsR3ZXRWNNTGdKN0ZmR2hEdlRVNlZKNVNhYmxEY0N6OTRScW5YaktybS1OUTJnQUtIVFUyTEx5a3pqRUtYYVV3V2NabjZtTUxRcXNRWdIB9AFBVV95cUxPYUFtTlpZdW5lcHltUVFCd3NleGJiQUFQTlMtVU5aTFhDMmhDLTZWdjg2M1lyTU9QWDdHQ2RmQUdlMWhfcXRTaDlPVEpzRUJyRlRFQnVucjYza2NNdGFMcFBkVjhPd1hqN3NHdlVtVmdhU2x6cFJIa2pEMUJUcEJtbW5wTGljbFFDM0V2b1JWSGdvY2NnM0NCcDVJQnc5X3V1MngwZWRuWFR2eEdRUHo3U2xrVkIxSkNmSWZleVRmYVU2X3dvWGJXUjJ3WURrUzE4djhGZnZySWV6YThwWGtBTWJ1SnpVV1hOOXVnRzRVM3dZNnJG?oc=5"
       }
     ]
   },
   "sports": {
     "mavericks": {
-      "headline": "Statement from Dallas Mavericks Governor Patrick Dumont Regarding Dallas City Council Vote to Advance Development of Downtown Arena and Entertainment District…",
+      "headline": "With Mavericks moving downtown, Wings want solutions from Dallas: CEO Greg Bibb - NBC 5 Dallas-Fort Worth",
       "summary": "",
-      "source": "NBA.com",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNTjU2RS16ZVJVZzY3ZlRWemJNLVdNSnFpdlB6b2Z4MmtiSDJ4QUowbExIT2dLdEh3OXlFT2hZNGNaWXlaSWllNEdBQ1VtYUlqUUpCZmQwUXRsa0kwMWxGbEIwTm9YN2ZwWGJUaHJqcjkzN0x4MGFURXVWRzQ5NTEzN1U2S24tNTdKeS0zTzVHb0x5WE0ydnVsS09oV0Z6R193OUpRRlJfV1J2di1yTWdQckI1VmJZODBTeFRWVGdZYk10d1R3OTNreUxSaVNvdmtfZk1iM1hIVGxUdDF1X0FBN2ZBVi16U2d3NUZUNDZQRkV3bXlESnJIWFdlZWRza3hXMWdWaGJOenRSZ1FBOGpFeG04a2luY1k?oc=5"
+      "source": "NBC 5 Dallas-Fort Worth",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNXzNGQ2hQcVdzQmFqSzVZaUxrRTlBNFE2ZW9PcC0yZ3ZIakkydC1sX0x0aldtcU9JSThrc2czN1RLbnVTdUNCWnBTMUJFb3hXTWx2d2FYOEthcHNQOF9iTVdrVWQzMDJQdVVJOW5ZZ0J5X2Rtc2ZTNEdFcEFLZU9EazQwQTVFMVpZYWZDQmZESndUQmxMRWhIMW0xOUNEY2tUMWFGWVpqRWl0Qm9lLXl3bXY1alDSAbwBQVVfeXFMUGZvbkZrdzNTeFNaQUJXcmdDcnN0MmpJNHBSb1lyNFhxamFnNmI3bjRyQ0VaaXU2c1VnMnBqU013VHdkS3JVREdaRl90WmtKYnVnQzB6aG5NeTQzaFJrd0NqUjFONWR2QWxCdFJrZ3Y0ZzZTUzRaeFZ1RXVEU3dlRV9DYmpET3g1dUp2SzBObC1IRk5aakpsSExvdXdTc19UTEd3a2QxcjFtNnhVVURNN04zZU5aWFczUldpWi0?oc=5"
     },
     "cowboys": {
-      "headline": "Past/Present: Jason Witten named offensive coordinator at University of Oklahoma - Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "headline": "Mick Shots: Biggest shame of this 5-7 record - Dallas Cowboys | Official Site of the Dallas Cowboys",
       "summary": "",
       "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcW0xM1VTb29qY2ZzVzN2ZC1XdVhCd2haajJJd3B4c0IzN3FfU3RBb0twT1RRNUZzbEpRMmdnOFA1TzRYM2pnT2lWZFF2dzRsYUdSRHdzRi1EM2F2d21lc2FySFdJQWtEOHp1aWVuMnluWmtrdGQ1TGkxT3J3WW1obWlEZFB4LUF6QXZ3WmtTSVNMYThkYkItajB5cUhaci1DZm9VZzgxbHRwT2QzdVI0S1R3Sko?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR0FqQlpEaEZmNTdobUYxbExQbXBBTjVhYjMybWxzWGkyT0ZsTkg5MU5zTXg0X2hjeUEtOXEzcEVZa1VXWGxkb3RCbGs4ejFNQVVxRkplREVYVzRwU00tck5vaFR2NXBWTnpaeHd4YjdnZFlfanowMmFwZkQ1SjZpdm1mUV8?oc=5"
     },
     "longhorns": {
-      "headline": "Where Texas Lands in Final CFP Rankings Before SEC Championship - Sports Illustrated",
-      "summary": "",
-      "source": "Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeGlDZGFOUzdGVk9kZUNPMDRXc1k0V2ZUeDNsbmdvejZNMW5jVFB2RHdxRHFXNWtsbXY2TmtwRXdPNjZaRW1tVFo1RHNLVm43aE4zYkhxam1WQjd2VGw3ZlQtdUpoWWwwV1FKd0hNejhOOW1qVm5QWVYzbGtkbDZIcDlIV0hDcGxCSTBoYUhWOTVPd09HNER2ZDQtaVliYnRadGxHckxLaXg?oc=5"
+      "headline": "Football’s #NSD27 Headquarters - University of Texas Athletics",
+      "summary": "Football’s #NSD27 Headquarters University of Texas Athletics",
+      "source": "University of Texas Athletics",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03OEZRbTh2X0V5Vm42UDAzUnNEV1ViQlBpenp2X2pRdnZGRlR5dGZLYmRfWEFNTEptcnV6cUU4dEFVVjhQOHRLa2xCdDdtdWRnd2dsUEJNT3pIay1QZFZuOEFwcVhhd1pZSmZNeTNSc05xazFyUzRRcVRn?oc=5"
     }
   }
 }
