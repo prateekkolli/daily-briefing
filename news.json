@@ -1,32 +1,39 @@
 {
-  "updated": "2026-12-03T13:57:07",
+  "updated": "2026-12-04T19:57:24",
   "tech": [
     {
       "tag": "AI",
-      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple,…",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
     },
     {
       "tag": "AI",
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera…",
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed…",
       "source": "",
-      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
     },
     {
       "tag": "AI",
-      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-      "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI…",
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the…",
       "source": "",
-      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
     }
   ],
   "economy": [
     {
       "tag": "Economy",
-      "title": "Job hunting? Employers prefer critical-thinking skills to AI chops",
+      "title": "How confidence hurts you (in sports betting)",
+      "summary": "Sports gamblers already think they're making more money on average than they are. But a study shows this type of bet is particularly costly.",
+      "source": "",
+      "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting"
+    },
+    {
+      "tag": "Economy",
+      "title": "New hires need critical-thinking skills more than AI tricks, companies say",
       "summary": "With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up.",
       "source": "",
       "link": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking"
@@ -37,76 +44,69 @@
       "summary": "New Yorker staff writer Jason Zengerle discusses his profile of Bessent, who made a fortune working for billionaire George Soros before becoming MAGA. He's now tasked with steering the U.S. economy.",
       "source": "",
       "link": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary"
-    },
-    {
-      "tag": "Economy",
-      "title": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
-      "summary": "\"Elf Annie\" built a business selling live phone calls with Santa. Now she's facing a question familiar to workers far beyond the North Pole. What happens when AI can do your job for less?",
-      "source": "",
-      "link": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth"
     }
   ],
   "science": [
+    {
+      "tag": "Science",
+      "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+      "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats from above may have helped shape the evolution of human cooperation and…",
+      "source": "",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
+    },
+    {
+      "tag": "Science",
+      "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+      "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has previously been shown to boost muscle…",
+      "source": "",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm"
+    },
     {
       "tag": "Science",
       "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
       "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The…",
       "source": "",
       "link": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
-    },
-    {
-      "tag": "Science",
-      "title": "New drug burns fat even on a diet packed with fat and sugar",
-      "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more…",
-      "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm"
-    },
-    {
-      "tag": "Science",
-      "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
-      "summary": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist. The system contains two dead stars and a red dwarf that somehow survived the dramatic transformation of its closest stellar companion. Its unexpected…",
-      "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm"
     }
   ],
   "politics": {
     "national": [
       {
         "tag": "National",
-        "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
-        "summary": "The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells' parents sit down for an interview with NPR.",
+        "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+        "summary": "Hasan and his legal team had filed an emergency request to halt the execution late Wednesday night.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells"
+        "link": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus"
       },
       {
         "tag": "National",
-        "title": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
-        "summary": "The CEO will face questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligence.",
+        "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+        "summary": "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
+        "link": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material"
       },
       {
         "tag": "National",
-        "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
-        "summary": "People who say they were harmed by President Trump's immigration crackdown are increasingly turning to an obscure law from the 1940s in hopes of eventually suing the federal government.",
+        "title": "FBI interviews former USAID officials about documents newly posted on agency website",
+        "summary": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration"
+        "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "Under Democratic control, Texas could pass state methane plan - The Texas Tribune",
+        "title": "Washington’s Year-End Battles & Texas’ Changing Political Landscape - Houston Public Media",
         "summary": "",
-        "source": "The Texas Tribune",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sTmdqMzJoQWx3c0t0SmgzUVdQRGd6cmdZdGFkV3RUeUJZNkxxR2k5MU80YkNtQUkzMjVSN3FqTlY5ampEVG5LcjVGbkpJV0t4QXkwbXh2dWZtNWdOdzFSdVpaclVoRU9zODIxcjhfVkxoa19FQU5ULS13?oc=5"
+        "source": "Houston Public Media",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMmNHZFhZVEZCei1ZTzZOaURtY0YtbXZDTC1iUjBWekhGRk1XOEE0alpuTEVrQkF3ZngyQjZkbzV4UXV6Q3M1NXhtTlVOZlZzVkNCLURuRzZlUUhnVndJamtWcmVINUNleUZKWHRzbzBFSFNqWGxRQm9lcERyREFWSVBmTlBOZzRIYmg1akppdG1INXRpX0ZkNDNBNUoxSHU3X0tpSGFoNzllNmRCWmRxNGV2cm1ZUEJwNm5OaXFEN1JGU2ZwWTRPSTRWRTFrRndkOHR5YmZYSFZ5aW9yc2ZGQtIB6AFBVV95cUxQc2FLbVZIUTZXOE1RUUVtZnVyejFpWE5KVkZGdUZlVFU1NzhFOGF0TkZNZG5zRGR1dGg0YUVBcXJoQkMzejJTMjQ3ekpXdktqT20wY1diUF80Y1dhU0cyMVJGZzR6bUs5dl9zWllwbTFrdjJQLVI1NGVYek5sd0huWHhONTVEeVgySjl4eXJCbGUyREl4bTVQOGl2dnZRb3E3NUFJb3ZZdVBZQjVEd1hfSDRTUXcydzgyaGk4aUlFX1Q5UWl1cm5nZlN3LVNhSng2Zlk2Q0VReUk1S1hTYjg0SFBnbE9wZDRa?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "Texas Republicans know who to blame for their losses. They just won’t say it out loud. - MS NOW",
+        "title": "New Voters Didn’t “California” My Texas: News Article - Independent Institute",
         "summary": "",
-        "source": "MS NOW",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xdVdYdXJwUkd6RUhWX2I2UHZ6WEZKVUUwd1hfTzhaaUpLaFZ2XzFMeGJTN3dRR2F4TkhZWlA1Q3psUmhaTzItRm8yVHFvQ1QzVzRDV2pmOWVrX2tTRTZORDVnWlNUSWV5T1ZRYmRwVXJNaHkxWVp5YQ?oc=5"
+        "source": "Independent Institute",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWXZBc0MwQ3Fia0U3VUpPOW5MdmdKaW5qMUtuaTN0YmU5VnVwWW1oekpNdERqR2wtUVJ3Y1VwRXk4QlFJY01DNFdRN09GbTdESVB3TEFLbktPaW1nRUVmdzc4Sk84Q0xSMHRrR2ttTjlBQWo4Wjhic0N1YXVzaklaY01xbldZbUU?oc=5"
       }
     ]
   },
@@ -128,45 +128,45 @@
     "items": [
       {
         "tag": "Tracking",
-        "title": "India Accuses US Religious Freedom Commission of Bias, Cites Silence on Anti-Indian Hate Crimes - INDIA New England News",
+        "title": "Facing Rising Threats, Hindus Update Temple Security With the Help of Synagogues - Interfaith America",
         "summary": "",
-        "source": "INDIA New England News",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQajlLQzEzMVYwZXFCeWo4b3RYOXhHRUY5V085OWNaVkFGdUxGaEt4UG4wZTkwajRpSUhYS2VUNXgwNEZwX1BONjFQS0ZYU0FzWGVyLVdKOUdtaTY3eHljZ2FMRFFVVUhYOWZhMmtkTExEOEJzT2UwU1FwUVE3cXBxelRMb2wwVE9Dc0dSdjlmUUZ6VWh1bTJYVW0xeE8zQUNzYXdaUUd1VkI0cDFSRnpkOWt1WU5QVlNha2lCR2JWTUU?oc=5"
+        "source": "Interfaith America",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQXduWEpyLU9JbG5PNS1tWWxOeDdvdTM1RnRwc3ZNT1h0RkZCUUFmQk1Wb0pYMG9oTmN5ZUloWGJoeThDWFFpRTZNelFyTWgzS00xYkxRSW90Z1d6WlFiQUVMM2NWM2MyR3FIWXQyZVBQLXBpbTlhZ0VxZzMyaHo2V2tHOW9TdzdCV2VmYnBON3F1NGduaUJKZzRBWEExNGpiamc?oc=5"
       },
       {
         "tag": "Tracking",
-        "title": "Sikh man beaten in attack at gas station in Dallas - AsAmNews",
+        "title": "Inside the Business of Monetizing American Hate From Cambodia - Center for the Study of Organized Hate (CSOH)",
         "summary": "",
-        "source": "AsAmNews",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTVQyQzVwekZzeWd6SWFfU2s1cDU2a0NhZGZmR1VqX2wwbllUQl9IaktDdTM0S3hTaVA3UEIzOUplUkRzWnN5eVlBUUJQbW1FN0xnY0xqSnc3UkN6TVBJaWhhMzRXRlNjbzlheEFUR0lTMlJYM2J1bjN6UDVLeWMxYWt5Z1R0eTFwZ3YzdkdQYkdfUQ?oc=5"
+        "source": "Center for the Study of Organized Hate (CSOH)",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WRFpTRjRDMHN4dkN6OE1KeXRBaTBIUnEzMmlUbExIZXo0VlcyaE50SjMtMU9STnpQQWpNMzRodk1FSjFZZGFIZG5zNDN3Zk5aOWsxM3RwRG5HSXoxdWZScHR6bENMaFpNZ1BtOTdIbVFQbHVK?oc=5"
       },
       {
         "tag": "Tracking",
-        "title": "How Fake Beef Ban Protests In Australia And Canada Are Fuelling Anti-Indian Hate - The Times of India",
+        "title": "Online anti-Indian hate spilling onto US streets, warns Hindu Group - New India Abroad",
         "summary": "",
-        "source": "The Times of India",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNb2QzSXhXRzE5Z2EwS0c1VmZxM0dMb2UxeWhnSlBXTVJzWFdMSnNwbHZRT3NkVWJKWmZEMTBNMHlNcll2eGI4bWdxaVYtT0dxc1JUdjdXY3JnRGphR25LWjM2RHBaNnhVT0hKSWQxamFFdHdYN1lSNllDRWJfZ2l0Q2h6RjJXNXRqeDllbnZpdTBqdWJwUGd4cDNWNHZfbU8ySEhsR3ZXRWNNTGdKN0ZmR2hEdlRVNlZKNVNhYmxEY0N6OTRScW5YaktybS1OUTJnQUtIVFUyTEx5a3pqRUtYYVV3V2NabjZtTUxRcXNRWdIB9AFBVV95cUxPYUFtTlpZdW5lcHltUVFCd3NleGJiQUFQTlMtVU5aTFhDMmhDLTZWdjg2M1lyTU9QWDdHQ2RmQUdlMWhfcXRTaDlPVEpzRUJyRlRFQnVucjYza2NNdGFMcFBkVjhPd1hqN3NHdlVtVmdhU2x6cFJIa2pEMUJUcEJtbW5wTGljbFFDM0V2b1JWSGdvY2NnM0NCcDVJQnc5X3V1MngwZWRuWFR2eEdRUHo3U2xrVkIxSkNmSWZleVRmYVU2X3dvWGJXUjJ3WURrUzE4djhGZnZySWV6YThwWGtBTWJ1SnpVV1hOOXVnRzRVM3dZNnJG?oc=5"
+        "source": "New India Abroad",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeHhKZmR2cWdNWnd4Uy1ydDRtUGl3aTY4NEtEQXY5d1d0N21rRm01RTFHVmRpM1R6Yk5YMkxBc283TlI5bnI5LV9OZHk2SUVZRTJucjZfZ21ET1Mxb1JZY1Z0ZXFCNFVpSjlmN0hyVFdhZ2MzVUx4WVJmS2lMTmFITzZVMmtCSDBKTFpxbE5sZFJocWp5RnpCTlhCS182UzgzTkVzYW95MEJWdUZtSmItVmlBc1VkeDdZblRCMEdZaFJSdjFlOGxEWFM0TQ?oc=5"
       }
     ]
   },
   "sports": {
     "mavericks": {
-      "headline": "With Mavericks moving downtown, Wings want solutions from Dallas: CEO Greg Bibb - NBC 5 Dallas-Fort Worth",
+      "headline": "Dallas Mavericks Release Injury Report for NBA Cup Game vs. San Antonio Spurs - Yahoo Sports",
       "summary": "",
-      "source": "NBC 5 Dallas-Fort Worth",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNXzNGQ2hQcVdzQmFqSzVZaUxrRTlBNFE2ZW9PcC0yZ3ZIakkydC1sX0x0aldtcU9JSThrc2czN1RLbnVTdUNCWnBTMUJFb3hXTWx2d2FYOEthcHNQOF9iTVdrVWQzMDJQdVVJOW5ZZ0J5X2Rtc2ZTNEdFcEFLZU9EazQwQTVFMVpZYWZDQmZESndUQmxMRWhIMW0xOUNEY2tUMWFGWVpqRWl0Qm9lLXl3bXY1alDSAbwBQVVfeXFMUGZvbkZrdzNTeFNaQUJXcmdDcnN0MmpJNHBSb1lyNFhxamFnNmI3bjRyQ0VaaXU2c1VnMnBqU013VHdkS3JVREdaRl90WmtKYnVnQzB6aG5NeTQzaFJrd0NqUjFONWR2QWxCdFJrZ3Y0ZzZTUzRaeFZ1RXVEU3dlRV9DYmpET3g1dUp2SzBObC1IRk5aakpsSExvdXdTc19UTEd3a2QxcjFtNnhVVURNN04zZU5aWFczUldpWi0?oc=5"
+      "source": "Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjY3RzczeDY3US1zMzlYaGs4SUlGYS1NSDhvcWhPSGx1UHdGTGlkZU9LOGpxRDRoOEJhSmx1bVBMSkZYTWR5M214cU9MWE9RZUNkcUZka211Vlh3M0tPS1JkMEtXUjBETm5LSXZmZnF3TzA1M2tNMUF6Y1I1Ny1GUHVhdjV4OEtacDl1SkJ4RWpXLVpOc3c?oc=5"
     },
     "cowboys": {
-      "headline": "Mick Shots: Biggest shame of this 5-7 record - Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "headline": "Here We Goooo: Breaking down the Cowboys offense's biggest challenge yet - Dallas Cowboys | Official Site of the Dallas Cowboys",
       "summary": "",
       "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR0FqQlpEaEZmNTdobUYxbExQbXBBTjVhYjMybWxzWGkyT0ZsTkg5MU5zTXg0X2hjeUEtOXEzcEVZa1VXWGxkb3RCbGs4ejFNQVVxRkplREVYVzRwU00tck5vaFR2NXBWTnpaeHd4YjdnZFlfanowMmFwZkQ1SjZpdm1mUV8?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQXzQteEpEd0dOVnpXTVd3bTF6NXNIMFBDUjN5RHNWZHhMTVBBQXQzNTlWbDQ1dEJTdzZxeDJMbWx1MUowcnl4MXdCcVFFbHNPOFpRM3lGR1VsNE1QV0NyZjFrbl9VSGZ2eWRVWHJ6cERseGpZcG95UW1mTk9rM01DYWh2b0ZXRS1XMjc1SXAyLXdWWEl6am1pMUR2RlpyYndGdmdWWUJLUlB0UQ?oc=5"
     },
     "longhorns": {
-      "headline": "Football’s #NSD27 Headquarters - University of Texas Athletics",
-      "summary": "Football’s #NSD27 Headquarters University of Texas Athletics",
-      "source": "University of Texas Athletics",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03OEZRbTh2X0V5Vm42UDAzUnNEV1ViQlBpenp2X2pRdnZGRlR5dGZLYmRfWEFNTEptcnV6cUU4dEFVVjhQOHRLa2xCdDdtdWRnd2dsUEJNT3pIay1QZFZuOEFwcVhhd1pZSmZNeTNSc05xazFyUzRRcVRn?oc=5"
+      "headline": "No. 3 Texas vs. No. 1 Georgia: How to Watch, Odds, Injuries, and More - Sports Illustrated",
+      "summary": "",
+      "source": "Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWGFlYkN2WGxYOGpna3hnU0MxcjNUS0NqaHhPdE55a3YtZnVTZWMyMnBOcUY1M3paelBIbXlCbVdoeERUZFREcmpKTGozYXFzNnJKYWJvT3VPYWJsT05UUC13TU9ob1VGdjdRdXFTdWhaY1pMNUZEZXhYLTJaMEJTYTNqNTJrWHJlNDRpbTN0LWFLVUdFV2xBSFZXcDVnWWY0d0M1TFF4cw?oc=5"
     }
   }
 }
