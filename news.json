@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-04T19:57:24",
+  "updated": "2026-12-05T19:36:40",
   "tech": [
+    {
+      "tag": "AI",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on…",
+      "source": "",
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+    },
     {
       "tag": "AI",
       "title": "Trump is flip-flopping on Jensen Huang — or is he?",
@@ -14,16 +21,16 @@
       "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed…",
       "source": "",
       "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
-    },
-    {
-      "tag": "AI",
-      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the…",
-      "source": "",
-      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
     }
   ],
   "economy": [
+    {
+      "tag": "Economy",
+      "title": "U.S. job growth stalls in November with loss of 6,000 jobs",
+      "summary": "The U.S. job market stalled last month. Employers cut 6,000 jobs in November and job gains for September and October were revised down.",
+      "source": "",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6064911/u-s-job-growth-stalls-in-november-with-loss-of-6-000-jobs"
+    },
     {
       "tag": "Economy",
       "title": "How confidence hurts you (in sports betting)",
@@ -37,16 +44,16 @@
       "summary": "With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up.",
       "source": "",
       "link": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking"
-    },
-    {
-      "tag": "Economy",
-      "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
-      "summary": "New Yorker staff writer Jason Zengerle discusses his profile of Bessent, who made a fortune working for billionaire George Soros before becoming MAGA. He's now tasked with steering the U.S. economy.",
-      "source": "",
-      "link": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary"
     }
   ],
   "science": [
+    {
+      "tag": "Science",
+      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+      "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could…",
+      "source": "",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
+    },
     {
       "tag": "Science",
       "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
@@ -56,57 +63,50 @@
     },
     {
       "tag": "Science",
-      "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
-      "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has previously been shown to boost muscle…",
+      "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+      "summary": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed several high-tech alternatives, offering a potential way to…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm"
-    },
-    {
-      "tag": "Science",
-      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
-      "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The…",
-      "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm"
     }
   ],
   "politics": {
     "national": [
       {
         "tag": "National",
-        "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
-        "summary": "Hasan and his legal team had filed an emergency request to halt the execution late Wednesday night.",
+        "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+        "summary": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus"
+        "link": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter"
       },
       {
         "tag": "National",
-        "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
-        "summary": "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president.",
+        "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+        "summary": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material"
+        "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday"
       },
       {
         "tag": "National",
-        "title": "FBI interviews former USAID officials about documents newly posted on agency website",
-        "summary": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited.",
+        "title": "Historian Alexander Aviña examines Trump administration policies in Latin America",
+        "summary": "NPR's Eyder Peralta talks to Alexander Aviña, associate professor of Latin American history at Arizona State University, about the Trump Administrations policies in the region.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization"
+        "link": "https://www.npr.org/2026/12/05/nx-s1-6062156/historian-alexander-avina-examines-trump-administration-policies-in-latin-america"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "Washington’s Year-End Battles & Texas’ Changing Political Landscape - Houston Public Media",
+        "title": "EAST TEXAS POLITICS: Louie Gohmert on U.S. attorney nomination and whether he voted for Ken Paxton - KLTV.com",
         "summary": "",
-        "source": "Houston Public Media",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMmNHZFhZVEZCei1ZTzZOaURtY0YtbXZDTC1iUjBWekhGRk1XOEE0alpuTEVrQkF3ZngyQjZkbzV4UXV6Q3M1NXhtTlVOZlZzVkNCLURuRzZlUUhnVndJamtWcmVINUNleUZKWHRzbzBFSFNqWGxRQm9lcERyREFWSVBmTlBOZzRIYmg1akppdG1INXRpX0ZkNDNBNUoxSHU3X0tpSGFoNzllNmRCWmRxNGV2cm1ZUEJwNm5OaXFEN1JGU2ZwWTRPSTRWRTFrRndkOHR5YmZYSFZ5aW9yc2ZGQtIB6AFBVV95cUxQc2FLbVZIUTZXOE1RUUVtZnVyejFpWE5KVkZGdUZlVFU1NzhFOGF0TkZNZG5zRGR1dGg0YUVBcXJoQkMzejJTMjQ3ekpXdktqT20wY1diUF80Y1dhU0cyMVJGZzR6bUs5dl9zWllwbTFrdjJQLVI1NGVYek5sd0huWHhONTVEeVgySjl4eXJCbGUyREl4bTVQOGl2dnZRb3E3NUFJb3ZZdVBZQjVEd1hfSDRTUXcydzgyaGk4aUlFX1Q5UWl1cm5nZlN3LVNhSng2Zlk2Q0VReUk1S1hTYjg0SFBnbE9wZDRa?oc=5"
+        "source": "KLTV.com",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVmJhU1FtcnZZMEJ0WjdxMVhza1hIcDVPdTlsUWZXU3VFdnl3dXdvZXpwOVlIc29rTW5ZQm5QVmgwVC1uN010NnpETUdOZmVLOHpXWm5ZNmd4VEFqLVFkbWxJeDlBSWJwMEt2XzZUYmpNbDNhRGJrQnVXVlB6WC1sZDBhMWowM0U4NFRNMmI4REZ0bFViUHdEa3hjd3ZsUXF2VGJoMlJualZoRHAwOEE2ZENWazRpVzg00gHMAUFVX3lxTE54VWFhRWZnSHlwRHllQWs1WTBkaFNpX1RGZnRNcHV3RHNKMFlmcDRteWZQeVlLa0dkbGVDMnRuWlp5UUhyZW9vNEp0SDJhdEp4V2c3QXhUZVJSVWxpLVdjSVVJemtObTh0eW04Nlg3dE8xUmlHbmtuUTRjV3hwUlVYcEdScEtmcGpBTTd2N0dpVFA2WnBOUzc1YWN5UTRJNjhyeXFKWHNCM2YyZEtsNTU3ZGxOVlpjanI2Z2xtXzdITVRGVW1OaVJjU2ZTNg?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "New Voters Didn’t “California” My Texas: News Article - Independent Institute",
+        "title": "Gina Hinojosa | Texas Governor, Political Beliefs, Family, Education, & Biography - Britannica",
         "summary": "",
-        "source": "Independent Institute",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWXZBc0MwQ3Fia0U3VUpPOW5MdmdKaW5qMUtuaTN0YmU5VnVwWW1oekpNdERqR2wtUVJ3Y1VwRXk4QlFJY01DNFdRN09GbTdESVB3TEFLbktPaW1nRUVmdzc4Sk84Q0xSMHRrR2ttTjlBQWo4Wjhic0N1YXVzaklaY01xbldZbUU?oc=5"
+        "source": "Britannica",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwQjI5ZEFRQzVMV2VnMUl1XzVOdC1VSVVjWDJuWE5FUVFwYXZXUTE3M1JhSjF1bmJVMkVtTVhYQW5mZHJhZkVLYVFKbXNtb0toSzVmb2xqbU1aQ25UUjRz?oc=5"
       }
     ]
   },
@@ -142,31 +142,31 @@
       },
       {
         "tag": "Tracking",
-        "title": "Online anti-Indian hate spilling onto US streets, warns Hindu Group - New India Abroad",
+        "title": "Sikh man beaten in attack at gas station in Dallas - AsAmNews",
         "summary": "",
-        "source": "New India Abroad",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeHhKZmR2cWdNWnd4Uy1ydDRtUGl3aTY4NEtEQXY5d1d0N21rRm01RTFHVmRpM1R6Yk5YMkxBc283TlI5bnI5LV9OZHk2SUVZRTJucjZfZ21ET1Mxb1JZY1Z0ZXFCNFVpSjlmN0hyVFdhZ2MzVUx4WVJmS2lMTmFITzZVMmtCSDBKTFpxbE5sZFJocWp5RnpCTlhCS182UzgzTkVzYW95MEJWdUZtSmItVmlBc1VkeDdZblRCMEdZaFJSdjFlOGxEWFM0TQ?oc=5"
+        "source": "AsAmNews",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTVQyQzVwekZzeWd6SWFfU2s1cDU2a0NhZGZmR1VqX2wwbllUQl9IaktDdTM0S3hTaVA3UEIzOUplUkRzWnN5eVlBUUJQbW1FN0xnY0xqSnc3UkN6TVBJaWhhMzRXRlNjbzlheEFUR0lTMlJYM2J1bjN6UDVLeWMxYWt5Z1R0eTFwZ3YzdkdQYkdfUQ?oc=5"
       }
     ]
   },
   "sports": {
     "mavericks": {
-      "headline": "Dallas Mavericks Release Injury Report for NBA Cup Game vs. San Antonio Spurs - Yahoo Sports",
+      "headline": "Mavs chart transformational future in the heart of downtown Dallas - NBA.com",
       "summary": "",
-      "source": "Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjY3RzczeDY3US1zMzlYaGs4SUlGYS1NSDhvcWhPSGx1UHdGTGlkZU9LOGpxRDRoOEJhSmx1bVBMSkZYTWR5M214cU9MWE9RZUNkcUZka211Vlh3M0tPS1JkMEtXUjBETm5LSXZmZnF3TzA1M2tNMUF6Y1I1Ny1GUHVhdjV4OEtacDl1SkJ4RWpXLVpOc3c?oc=5"
+      "source": "NBA.com",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdlJuQ0ZnRFctVlJlaHg4eGhra21FT1VmeGdJQkFqWVdBd0JZbzFIVVpXYXU1eXhodHktTk1iajFwTkJsSmxETlJGb0FSVkNGeFZidS1WazVDNlQ0YXRrcFR4QkVvdy05RDFkRWhtcWtHUzJWNDFBeWN0a1pqMXpZaFVTenR1OHNZSUR1QnJEVk9QWlJjV3VzQlk2OGE?oc=5"
     },
     "cowboys": {
-      "headline": "Here We Goooo: Breaking down the Cowboys offense's biggest challenge yet - Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "headline": "Spagnola: No other choice but to run the table - Dallas Cowboys | Official Site of the Dallas Cowboys",
       "summary": "",
       "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQXzQteEpEd0dOVnpXTVd3bTF6NXNIMFBDUjN5RHNWZHhMTVBBQXQzNTlWbDQ1dEJTdzZxeDJMbWx1MUowcnl4MXdCcVFFbHNPOFpRM3lGR1VsNE1QV0NyZjFrbl9VSGZ2eWRVWHJ6cERseGpZcG95UW1mTk9rM01DYWh2b0ZXRS1XMjc1SXAyLXdWWEl6am1pMUR2RlpyYndGdmdWWUJLUlB0UQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2JMOGJCZmUzTHpycmhraVNsaExxTEZ5Z2QzZXIxMUdOc01EVGl1d1hZSzBNVm4tYV85VkFNSmRRSmNZX3l4ZFZER0h0NEFnb2JJMEU2bUYyWG03b1BDNnQxS3RtQU8tWV94bnZQSnRQVVNjbFZGRE85QVQtR0p1cEhNRHNnck0?oc=5"
     },
     "longhorns": {
-      "headline": "No. 3 Texas vs. No. 1 Georgia: How to Watch, Odds, Injuries, and More - Sports Illustrated",
+      "headline": "Texas Longhorns @ Georgia Bulldogs: Live game updates, stats, play-by-play - Yahoo Sports",
       "summary": "",
-      "source": "Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWGFlYkN2WGxYOGpna3hnU0MxcjNUS0NqaHhPdE55a3YtZnVTZWMyMnBOcUY1M3paelBIbXlCbVdoeERUZFREcmpKTGozYXFzNnJKYWJvT3VPYWJsT05UUC13TU9ob1VGdjdRdXFTdWhaY1pMNUZEZXhYLTJaMEJTYTNqNTJrWHJlNDRpbTN0LWFLVUdFV2xBSFZXcDVnWWY0d0M1TFF4cw?oc=5"
+      "source": "Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMkdzY0d0OUpZbnRrTVYwVkhSZ2hmUDlfNEZKdkY5d1lUaEdaREFqd0MwMHVlN09CTWlOLWctMFBNM3I1TkZmSkw2WlRfNVBKY2F0akdpelB6b3IydFI5THRkb0YtMEJGMDJ2SXY0aXZlc29pbnlhTnpXWHd0dXNpQ3V6VQ?oc=5"
     }
   }
 }
