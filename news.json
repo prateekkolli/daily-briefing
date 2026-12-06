@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-05T19:36:40",
+  "updated": "2026-12-06T19:33:13",
   "tech": [
     {
       "tag": "AI",
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on…",
+      "title": "Apple could build an App Store for AI agents",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company…",
       "source": "",
-      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
     },
     {
       "tag": "AI",
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day…",
+      "title": "YouTube is demonetizing AI music",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators…",
       "source": "",
-      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
     },
     {
       "tag": "AI",
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed…",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play…",
       "source": "",
-      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
     }
   ],
   "economy": [
@@ -56,57 +56,57 @@
     },
     {
       "tag": "Science",
+      "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+      "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four decades, researchers have known that heating plasma beyond a critical threshold…",
+      "source": "",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm"
+    },
+    {
+      "tag": "Science",
       "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
       "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats from above may have helped shape the evolution of human cooperation and…",
       "source": "",
       "link": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
-    },
-    {
-      "tag": "Science",
-      "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
-      "summary": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed several high-tech alternatives, offering a potential way to…",
-      "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm"
     }
   ],
   "politics": {
     "national": [
       {
         "tag": "National",
-        "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
-        "summary": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
+        "title": "Politics chat: Huang hearing, G20 summit, Schumer's last term",
+        "summary": "It's looking to be a busy final few weeks of the 119th Congress, and the next two years will be the last for Sen. Chuck Schumer, D-N.Y.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter"
+        "link": "https://www.npr.org/2026/12/06/nx-s1-6065234/politics-chat-huang-hearing-g20-summit-schumers-last-term"
       },
       {
         "tag": "National",
-        "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
-        "summary": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
+        "title": "​Democratic leader Chuck Schumer to retire at the end of 2028",
+        "summary": "Schumer said in a Sunday speech that it was time to \"pass the baton\" to the next generation.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday"
+        "link": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028"
       },
       {
         "tag": "National",
-        "title": "Historian Alexander Aviña examines Trump administration policies in Latin America",
-        "summary": "NPR's Eyder Peralta talks to Alexander Aviña, associate professor of Latin American history at Arizona State University, about the Trump Administrations policies in the region.",
+        "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
+        "summary": "Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and trying to start a new life.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/05/nx-s1-6062156/historian-alexander-avina-examines-trump-administration-policies-in-latin-america"
+        "link": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "EAST TEXAS POLITICS: Louie Gohmert on U.S. attorney nomination and whether he voted for Ken Paxton - KLTV.com",
-        "summary": "",
-        "source": "KLTV.com",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVmJhU1FtcnZZMEJ0WjdxMVhza1hIcDVPdTlsUWZXU3VFdnl3dXdvZXpwOVlIc29rTW5ZQm5QVmgwVC1uN010NnpETUdOZmVLOHpXWm5ZNmd4VEFqLVFkbWxJeDlBSWJwMEt2XzZUYmpNbDNhRGJrQnVXVlB6WC1sZDBhMWowM0U4NFRNMmI4REZ0bFViUHdEa3hjd3ZsUXF2VGJoMlJualZoRHAwOEE2ZENWazRpVzg00gHMAUFVX3lxTE54VWFhRWZnSHlwRHllQWs1WTBkaFNpX1RGZnRNcHV3RHNKMFlmcDRteWZQeVlLa0dkbGVDMnRuWlp5UUhyZW9vNEp0SDJhdEp4V2c3QXhUZVJSVWxpLVdjSVVJemtObTh0eW04Nlg3dE8xUmlHbmtuUTRjV3hwUlVYcEdScEtmcGpBTTd2N0dpVFA2WnBOUzc1YWN5UTRJNjhyeXFKWHNCM2YyZEtsNTU3ZGxOVlpjanI2Z2xtXzdITVRGVW1OaVJjU2ZTNg?oc=5"
+        "title": "Inside Texas Politics - KVUE",
+        "summary": "Inside Texas Politics KVUE",
+        "source": "KVUE",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWXJMaHNyQzRsOHpLTndRWHdmZXRlRFZSNzRPZkxyNXBsS2V0VEdQcjN6VDEwbUo0SkFOZnNVaVI4Sk9sczlyZTJyd0x4eWp5SmhfMWVPQnZ1eGJoRFhTYmJHeDZiX0dxTHlsN0RZUHRPS1JOaHA4anNaeHZQb3NLVk85REJFaklHQnlHTlp1Q0MydC1RanRzaXdGSlkzQlJPY0R1LVdkem1XZw?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "Gina Hinojosa | Texas Governor, Political Beliefs, Family, Education, & Biography - Britannica",
+        "title": "James Talarico and the Politics of Restraint - The Atlantic",
         "summary": "",
-        "source": "Britannica",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwQjI5ZEFRQzVMV2VnMUl1XzVOdC1VSVVjWDJuWE5FUVFwYXZXUTE3M1JhSjF1bmJVMkVtTVhYQW5mZHJhZkVLYVFKbXNtb0toSzVmb2xqbU1aQ25UUjRz?oc=5"
+        "source": "The Atlantic",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRUdQdU9iVF9XT0JrVUwwRGF6OXFaX3hPaWpUSjdVRkRKU3UzY3lTLVVwQnlKYm5ET1UzYmhjbDg1Qm5JVmQtb0M2MF9Rc0VjU293aXFlbmw0dWxEYmpVNUR5ekI3ODF2cWRUdHFiU09zd1VvWG9KZHdvdkxwMm9seHkzNUFBbE1DRjRocGxuRUg?oc=5"
       }
     ]
   },
@@ -142,31 +142,31 @@
       },
       {
         "tag": "Tracking",
-        "title": "Sikh man beaten in attack at gas station in Dallas - AsAmNews",
+        "title": "Online anti-Indian hate spilling onto US streets, warns Hindu Group - New India Abroad",
         "summary": "",
-        "source": "AsAmNews",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTVQyQzVwekZzeWd6SWFfU2s1cDU2a0NhZGZmR1VqX2wwbllUQl9IaktDdTM0S3hTaVA3UEIzOUplUkRzWnN5eVlBUUJQbW1FN0xnY0xqSnc3UkN6TVBJaWhhMzRXRlNjbzlheEFUR0lTMlJYM2J1bjN6UDVLeWMxYWt5Z1R0eTFwZ3YzdkdQYkdfUQ?oc=5"
+        "source": "New India Abroad",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeHhKZmR2cWdNWnd4Uy1ydDRtUGl3aTY4NEtEQXY5d1d0N21rRm01RTFHVmRpM1R6Yk5YMkxBc283TlI5bnI5LV9OZHk2SUVZRTJucjZfZ21ET1Mxb1JZY1Z0ZXFCNFVpSjlmN0hyVFdhZ2MzVUx4WVJmS2lMTmFITzZVMmtCSDBKTFpxbE5sZFJocWp5RnpCTlhCS182UzgzTkVzYW95MEJWdUZtSmItVmlBc1VkeDdZblRCMEdZaFJSdjFlOGxEWFM0TQ?oc=5"
       }
     ]
   },
   "sports": {
     "mavericks": {
-      "headline": "Mavs chart transformational future in the heart of downtown Dallas - NBA.com",
+      "headline": "Dallas Mavericks vs Chicago Bulls Jan 25, 2027 Game Summary - NBA.com",
       "summary": "",
       "source": "NBA.com",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdlJuQ0ZnRFctVlJlaHg4eGhra21FT1VmeGdJQkFqWVdBd0JZbzFIVVpXYXU1eXhodHktTk1iajFwTkJsSmxETlJGb0FSVkNGeFZidS1WazVDNlQ0YXRrcFR4QkVvdy05RDFkRWhtcWtHUzJWNDFBeWN0a1pqMXpZaFVTenR1OHNZSUR1QnJEVk9QWlJjV3VzQlk2OGE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxNOFlFaVlTbERMdVhfb0lxM1RseTVVeTZsM21MMWRnRG1EdUJwWGJfZjJ1ekJsanhDV1VjcE9zdWxTMm4wLTNNak1wTWd1VXlaSGc2VmFlSzdERDFzekxIeUZqd2h2QkpoS0xEWDJQSjNiQVFqbWlkdl85bW9JaGZzOTd2SG96R1pCb19UcFdSZU5pSzBMcDJHdEVvWDk3ZlZWSjZCejFVZndkbUtmQkdhOVdMS3lwMHBham04Sl9uODQxSUE0LWFsaldidDFIVV9vSHdNZnFpZE5pSnRXM2s5MFFCUGxPbnY0ZXFRcWN1T0swRk42aFVZbVV3bEIwLXRlOTdrTkQzNUxtVGFjUC1lUS1JU1JicHk3cU9hZTFGTmltaVNiLU5uYUtmR2RnYWFiWFVzTzJqZklPSldvVEY0MnBMV0dIMl9udG5YRmlTSFdEQlJMQ2lIa0hNMlRxVmdxNkFmaDh1NTQ1d0l2ajk0RC1tV0syUmcyNGN2bzBhMGpmNTVnc2lhUGwxNzVrMlpJWm5ybzVibXFNMF94R3BCaDBMT1FlQ05EaS1KSmI4MU1CZ3gwUjRLTEZGQzRPU3FSTlVOdU5rRGtLQnNPby1YUW1KZy1XWFl5SVZSOGxtc2NzTXljay1qaHB5N2Z0Tno0RDNuSGlqOGNHcDRiYnktMDBNMGFEVjdGQmF5aFRNRk9OdnB6WVF6c0NTaXA2d2RQMlIxTmJwOGlLQQ?oc=5"
     },
     "cowboys": {
-      "headline": "Spagnola: No other choice but to run the table - Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "headline": "Dallas Cowboys' Hunter Luepke a Victim of 'No Fun League' After Hefty Fine - Sports Illustrated",
       "summary": "",
-      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2JMOGJCZmUzTHpycmhraVNsaExxTEZ5Z2QzZXIxMUdOc01EVGl1d1hZSzBNVm4tYV85VkFNSmRRSmNZX3l4ZFZER0h0NEFnb2JJMEU2bUYyWG03b1BDNnQxS3RtQU8tWV94bnZQSnRQVVNjbFZGRE85QVQtR0p1cEhNRHNnck0?oc=5"
+      "source": "Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOVVvSDE5bEp6RmhNV19USnhvb3NFRml2b1BVdzhtbXhudjR1Y0FwWThNdWR1VFdhNnI4WDAzcFRPc1hVcEpPci1XTDdBdUdwaGZlZE9pTXdIbkw5N0dLR3Fyc2ducU5MNDctZk9pRFFidkFJOER5Q3ZZRDdVTzVQRjZxOW12MDkycUVWQ2ZHSF83MjRUNHl4bW9tNGg?oc=5"
     },
     "longhorns": {
-      "headline": "Texas Longhorns @ Georgia Bulldogs: Live game updates, stats, play-by-play - Yahoo Sports",
+      "headline": "Texas Longhorns Earn No. 5 Seed in Final College Football Playoff Bracket - Sports Illustrated",
       "summary": "",
-      "source": "Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMkdzY0d0OUpZbnRrTVYwVkhSZ2hmUDlfNEZKdkY5d1lUaEdaREFqd0MwMHVlN09CTWlOLWctMFBNM3I1TkZmSkw2WlRfNVBKY2F0akdpelB6b3IydFI5THRkb0YtMEJGMDJ2SXY0aXZlc29pbnlhTnpXWHd0dXNpQ3V6VQ?oc=5"
+      "source": "Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUzgxeE51WmU5Q045cDBqcXpNRUNlcXpjM0JteFpGQ3RFNlVHNUxVWXJJTmNEQ19UZXc1RGxCa29qOGVKTkRycnI3QU5hWmJOdXRHcU1jbUJTb0hHQU9pOTNTMW9LN1J4akV3RGEtOExwRTdUOVBCTkFYbHkwaHYxLVJ5ajN6RnpqQkdiS1h0OFhQQVR6Y1gwS05hamFqWUduZ0dJUGhnLXY1VzBadklVVnVMODI?oc=5"
     }
   }
 }
