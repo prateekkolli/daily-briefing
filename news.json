@@ -1,29 +1,36 @@
 {
-  "updated": "2026-12-08T00:52:03",
+  "updated": "2026-12-08T22:40:31",
   "tech": [
     {
       "tag": "AI",
-      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share…",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
     },
     {
       "tag": "AI",
-      "title": "Welcome to the age of AI paranoia",
-      "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of…",
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals,…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia"
+      "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
     },
     {
       "tag": "AI",
-      "title": "Apple could build an App Store for AI agents",
-      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company…",
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+      "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
     }
   ],
   "economy": [
+    {
+      "tag": "Economy",
+      "title": "Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?",
+      "summary": "Most economists and demographers are warning that U.S. population declines will have severe consequences. The Trump administration is hailing it as a win.",
+      "source": "",
+      "link": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline"
+    },
     {
       "tag": "Economy",
       "title": "U.S. job growth stalls in November with loss of 6,000 jobs",
@@ -37,76 +44,69 @@
       "summary": "Sports gamblers already think they're making more money on average than they are. But a study shows this type of bet is particularly costly.",
       "source": "",
       "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting"
-    },
-    {
-      "tag": "Economy",
-      "title": "New hires need critical-thinking skills more than AI tricks, companies say",
-      "summary": "With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up.",
-      "source": "",
-      "link": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking"
     }
   ],
   "science": [
     {
       "tag": "Science",
-      "title": "Popular sleep supplement linked to a 90% higher risk of heart failure",
-      "summary": "Long-term melatonin use has been linked to a substantially higher risk of heart failure, hospitalization, and death in a large preliminary study of adults with chronic insomnia. The surprising findings raise concerns about the long-term safety of one of the world's most popular sleep supplements,…",
+      "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+      "summary": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds while chemically dismantling much of their extraordinarily durable structure.",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm"
     },
     {
       "tag": "Science",
-      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
-      "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could…",
+      "title": "Saturn’s icy moon may be making alien life easier to find",
+      "summary": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individual ice grains. If…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm"
     },
     {
       "tag": "Science",
-      "title": "Stretching diamonds unlocks a hidden quantum power",
-      "summary": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors. Researchers discovered that stretching or compressing diamond predictably alters the light emitted by these defects, effectively turning them into microscopic measuring instruments.",
+      "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
+      "summary": "MIT physicists have brought a surprisingly large object to the brink of the quantum world simply by measuring its movements. Using laser light and sophisticated data filtering, the researchers stripped away much of the ordinary vibrational noise in a mechanical beam about as long as the width of a…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm"
     }
   ],
   "politics": {
     "national": [
       {
         "tag": "National",
-        "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
-        "summary": "The White House has confirmed reports that it plans to fund President Trump's D.C. arch with $300 million from a recent settlement with TikTok over children's privacy violations.",
+        "title": "Pentagon signals it's ready to halt aid to Ukraine as government shutdown looms",
+        "summary": "The Trump administration has been saying that if the government shuts down, countries like Ukraine would bear the brunt.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-wants-to-fund-his-arch-with-tiktok-settlement-money-critics-call-it-illegal"
+        "link": "https://www.npr.org/2026/12/08/nx-s1-6069519/pentagon-signals-its-ready-to-halt-aid-to-ukraine-as-government-shutdown-looms"
       },
       {
         "tag": "National",
-        "title": "What DSA-backed lawmakers might learn from the rise of Alexandria Ocasio-Cortez",
-        "summary": "Alexandria Ocasio-Cortez has set a template for how a political outsider can build influence within a system they want to change — one that could offer a roadmap for a crop of incoming DSA lawmakers.",
+        "title": "Ex-head of USAID responds to Trump administration posting agency's internal documents",
+        "summary": "NPR's Sacha Pfeiffer talks with Samantha Power, who led USAID during the Biden administration, about the Trump administration's sharing of internal USAID documents.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/07/nx-s1-5946873/what-dsa-backed-lawmakers-might-learn-from-the-rise-of-alexandria-ocasio-cortez"
+        "link": "https://www.npr.org/2026/12/08/nx-s1-6068640/ex-head-of-usaid-responds-to-trump-administration-posting-agencys-internal-documents"
       },
       {
         "tag": "National",
-        "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
-        "summary": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
+        "title": "How AOC 'exploded the possibility' of who can be in politics",
+        "summary": "NPR's Sacha Pfeiffer talks with journalist Rebecca Traister, who has covered Alexandria Ocasio-Cortez in Congress, about the announcement that she will run for Senate in 2028.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
+        "link": "https://www.npr.org/2026/12/08/nx-s1-6069485/how-aoc-exploded-the-possibility-of-who-can-be-in-politics"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "Muslims, South Asians in Texas hope their time as political targets is ending - NPR",
+        "title": "TribCast: How will Democrats reshape Texas education? - The Texas Tribune",
         "summary": "",
-        "source": "NPR",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeTByejFkSVN6U2tja05hNkZ5MjZremctR0ZYU05XVi16Y2tFYTZlbUMzdXdicFoxeTd5ek9kbkFXUFZRZEVfV0VXVVl0ZUthUWlrMmppcTBKczBnYm5SNTdyWXk1WmxVcUk3N2Jwb05hQzhQWVhkRnpjcmlCN3BqUUR3WDQ4WDNiOWhpakxaa3FYNzlTYXllZ1NNMTVuWjJpem8tTktSQUVrLW40dTZyRVdBYVp5SkVrR3BkX1Jn?oc=5"
+        "source": "The Texas Tribune",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMW95SXNUWXMyMEtvUVFiTzNlNkdubW42U2Rub21oUzRsN204cjZoUWpWSGx6dTllWmI2TWZmSF9KeW55cF9mMndfX1k1Tlo3eW96X1dkUzFPNEN5TWJ3OEt6b1BSeGx1aDduLU5XVVI5MUJFYnlhaXZ4a0lRbkRNNHUtU19ZRUts?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "What powers will Texas’ new Democratic lieutenant governor have? That depends on the GOP-controlled Senate. - Houston Public Media",
+        "title": "Texas General Land Office backs Big Bend area landowners in border wall legal fight - Houston Public Media",
         "summary": "",
         "source": "Houston Public Media",
-        "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQUE9CdEhFQ19oRC0xWkpDR2IzNlA2cTNyMG5LSXNWWlRLWDZ5SElCZFR2aXlGWnRqbXZJZ19nVWc3czEyWjFSSnlRWklrVEN0OTFVWmRSdV90VmhSdTVTZnBaOHdNSzBPVzAwTWs1WnNjRy1sbFFTQlVhSC1QeEhKZkRPSXNVM0M2cUg1cjQ0cG9IT3F2SlhQdDNQcHMtQ1k5VlBDX1ZiaHZabFBHOHR3cElBOWxEbjhYRTFQWmFfajFUNjJ6OXJMYmlhbVh3ckVRalh0RmxmWG1faTU5VjZwekM5WXBlY2pSVmpDd0JVNVFSLXhObTU4aGU0VHhEdFgwZFFZalhtcXJ6TFJnUnfSAZYCQVVfeXFMTWNvcHNVRTZpZHJBbnRVWnIzSG05SlpFX3lnbzd2azBtSHIyVmxDOXd3azlmd1Q5SlJiM3ZxVUVkcnZuTnZuX2x4RWxnbXdxUlVMaEhnTHAwYWRmU21BSXpXeXJyeXBrbEhOZHhaSUMxZ1c4WnY2aUtrNXlvZVpGWV82Z21PYzZRbkw0aWlDTG1VY3NHMzZ6dHVSdVhybzBzTkFHUnM4R3V6U0dsUHVqNXJGOUs4Z0JDN012S0owdG52cEpRZTJjbVd5T0J2bEt3NkFSYXFNLUN2WnJ1amxldTBNVWk4TVZQQ2EzakFESHZTXzJHb1paZ1N4Wm5IV2haYVZxdUFvOUZSM29EQnVCSFFRMzdIeGc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPV1o1UGV1TkJMeXljWXZYeFdkRlhEVGJ4NDhOSHRpMFhST2Q5SVJUYy15R3M4MUYzY1U0NVdFWk85SW9EWnNRYW82STI1SEN2cVJzUks2SnRsYTNvT1JDd05ydEtkT3o5bENCcHVKRDFHVExzclJxTF8wN3NiOElTWWxpOXAySXYwYmhua3NnWFRJQzJvS3VpOFZuc202cDRjY3Q3Tnc5ZkJQeGFpTnl5eDNwdUxvYk50TmE3emdKcm9yeUMyOWpqbjhPWDNRZkNwRXczNmJnLTd5WnVjV2dyWERRVlJFazVvZ3hHem4zWnlraFByN0xTaDZCMk1FRXBfSnfSAYoCQVVfeXFMTUVXMXFZdVFTNzdRT1R2U29jQmJXZkZqWmQ5OV9tZVZQTlRNUnJ0Nm4yT2pKZ3FJaG1wX0lfeHo2NnlCdjlEMDBIM0wzRTRrdk5vRjdEa3dKTDhTS2Fhc243LWo5R3ZTR3UzdHlmY1JaM0E0UDRaWll0VFVVanZRM01RNmFWLUdnU1R5ZWk1WnNBLVV0NjJ6aG5rZTdsX1VtbGJXSERKdVJLZ2FqMDJnLW52UjV3bHFOM203eF9PRE9HM0tLVGJHU1VsSUZWS2w1Vm96Uk1qSmxrM2N6dl9tRUFkS2RPVC1SdERsMm5iQ1IyQkZxdHNwSWtVb2x4SUFiOUF5UXVkbHIySlE?oc=5"
       }
     ]
   },
@@ -128,6 +128,13 @@
     "items": [
       {
         "tag": "Tracking",
+        "title": "Fact File: Rise in online anti-South Asian hate has real-world consequences - thecanadianpressnews.ca",
+        "summary": "",
+        "source": "thecanadianpressnews.ca",
+        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUEtsa25MbzJ0dUpheUY3VFBaOGJZMTNrTFl3cGo4WUY0Q04zNWVfM3lVR0c3TTB4d18xVWxucFR5ZFlDOS1ZRF9nQnl1ZG9BdGltY3c5RzJNU0JwUEIwMzdrb0ZVRFQtRUpLMThKdFBqblJuQVlUdDgyWXEzb0lMeVhlUVhCWFFnTV83Q01BU21ZZnBqOG5RWGR1ZHVZMG0zaGlzV19mT0c4eUlVQnZxT0tWX0xKRG00WVpQNkl1UVM3X0gxZ0R1RUZRcGt0T2d1TmNRTlQ1ZGtfWWZvTmpTc2k2bG9sdTh0YmRXWWpva1lpX0pqS3BXNlY1dw?oc=5"
+      },
+      {
+        "tag": "Tracking",
         "title": "Facing Rising Threats, Hindus Update Temple Security With the Help of Synagogues - Interfaith America",
         "summary": "",
         "source": "Interfaith America",
@@ -139,42 +146,27 @@
         "summary": "",
         "source": "Center for the Study of Organized Hate (CSOH)",
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FR3hQSmJTM3pGWFpTcjNjY3BjQVY5RDExYkllN2lXaGZVRXJMcXRaRzlMcWJ0ZzNwYk45VkFKUk04YVFxMWw2VGlkbjF1eEVvbFIzY0JmbkVKRVgwOGh2cnRMejFBLW9sQXVranJNbmR0N042?oc=5"
-      },
-      {
-        "tag": "Tracking",
-        "title": "The politics of a near tragedy - Chicago Reader",
-        "summary": "The politics of a near tragedy Chicago Reader",
-        "source": "Chicago Reader",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnbW4xazQ0cVR1OW5pOUdIR09UNVMxNHBRM2o4RlN1U3JKNEZ2ZElNSEpNeTlrSzZCSGtyWi1uMFpQdzZvejVtLUY5SC1sb19OS1Qwdmdab2hCdVVrbHdBTjlCVU1PU0h1MFo3NnBhdw?oc=5"
       }
     ]
   },
   "sports": {
     "mavericks": {
-      "headline": "‘Looking At Us’: Dusty May Uses Dallas Mavericks’ 5-Day Break To Fix Defense, Test Lineups - Dallas Hoops Journal",
+      "headline": "Dallas Mavericks Reportedly Passed on Better Offers to Trade Anthony Davis - Sports Illustrated",
       "summary": "",
-      "source": "Dallas Hoops Journal",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PR2h2ZXNXc19nWE9YT25DRmlaVWRVaVZvQnNENl9PTW94RXhvTkg3ZWQ4b0h5dXRLeDhsZ2J6VGhwdjJmWmVPeXpMaW90Qjh4aG5kSHFXTkFWMmVfZEdMbEdpOWhWaWZhUkR6bXNTbGM5YU1wUW1Z?oc=5"
+      "source": "Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQVI1LTVndlFxZnVuMFJWb0xhTTFQVWdtU2puM01fejRyX2tTZnJsMmhfVEt4NWk0N3FIMFduWDUzOTBDTGFZNHNUSjlNeHVWSWpDbGRPd2xBb0xiMW5mZU1PUEV2ZVoydjcybzRvTHA0U0tGLVJydWpSUWdEa05fVE9LZXJwR0VnMUthWFZPeG9lUFZhUVFyeVY3MmdwNkR6TTQ2Y2p3YmlUUXM?oc=5"
     },
     "cowboys": {
-      "headline": "Week 13 Monday night inactives: Dallas Cowboys at Seattle Seahawks - NFL.com",
+      "headline": "Pic 6: Cowboys' run defense, blitz pickup woes continue vs. Seahawks - Dallas Cowboys | Official Site of the Dallas Cowboys",
       "summary": "",
-      "source": "NFL.com",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaU1tNW1iaHJiZUd6dlpfU3B4dWdhSlo0ZGQ3SlVkMmkzTzZOOEpueUtkMXFDNFo5QzQ0Z3otdVBwU1VrSU9uaUpIeHQxNkNMTDVtRXZEVVJwT0cwaUdNLUNGT3c0Q3RDazF6V1pvRldDaFAxbUkwcHlMMzZ3VDY4V1RLY2h4XzVLeGxwR2VyOGFxcVNB?oc=5"
+      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN1lQcmRzN3A3b05ZV0FsTXRXWUNTZkpRSWx3Y1BRT2E1M05xUFZiUjl3MTV1T3h2R0dHUHpIWko0NWM4Sy1HQ05QclQ2aVhReGh6NTVTdGh0WG9Kek1XblBWUTFUdG1CYUx3NFpXdjlRYmdCR3YxY0hkS3FkOEJmN3JoQVY0bmpMNTBXakg1SkNoV01XQXRiWEpHd2FMUHJi?oc=5"
     },
     "longhorns": {
-      "headline": "A new stage for Austin: Introducing Longhorn Live - University of Texas Athletics",
+      "headline": "A first-round bye may be the right kind of break for Texas - Burnt Orange Nation",
       "summary": "",
-      "source": "University of Texas Athletics",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZFE4N0FTdVdkeFg0NElpSF9obWdpbmZUb1JoWGxDaTVldUpYWTJGUmVpNUdlUWtJNzYyV1Rwa2VjYzEzckY1aU5LTUlWVlpZd3l0QlRzODk5RDNlLUR1MGNia2JGSWFtWEx1R3FYWEZVakxzSWFRdDk4Mi1NY0ZMX0hadmFlbzFLLVBIeEwwR1Vkblhmc3E4a3FkckNrSk1UU25jOGJ0bXVpUQ?oc=5"
+      "source": "Burnt Orange Nation",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEVJSmp0YkU5WUppY2lGTWNURUZaMml3eldGU00xRUExZEpPN0hxRmpBMlNtSUJ5dkVJcGtuZFpqLVdJLUJBSTZkNnNKSzd5N3NWYlVzbUpLRGVlbWVPd2xwYjkyYkgwbm1GNXNNWUxsMVlmeWoxRWxTbExFbDE1R1h1dXpDMmtPM00zYm96OVB1SkJXdnRRV1Z4Z09YVGlobTlsZms1dlJSWHJqUURfd2pzODItSFlBM1E?oc=5"
     }
-  },
-  "breakingSports": [
-    "What makes Seahawks star Jaxon Smith-Njigba the best receiver in the NFL? We asked around",
-    "From deep needles to red-light therapy: How CeeDee Lamb stays healthy no matter the cost",
-    "Ohio State WR Smith joined by QBs Dampier, Lopez and Mensah as Heisman finalists",
-    "DeBoer staying at Alabama, has 'no interest' in leaving for 'any other job'",
-    "Porter's claims league knew about gambling addiction 'not accurate,' league says",
-    "Eagles' Hurts making positive progress in recovery from blood clots, agent says"
-  ]
+  }
 }
