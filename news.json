@@ -1,112 +1,112 @@
 {
-  "updated": "2026-12-08T22:40:31",
+  "updated": "2026-12-10T01:49:51",
   "tech": [
     {
       "tag": "AI",
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The…",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
     },
     {
       "tag": "AI",
-      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals,…",
+      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the…",
       "source": "",
-      "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+      "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare"
     },
     {
       "tag": "AI",
-      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT…",
+      "title": "The transition to post-quantum cryptography is urgent but confusing",
+      "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about…",
       "source": "",
-      "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
     }
   ],
   "economy": [
     {
       "tag": "Economy",
-      "title": "Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?",
-      "summary": "Most economists and demographers are warning that U.S. population declines will have severe consequences. The Trump administration is hailing it as a win.",
+      "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+      "summary": "The Federal Reserve raised its benchmark interest rate by a quarter percentage point in an effort to bring rising prices under control — despite President Trump's call for lower rates.",
       "source": "",
-      "link": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline"
+      "link": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation"
     },
     {
       "tag": "Economy",
-      "title": "U.S. job growth stalls in November with loss of 6,000 jobs",
-      "summary": "The U.S. job market stalled last month. Employers cut 6,000 jobs in November and job gains for September and October were revised down.",
+      "title": "Federal Reserve expected to raise interest rates",
+      "summary": "The Federal Reserve is expected to raise interest rates Wednesday in an effort to combat inflation. The move could make borrowing money for a car or carrying a balance on a credit card more expensive.",
       "source": "",
-      "link": "https://www.npr.org/2026/12/04/nx-s1-6064911/u-s-job-growth-stalls-in-november-with-loss-of-6-000-jobs"
+      "link": "https://www.npr.org/2026/12/09/nx-s1-6069514/federal-reserve-expected-to-raise-interest-rates"
     },
     {
       "tag": "Economy",
-      "title": "How confidence hurts you (in sports betting)",
-      "summary": "Sports gamblers already think they're making more money on average than they are. But a study shows this type of bet is particularly costly.",
+      "title": "How the Fed raising rates might affect the economy",
+      "summary": "NPR's A Martinez speaks with Jason Furman, former chairman of the Council of Economic Advisers, about potential repercussions if the Federal Reserve raises its benchmark interest rate.",
       "source": "",
-      "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting"
+      "link": "https://www.npr.org/2026/12/09/nx-s1-6069525/how-the-fed-raising-rates-might-affect-the-economy"
     }
   ],
   "science": [
     {
       "tag": "Science",
-      "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
-      "summary": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds while chemically dismantling much of their extraordinarily durable structure.",
+      "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
+      "summary": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside geological faults, gradually weakening them without directly causing a rupture. This…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm"
     },
     {
       "tag": "Science",
-      "title": "Saturn’s icy moon may be making alien life easier to find",
-      "summary": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individual ice grains. If…",
+      "title": "Man starts seeing his cat’s eyes on human faces after brain surgery",
+      "summary": "A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with reality. Scientists are using AI to recreate his extraordinary visual experiences and better understand the brain’s mysterious face-processing…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm"
     },
     {
       "tag": "Science",
-      "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
-      "summary": "MIT physicists have brought a surprisingly large object to the brink of the quantum world simply by measuring its movements. Using laser light and sophisticated data filtering, the researchers stripped away much of the ordinary vibrational noise in a mechanical beam about as long as the width of a…",
+      "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+      "summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos. Even more intriguingly, neutrinos…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm"
     }
   ],
   "politics": {
     "national": [
       {
         "tag": "National",
-        "title": "Pentagon signals it's ready to halt aid to Ukraine as government shutdown looms",
-        "summary": "The Trump administration has been saying that if the government shuts down, countries like Ukraine would bear the brunt.",
+        "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+        "summary": "In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/08/nx-s1-6069519/pentagon-signals-its-ready-to-halt-aid-to-ukraine-as-government-shutdown-looms"
+        "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary"
       },
       {
         "tag": "National",
-        "title": "Ex-head of USAID responds to Trump administration posting agency's internal documents",
-        "summary": "NPR's Sacha Pfeiffer talks with Samantha Power, who led USAID during the Biden administration, about the Trump administration's sharing of internal USAID documents.",
+        "title": "82 attorneys' law licenses are suspended over tampered bar exam scores in Arkansas",
+        "summary": "In Arkansas, an official has been accused of changing scores on the state bar exam. Aas a result, 82 attorneys will be unlicensed. NPR's Sacha Pfeiffer speaks with Tess Vrbin of the Arkansas Advocate.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/08/nx-s1-6068640/ex-head-of-usaid-responds-to-trump-administration-posting-agencys-internal-documents"
+        "link": "https://www.npr.org/2026/12/09/nx-s1-6069818/82-attorneys-law-licenses-are-suspended-over-tampered-bar-exam-scores-in-arkansas"
       },
       {
         "tag": "National",
-        "title": "How AOC 'exploded the possibility' of who can be in politics",
-        "summary": "NPR's Sacha Pfeiffer talks with journalist Rebecca Traister, who has covered Alexandria Ocasio-Cortez in Congress, about the announcement that she will run for Senate in 2028.",
+        "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
+        "summary": "With a shutdown deadline fast approaching, the House on Wednesday passed a narrowly-tailored stopgap plan to keep the government open, while the Senate struggled to make progress on a broader bill.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/08/nx-s1-6069485/how-aoc-exploded-the-possibility-of-who-can-be-in-politics"
+        "link": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "TribCast: How will Democrats reshape Texas education? - The Texas Tribune",
+        "title": "With weeks left in office, Comptroller Don Huffines hires former Abbott adviser Nate Schatzline - The Texas Tribune",
         "summary": "",
         "source": "The Texas Tribune",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMW95SXNUWXMyMEtvUVFiTzNlNkdubW42U2Rub21oUzRsN204cjZoUWpWSGx6dTllWmI2TWZmSF9KeW55cF9mMndfX1k1Tlo3eW96X1dkUzFPNEN5TWJ3OEt6b1BSeGx1aDduLU5XVVI5MUJFYnlhaXZ4a0lRbkRNNHUtU19ZRUts?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT0dWWktnak54ZEtHR1lqM0VKdzVFaG9zV1dTbzJ3bjZQdERmR09KRWV3dWpVd09qOXc0TTlfd1Vwc3pZSng4SGY3Y1Z0bUlSZjVNZFU1MV9yUVFIczhyWExLWTRQS215LWhnZTcyUGpEVHRGN3l0cnBGZHNHcllJcDVxWk9DSzROWkdpNVdsWEdYYjBzOTdZbHo1Vl9sZ3g0RE5QRGZ3?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "Texas General Land Office backs Big Bend area landowners in border wall legal fight - Houston Public Media",
+        "title": "Gina Hinojosa | Texas Governor, Political Beliefs, Family, Education, & Biography - Britannica",
         "summary": "",
-        "source": "Houston Public Media",
-        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPV1o1UGV1TkJMeXljWXZYeFdkRlhEVGJ4NDhOSHRpMFhST2Q5SVJUYy15R3M4MUYzY1U0NVdFWk85SW9EWnNRYW82STI1SEN2cVJzUks2SnRsYTNvT1JDd05ydEtkT3o5bENCcHVKRDFHVExzclJxTF8wN3NiOElTWWxpOXAySXYwYmhua3NnWFRJQzJvS3VpOFZuc202cDRjY3Q3Tnc5ZkJQeGFpTnl5eDNwdUxvYk50TmE3emdKcm9yeUMyOWpqbjhPWDNRZkNwRXczNmJnLTd5WnVjV2dyWERRVlJFazVvZ3hHem4zWnlraFByN0xTaDZCMk1FRXBfSnfSAYoCQVVfeXFMTUVXMXFZdVFTNzdRT1R2U29jQmJXZkZqWmQ5OV9tZVZQTlRNUnJ0Nm4yT2pKZ3FJaG1wX0lfeHo2NnlCdjlEMDBIM0wzRTRrdk5vRjdEa3dKTDhTS2Fhc243LWo5R3ZTR3UzdHlmY1JaM0E0UDRaWll0VFVVanZRM01RNmFWLUdnU1R5ZWk1WnNBLVV0NjJ6aG5rZTdsX1VtbGJXSERKdVJLZ2FqMDJnLW52UjV3bHFOM203eF9PRE9HM0tLVGJHU1VsSUZWS2w1Vm96Uk1qSmxrM2N6dl9tRUFkS2RPVC1SdERsMm5iQ1IyQkZxdHNwSWtVb2x4SUFiOUF5UXVkbHIySlE?oc=5"
+        "source": "Britannica",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwQjI5ZEFRQzVMV2VnMUl1XzVOdC1VSVVjWDJuWE5FUVFwYXZXUTE3M1JhSjF1bmJVMkVtTVhYQW5mZHJhZkVLYVFKbXNtb0toSzVmb2xqbU1aQ25UUjRz?oc=5"
       }
     ]
   },
@@ -128,13 +128,6 @@
     "items": [
       {
         "tag": "Tracking",
-        "title": "Fact File: Rise in online anti-South Asian hate has real-world consequences - thecanadianpressnews.ca",
-        "summary": "",
-        "source": "thecanadianpressnews.ca",
-        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUEtsa25MbzJ0dUpheUY3VFBaOGJZMTNrTFl3cGo4WUY0Q04zNWVfM3lVR0c3TTB4d18xVWxucFR5ZFlDOS1ZRF9nQnl1ZG9BdGltY3c5RzJNU0JwUEIwMzdrb0ZVRFQtRUpLMThKdFBqblJuQVlUdDgyWXEzb0lMeVhlUVhCWFFnTV83Q01BU21ZZnBqOG5RWGR1ZHVZMG0zaGlzV19mT0c4eUlVQnZxT0tWX0xKRG00WVpQNkl1UVM3X0gxZ0R1RUZRcGt0T2d1TmNRTlQ1ZGtfWWZvTmpTc2k2bG9sdTh0YmRXWWpva1lpX0pqS3BXNlY1dw?oc=5"
-      },
-      {
-        "tag": "Tracking",
         "title": "Facing Rising Threats, Hindus Update Temple Security With the Help of Synagogues - Interfaith America",
         "summary": "",
         "source": "Interfaith America",
@@ -142,31 +135,46 @@
       },
       {
         "tag": "Tracking",
-        "title": "Monetizing American Hate: How a Cambodia-Based Network Exploits Bigotry for Advertising Revenue - Center for the Study of Organized Hate (CSOH)",
+        "title": "Fact File: Rise in online anti-South Asian hate has real-world consequences - Toronto Star",
         "summary": "",
-        "source": "Center for the Study of Organized Hate (CSOH)",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FR3hQSmJTM3pGWFpTcjNjY3BjQVY5RDExYkllN2lXaGZVRXJMcXRaRzlMcWJ0ZzNwYk45VkFKUk04YVFxMWw2VGlkbjF1eEVvbFIzY0JmbkVKRVgwOGh2cnRMejFBLW9sQXVranJNbmR0N042?oc=5"
+        "source": "Toronto Star",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUnlpbVRsc3RIRElTcHVfNlZSc1N6aW92OGZOX2E3OGp4VDJCeWJyTnl0ZUxia0tVZE1RY0IxM2huR2JmaW5YT3NtbzdWVVk3T2ZITXc0YzNhdV9QTkV4cG1GUXc3SDRNLVVsVUhDTUlPekMwR1hNV0RzVzMxN2N5aGwwZlZkMThnbmF4dThGR0RzdWlIblk3Um9WcXhySjlVLXNHSmhiTmZoLVhIcjZ1UWRoZnNDZXcxRGp3ZlVVemw3TmhBTXBMUm1mZkxUdTZQbFhGcW16U0V5cF9JWExWVi1xajAyVmZm?oc=5"
+      },
+      {
+        "tag": "Tracking",
+        "title": "Online anti-Indian hate spilling onto US streets, warns Hindu Group - New India Abroad",
+        "summary": "",
+        "source": "New India Abroad",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYmY5M3FFdVYyeXFTcTctMndGSU9IYVJsR3YxSHk4dnFRWC11U3FsUnhvMEswRkhOQWVsTkhSa1lsNTB4SjgxUEZiOUo4TG44ZGh2YTZNRnZfWVZueDliN0JmUUxHc252RFpNLURkS3NXMFBKOHZVQ3lGdEw2ZGRiajZOWVVyRDM0Wm1VX3E4S1hiTWpyTkE0dldWQ2NmWHJOckpyamhDOHlrZElMS05VYlNqd2hNdEZFR1VLbU9oRTFSQVdsRWhtcg?oc=5"
       }
     ]
   },
   "sports": {
     "mavericks": {
-      "headline": "Dallas Mavericks Reportedly Passed on Better Offers to Trade Anthony Davis - Sports Illustrated",
+      "headline": "Portland Trail Blazers vs Dallas Mavericks Dec 10, 2026 Game Summary - NBA.com",
       "summary": "",
-      "source": "Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQVI1LTVndlFxZnVuMFJWb0xhTTFQVWdtU2puM01fejRyX2tTZnJsMmhfVEt4NWk0N3FIMFduWDUzOTBDTGFZNHNUSjlNeHVWSWpDbGRPd2xBb0xiMW5mZU1PUEV2ZVoydjcybzRvTHA0U0tGLVJydWpSUWdEa05fVE9LZXJwR0VnMUthWFZPeG9lUFZhUVFyeVY3MmdwNkR6TTQ2Y2p3YmlUUXM?oc=5"
+      "source": "NBA.com",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kbXJrQ1dLVzJzQl9IYjZBLXFNZkxKZnJ6SWZUNXEwdHlDT1VHR2RMNlFJVVhRbWYtTmx6a0lLbkI3YnU5Qms0UEtJUWtDNk9RNy1vOGZPWkJldw?oc=5"
     },
     "cowboys": {
-      "headline": "Pic 6: Cowboys' run defense, blitz pickup woes continue vs. Seahawks - Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "headline": "Mike Pettine opens up about future, Cowboys defense lacking improvement in 2026 - Dallas Cowboys | Official Site of the Dallas Cowboys",
       "summary": "",
       "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN1lQcmRzN3A3b05ZV0FsTXRXWUNTZkpRSWx3Y1BRT2E1M05xUFZiUjl3MTV1T3h2R0dHUHpIWko0NWM4Sy1HQ05QclQ2aVhReGh6NTVTdGh0WG9Kek1XblBWUTFUdG1CYUx3NFpXdjlRYmdCR3YxY0hkS3FkOEJmN3JoQVY0bmpMNTBXakg1SkNoV01XQXRiWEpHd2FMUHJi?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNjJMb3U0LWVPT2ZrVVNLR0NURklsVm5kUzU1X1FlNmdBeHhZZ1UzXzk3MGlnYWYyMEd1UmF4c2xKWW5waXc3Y2JSVEctN2VvUGJfSlhfNkFKNUdNNFhRdVZJaGxXRWJ1MXpReGdTdDF2ZW1zdlFjQVo2RjBfR3kwQ1FWVVVVOFBmd2s0NV9JQ0hSQkRSUm5JN0FiOUxhR0txTW1oVDRPLTFLMmhkRC11aG1jaw?oc=5"
     },
     "longhorns": {
-      "headline": "A first-round bye may be the right kind of break for Texas - Burnt Orange Nation",
+      "headline": "Texas Has an Overlooked Advantage That Could Prove Invaluable in the Playoff - Sports Illustrated",
       "summary": "",
-      "source": "Burnt Orange Nation",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEVJSmp0YkU5WUppY2lGTWNURUZaMml3eldGU00xRUExZEpPN0hxRmpBMlNtSUJ5dkVJcGtuZFpqLVdJLUJBSTZkNnNKSzd5N3NWYlVzbUpLRGVlbWVPd2xwYjkyYkgwbm1GNXNNWUxsMVlmeWoxRWxTbExFbDE1R1h1dXpDMmtPM00zYm96OVB1SkJXdnRRV1Z4Z09YVGlobTlsZms1dlJSWHJqUURfd2pzODItSFlBM1E?oc=5"
+      "source": "Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeU8tMF9CNi1od3d4Vmx1RzNtckl5MEhSVzA3dFcxbGFtTnhJbWdzdFNJbVpEcGdEbWxJbWpneHBWSW1USFFRMHloOVhVd19YSmdsZVlnS1RtZ2RpX3JxQTlFZkNrcUpBMXBBTWd6QzgyN1NKbVFIek9WR21ZRENfbTNNcGt0Qm5EN1FRN1F1RVpGZThaWmQ2cVQtOHZYcjJnVGQ2WjdhdWdxUW1sRGxuYmppQ3FjT3F2UGc?oc=5"
     }
-  }
+  },
+  "breakingSports": [
+    "Sources: Dickert meets with players, acknowledges U-M talks as decision looms",
+    "Giants OLB Thibodeaux responds to Esiason's critique with profane rant",
+    "Saints' Moore backs QB Kitna after workout, cites growth since 2022 arrest",
+    "Free agent WR Tyreek Hill suspended by NFL for remainder of 2026 season",
+    "Ex-NBA player Beasley pleads guilty to altering play to help gamblers",
+    "Protect College Sports Act passes committee, moves to House floor for key votes"
+  ]
 }
