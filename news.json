@@ -1,112 +1,112 @@
 {
-  "updated": "2026-12-10T01:49:51",
+  "updated": "2026-12-11T04:51:40",
   "tech": [
     {
       "tag": "AI",
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43…",
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
     },
     {
       "tag": "AI",
-      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-      "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the…",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to…",
       "source": "",
-      "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare"
+      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
     },
     {
       "tag": "AI",
-      "title": "The transition to post-quantum cryptography is urgent but confusing",
-      "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about…",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google.…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
+      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
     }
   ],
   "economy": [
     {
       "tag": "Economy",
-      "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
-      "summary": "The Federal Reserve raised its benchmark interest rate by a quarter percentage point in an effort to bring rising prices under control — despite President Trump's call for lower rates.",
+      "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+      "summary": "While falling gasoline prices gave drivers some relief in recent weeks, the overall cost of living is still climbing, according to a report from the Labor Department.",
       "source": "",
-      "link": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation"
+      "link": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
     },
     {
       "tag": "Economy",
-      "title": "Federal Reserve expected to raise interest rates",
-      "summary": "The Federal Reserve is expected to raise interest rates Wednesday in an effort to combat inflation. The move could make borrowing money for a car or carrying a balance on a credit card more expensive.",
+      "title": "Labor Department releases cost-of-living report",
+      "summary": "The Labor Department said Thursday that consumer prices in November were up 3.7% from a year ago, and the Federal Reserve is once again raising interest rates.",
       "source": "",
-      "link": "https://www.npr.org/2026/12/09/nx-s1-6069514/federal-reserve-expected-to-raise-interest-rates"
+      "link": "https://www.npr.org/2026/12/10/nx-s1-6070646/labor-department-releases-cost-of-living-report"
     },
     {
       "tag": "Economy",
-      "title": "How the Fed raising rates might affect the economy",
-      "summary": "NPR's A Martinez speaks with Jason Furman, former chairman of the Council of Economic Advisers, about potential repercussions if the Federal Reserve raises its benchmark interest rate.",
+      "title": "How the Fed's interest rate hike could affect consumer prices",
+      "summary": "NPR's Steve Inskeep asks Claudia Sahm, chief economist at New Century Advisers, about consumer prices and the impact of the Federal Reserve's latest interest rate hike.",
       "source": "",
-      "link": "https://www.npr.org/2026/12/09/nx-s1-6069525/how-the-fed-raising-rates-might-affect-the-economy"
+      "link": "https://www.npr.org/2026/12/10/nx-s1-6070667/how-the-feds-interest-rate-hike-could-affect-consumer-prices"
     }
   ],
   "science": [
     {
       "tag": "Science",
-      "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
-      "summary": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside geological faults, gradually weakening them without directly causing a rupture. This…",
+      "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+      "summary": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter. The encounter provided a valuable test of the spacecraft’s ability to investigate Europa’s icy shell and search for conditions that could support extraterrestrial…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm"
     },
     {
       "tag": "Science",
-      "title": "Man starts seeing his cat’s eyes on human faces after brain surgery",
-      "summary": "A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with reality. Scientists are using AI to recreate his extraordinary visual experiences and better understand the brain’s mysterious face-processing…",
+      "title": "Our obsession with perfect sleep may be what’s keeping us awake",
+      "summary": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep. Researchers reveal that our ancestors struggled with insomnia just as we do today, offering a reassuring…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm"
     },
     {
       "tag": "Science",
-      "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
-      "summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos. Even more intriguingly, neutrinos…",
+      "title": "Astronomers discover the first known “disappearing planet”",
+      "summary": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about how giant planets…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
     }
   ],
   "politics": {
     "national": [
       {
         "tag": "National",
-        "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
-        "summary": "In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows.",
+        "title": "Sharp questions from lawmakers on early Iranian attack that killed 6 U.S. soldiers",
+        "summary": "During a Senate confirmation hearing for Lt. Gen. Patrick Frank, he was peppered with questions about his previous oversight role when six U.S. service members died in an Iranian attack in Kuwait.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary"
+        "link": "https://www.npr.org/2026/12/10/nx-s1-6071867/sharp-questions-from-lawmakers-on-early-iranian-attack-that-killed-6-u-s-soldiers"
       },
       {
         "tag": "National",
-        "title": "82 attorneys' law licenses are suspended over tampered bar exam scores in Arkansas",
-        "summary": "In Arkansas, an official has been accused of changing scores on the state bar exam. Aas a result, 82 attorneys will be unlicensed. NPR's Sacha Pfeiffer speaks with Tess Vrbin of the Arkansas Advocate.",
+        "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
+        "summary": "House Intelligence Committee members said CEO Jensen Huang's latest testimony left them with more questions than answers about his company's security and compliance practices.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/09/nx-s1-6069818/82-attorneys-law-licenses-are-suspended-over-tampered-bar-exam-scores-in-arkansas"
+        "link": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
       },
       {
         "tag": "National",
-        "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
-        "summary": "With a shutdown deadline fast approaching, the House on Wednesday passed a narrowly-tailored stopgap plan to keep the government open, while the Senate struggled to make progress on a broader bill.",
+        "title": "Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights",
+        "summary": "Trump officials proposed banning a census question on sexual orientation because of its \"sensitive nature.\" Newly released research shows it may not be harder to answer than common survey questions.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown"
+        "link": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "With weeks left in office, Comptroller Don Huffines hires former Abbott adviser Nate Schatzline - The Texas Tribune",
+        "title": "What’s Next for Texas? Democrats Face Big Policy Tests - Houston Public Media",
         "summary": "",
-        "source": "The Texas Tribune",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT0dWWktnak54ZEtHR1lqM0VKdzVFaG9zV1dTbzJ3bjZQdERmR09KRWV3dWpVd09qOXc0TTlfd1Vwc3pZSng4SGY3Y1Z0bUlSZjVNZFU1MV9yUVFIczhyWExLWTRQS215LWhnZTcyUGpEVHRGN3l0cnBGZHNHcllJcDVxWk9DSzROWkdpNVdsWEdYYjBzOTdZbHo1Vl9sZ3g0RE5QRGZ3?oc=5"
+        "source": "Houston Public Media",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNME9lbDZrZzR6OXZtVWxaMTdaQmRkdVlzM0xMTDQ1OW9MYzF6QmRQc0tkT19UX2cxQW9Sc0k4dUVIX0pHN2hyaVpRMi1ZVjBWa2ttSmNDRW1hdnp5emNmM0Z6NzJqWExnQVoyVC1uOUN5U19lWERHWk1tYkRaSkRkMWkyNjVhemtseld4TEZPQ2RlaWFxbTNGWkNGNnVZTFg2OVhyZEtrb084WVd5VGY1NnNiVEFnbTB0cHB3VG1TRUY4b1djR2Y5cVZhSGV0TWdsS2fSAdoBQVVfeXFMTnRFNjFNdVZSLUl2aFNZMVhwc19ZQ3lGM3VtNmpuYmhLcWZyUkluNWZjbk56V2l6VGgzU1R0aFRIWExHZExONloyWHp1TUMwNHdfRm81SjBXWnJFdFg4SksxMVBNNkU0Q3dLOXJZcnBPckJrTFJ2R09YYUp4ZVNpTHAxWDYwYjZQRkVTeHF0SVBNT1VXaTFHLXcxZl9kZFQzVTVaNGNLOUlpcjQxa0loNGNMbVRyZTJHVURyZTg1MXB0N2xnajJJbFpXeXVSYW9ZZ1laMlpkWkVrUEE?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "Gina Hinojosa | Texas Governor, Political Beliefs, Family, Education, & Biography - Britannica",
+        "title": "Second Reading: Texas Immigration Politics Resurface - The Texas Politics Project",
         "summary": "",
-        "source": "Britannica",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwQjI5ZEFRQzVMV2VnMUl1XzVOdC1VSVVjWDJuWE5FUVFwYXZXUTE3M1JhSjF1bmJVMkVtTVhYQW5mZHJhZkVLYVFKbXNtb0toSzVmb2xqbU1aQ25UUjRz?oc=5"
+        "source": "The Texas Politics Project",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1luOUxweU9tSUd5Tk1Sd3pNWlVCZXFIc010cHI2R0N0U3JRUVFUOTBmb3dESW9hYkFrVmRyTXN1ZDZBbUU0OHdhY2VxTnlmQjBKOGdoNHBRMk5LdFVMaHZSaTl2WHN2NWRlZGN6UEdHNV9sTjlTME1YdVNadzNjVkhWbWFqZmpBZ3d6NVNzLXRBd3M?oc=5"
       }
     ]
   },
@@ -128,13 +128,6 @@
     "items": [
       {
         "tag": "Tracking",
-        "title": "Facing Rising Threats, Hindus Update Temple Security With the Help of Synagogues - Interfaith America",
-        "summary": "",
-        "source": "Interfaith America",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQXduWEpyLU9JbG5PNS1tWWxOeDdvdTM1RnRwc3ZNT1h0RkZCUUFmQk1Wb0pYMG9oTmN5ZUloWGJoeThDWFFpRTZNelFyTWgzS00xYkxRSW90Z1d6WlFiQUVMM2NWM2MyR3FIWXQyZVBQLXBpbTlhZ0VxZzMyaHo2V2tHOW9TdzdCV2VmYnBON3F1NGduaUJKZzRBWEExNGpiamc?oc=5"
-      },
-      {
-        "tag": "Tracking",
         "title": "Fact File: Rise in online anti-South Asian hate has real-world consequences - Toronto Star",
         "summary": "",
         "source": "Toronto Star",
@@ -142,39 +135,38 @@
       },
       {
         "tag": "Tracking",
-        "title": "Online anti-Indian hate spilling onto US streets, warns Hindu Group - New India Abroad",
+        "title": "Kingston study finds international students facing increased anti-Indian racism at work, in public, and at SLC - Kingstonist News",
         "summary": "",
-        "source": "New India Abroad",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYmY5M3FFdVYyeXFTcTctMndGSU9IYVJsR3YxSHk4dnFRWC11U3FsUnhvMEswRkhOQWVsTkhSa1lsNTB4SjgxUEZiOUo4TG44ZGh2YTZNRnZfWVZueDliN0JmUUxHc252RFpNLURkS3NXMFBKOHZVQ3lGdEw2ZGRiajZOWVVyRDM0Wm1VX3E4S1hiTWpyTkE0dldWQ2NmWHJOckpyamhDOHlrZElMS05VYlNqd2hNdEZFR1VLbU9oRTFSQVdsRWhtcg?oc=5"
+        "source": "Kingstonist News",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRk5NMWtFTlhKMVZyWXdFcDRMX3BWQU9MOFBfNnpueDNGSk11OTdqNUx4VzJoZGZ2VHJiLVltOG8yX183S2kySWNBVmtWb1hLaC1LZm95QVk3b0RySjlqUk82WVc1eVFZNS05em9XR0VUWlJKYmk1N3RLbmtzN1NEZ0xfWFlzZnIyMTRidjVXaEI2emZ6RGV4ek5fbW9LT29IMWZ0S2tFN2ZRODdXX0xveTVteFhNNEl0bkhjVkJ1LW1JN29XX1ZWdTcwb1VSMjdjQ0tPNXpudGg5UQ?oc=5"
+      },
+      {
+        "tag": "Racism",
+        "title": "There is a term for the fatigue people of color feel over persistent racism in the U.S. - PBS",
+        "summary": "",
+        "source": "PBS",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWm5lRm1TejlCTVdfUkg1RGxOMVpjazNlUzFWSXRwdWprV1V1dWQ1dGZhMm5Bb2VXWWl4d2NxeGNpd0N3OThjTng5eHV0cW9RUl9sRHBfQ1o0aGxKZDEzMHdvcUtlbTBfR3NHaTNkenh3eGRvOGdUc3hpXzJRbElfSWdmOW5ocnMxTEdMTFE1UDJzNnN2ZUlHRHh1MFgtRXo4WHVxdkdXeGNGYjRldXYwci1fd1NWc3NlaG4wM2Vlaw?oc=5"
       }
     ]
   },
   "sports": {
     "mavericks": {
-      "headline": "Portland Trail Blazers vs Dallas Mavericks Dec 10, 2026 Game Summary - NBA.com",
+      "headline": "Trail Blazers vs. Mavericks (Dec 10, 2026) Live Score - ESPN",
       "summary": "",
-      "source": "NBA.com",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kbXJrQ1dLVzJzQl9IYjZBLXFNZkxKZnJ6SWZUNXEwdHlDT1VHR2RMNlFJVVhRbWYtTmx6a0lLbkI3YnU5Qms0UEtJUWtDNk9RNy1vOGZPWkJldw?oc=5"
+      "source": "ESPN",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FbmN4cldDQzBLMVlvbGhSQ2JDeWRWcXBGTW9sT3RVWXFRak4zTWFpYjBRbklGOC02cmIyQUFYNUJLb0tEb0RTaVpTZ01IYzYtdXBkSjl5Qnp4SnZxTkpuTTd3S2k0QzNraFM2a25MOGNSWEFoamJZOERaS3Y?oc=5"
     },
     "cowboys": {
-      "headline": "Mike Pettine opens up about future, Cowboys defense lacking improvement in 2026 - Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "headline": "Big Picture: 5 Cowboys bye-week storylines - Dallas Cowboys | Official Site of the Dallas Cowboys",
       "summary": "",
       "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNjJMb3U0LWVPT2ZrVVNLR0NURklsVm5kUzU1X1FlNmdBeHhZZ1UzXzk3MGlnYWYyMEd1UmF4c2xKWW5waXc3Y2JSVEctN2VvUGJfSlhfNkFKNUdNNFhRdVZJaGxXRWJ1MXpReGdTdDF2ZW1zdlFjQVo2RjBfR3kwQ1FWVVVVOFBmd2s0NV9JQ0hSQkRSUm5JN0FiOUxhR0txTW1oVDRPLTFLMmhkRC11aG1jaw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObUMtUFlSNEFpbWd1RzkyeFVwOERwMXFDWGtGRi1IcnF0V3N5NnlEWlppeGhtaHBncEw5N3c3a0hVdjJWaXkxaUp5cnRuekQ4NGNFU0xrRnQ0YzVxa1RPSVR3SkFzQk5oOHRJZ1RwYVdJLVpib2pwZWZtZ1pySGtzZk1B?oc=5"
     },
     "longhorns": {
-      "headline": "Texas Has an Overlooked Advantage That Could Prove Invaluable in the Playoff - Sports Illustrated",
+      "headline": "Texas Standout Transferring After Being Dismissed From Program - Yahoo Sports",
       "summary": "",
-      "source": "Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeU8tMF9CNi1od3d4Vmx1RzNtckl5MEhSVzA3dFcxbGFtTnhJbWdzdFNJbVpEcGdEbWxJbWpneHBWSW1USFFRMHloOVhVd19YSmdsZVlnS1RtZ2RpX3JxQTlFZkNrcUpBMXBBTWd6QzgyN1NKbVFIek9WR21ZRENfbTNNcGt0Qm5EN1FRN1F1RVpGZThaWmQ2cVQtOHZYcjJnVGQ2WjdhdWdxUW1sRGxuYmppQ3FjT3F2UGc?oc=5"
+      "source": "Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYllqeGxJR2JOR0kyWXpfSWpaZXdoUEliNE9pdmk5NE5ZOGtzY3NEN2JQWXllQ01QQ1d3WWtJYnVYYmRyQ3BXUDJoZTJCUVFiMEJtdjgySWc3b1FHX1JYRDc5d1k1ZHludi1rc2VUZC1iQ3ZYU05UeUdZT1NDcldjR1ZVbmlROWNFQTY4Zk5fenFPd2s4R2dEekFDUk1BTmd2Q1BjMC12NGtNNkZsaGc?oc=5"
     }
-  },
-  "breakingSports": [
-    "Sources: Dickert meets with players, acknowledges U-M talks as decision looms",
-    "Giants OLB Thibodeaux responds to Esiason's critique with profane rant",
-    "Saints' Moore backs QB Kitna after workout, cites growth since 2022 arrest",
-    "Free agent WR Tyreek Hill suspended by NFL for remainder of 2026 season",
-    "Ex-NBA player Beasley pleads guilty to altering play to help gamblers",
-    "Protect College Sports Act passes committee, moves to House floor for key votes"
-  ]
+  }
 }
