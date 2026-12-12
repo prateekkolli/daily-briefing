@@ -1,112 +1,112 @@
 {
-  "updated": "2026-12-11T04:51:40",
+  "updated": "2026-12-12T04:38:30",
   "tech": [
     {
       "tag": "AI",
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported…",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only…",
       "source": "",
-      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
     },
     {
       "tag": "AI",
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to…",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this…",
       "source": "",
-      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
     },
     {
       "tag": "AI",
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google.…",
+      "title": "The minimalist phones are starting to figure it out",
+      "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]",
       "source": "",
-      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+      "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore"
     }
   ],
   "economy": [
     {
       "tag": "Economy",
-      "title": "Inflation stays high at 3.7% in November even as gas prices fall",
-      "summary": "While falling gasoline prices gave drivers some relief in recent weeks, the overall cost of living is still climbing, according to a report from the Labor Department.",
+      "title": "Will this law lower your electricity bill?",
+      "summary": "For the first time in decades, the U.S. will take a new approach to getting certain infrastructure projects off the ground. But will it actually save you money?",
       "source": "",
-      "link": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
+      "link": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill"
     },
     {
       "tag": "Economy",
-      "title": "Labor Department releases cost-of-living report",
-      "summary": "The Labor Department said Thursday that consumer prices in November were up 3.7% from a year ago, and the Federal Reserve is once again raising interest rates.",
+      "title": "Economist discusses latest Consumer Price Index report",
+      "summary": "NPR's Steve Inskeep speaks with economist Ken Rogoff about the Consumer Price Index inflation report released Thursday.",
       "source": "",
-      "link": "https://www.npr.org/2026/12/10/nx-s1-6070646/labor-department-releases-cost-of-living-report"
+      "link": "https://www.npr.org/2026/12/11/nx-s1-6070992/economist-discusses-latest-consumer-price-index-report"
     },
     {
       "tag": "Economy",
-      "title": "How the Fed's interest rate hike could affect consumer prices",
-      "summary": "NPR's Steve Inskeep asks Claudia Sahm, chief economist at New Century Advisers, about consumer prices and the impact of the Federal Reserve's latest interest rate hike.",
+      "title": "Can the lessons of 1929 help us avert another economic crisis?",
+      "summary": "The New York Times financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty. Originally broadcast Dec. 10, 2025.",
       "source": "",
-      "link": "https://www.npr.org/2026/12/10/nx-s1-6070667/how-the-feds-interest-rate-hike-could-affect-consumer-prices"
+      "link": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis"
     }
   ],
   "science": [
     {
       "tag": "Science",
-      "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
-      "summary": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter. The encounter provided a valuable test of the spacecraft’s ability to investigate Europa’s icy shell and search for conditions that could support extraterrestrial…",
+      "title": "Earth may owe its existence to giant magnetic storms on dying stars",
+      "summary": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm"
     },
     {
       "tag": "Science",
-      "title": "Our obsession with perfect sleep may be what’s keeping us awake",
-      "summary": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep. Researchers reveal that our ancestors struggled with insomnia just as we do today, offering a reassuring…",
+      "title": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
+      "summary": "The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interference from the Moon. Unlike most meteor showers, the Geminids originate from a mysterious asteroid rather than a comet. Scientists suspect an ancient cosmic catastrophe may…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm"
     },
     {
       "tag": "Science",
-      "title": "Astronomers discover the first known “disappearing planet”",
-      "summary": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about how giant planets…",
+      "title": "Cannabis may be ruining your sleep without you even realizing it",
+      "summary": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not notice the decline in sleep quality detected by wearable monitors.",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm"
     }
   ],
   "politics": {
     "national": [
       {
         "tag": "National",
-        "title": "Sharp questions from lawmakers on early Iranian attack that killed 6 U.S. soldiers",
-        "summary": "During a Senate confirmation hearing for Lt. Gen. Patrick Frank, he was peppered with questions about his previous oversight role when six U.S. service members died in an Iranian attack in Kuwait.",
+        "title": "What we know about the Milwaukee Islamic center shooting",
+        "summary": "At least two people — including the suspected shooter — are dead after a shooting at the Islamic Da'wa Center in Milwaukee, Wisc., according to local law enforcement.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/10/nx-s1-6071867/sharp-questions-from-lawmakers-on-early-iranian-attack-that-killed-6-u-s-soldiers"
+        "link": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque"
       },
       {
         "tag": "National",
-        "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
-        "summary": "House Intelligence Committee members said CEO Jensen Huang's latest testimony left them with more questions than answers about his company's security and compliance practices.",
+        "title": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
+        "summary": "Milwaukee police chief Jeffrey Norman said authorities recovered multiple rifles, magazines and \"ballistic armor with a swastika on it\" belonging to the suspect at the scene.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
+        "link": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center"
       },
       {
         "tag": "National",
-        "title": "Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights",
-        "summary": "Trump officials proposed banning a census question on sexual orientation because of its \"sensitive nature.\" Newly released research shows it may not be harder to answer than common survey questions.",
+        "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+        "summary": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity"
+        "link": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "What’s Next for Texas? Democrats Face Big Policy Tests - Houston Public Media",
+        "title": "EAST TEXAS POLITICS: Retiring chief justice of Tyler-based appeals court on his career, what’s next - KLTV.com",
         "summary": "",
-        "source": "Houston Public Media",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNME9lbDZrZzR6OXZtVWxaMTdaQmRkdVlzM0xMTDQ1OW9MYzF6QmRQc0tkT19UX2cxQW9Sc0k4dUVIX0pHN2hyaVpRMi1ZVjBWa2ttSmNDRW1hdnp5emNmM0Z6NzJqWExnQVoyVC1uOUN5U19lWERHWk1tYkRaSkRkMWkyNjVhemtseld4TEZPQ2RlaWFxbTNGWkNGNnVZTFg2OVhyZEtrb084WVd5VGY1NnNiVEFnbTB0cHB3VG1TRUY4b1djR2Y5cVZhSGV0TWdsS2fSAdoBQVVfeXFMTnRFNjFNdVZSLUl2aFNZMVhwc19ZQ3lGM3VtNmpuYmhLcWZyUkluNWZjbk56V2l6VGgzU1R0aFRIWExHZExONloyWHp1TUMwNHdfRm81SjBXWnJFdFg4SksxMVBNNkU0Q3dLOXJZcnBPckJrTFJ2R09YYUp4ZVNpTHAxWDYwYjZQRkVTeHF0SVBNT1VXaTFHLXcxZl9kZFQzVTVaNGNLOUlpcjQxa0loNGNMbVRyZTJHVURyZTg1MXB0N2xnajJJbFpXeXVSYW9ZZ1laMlpkWkVrUEE?oc=5"
+        "source": "KLTV.com",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN1FSU1RhVFo2NEpPQy1Nd1NVRmdyNWYwT0ZCdzhmZHpmUFloRGFWSnNVMmpqZU84MGdiUHl1LXBjVnpWZTVCa0Zody1WeVkya3ZFOXlKT2lVdHZYb3NJRnJpWU4xSU1OWWVqamNIMTBlNEU2U2V6dlNPcHFKRG9FaWZYNzhiQzh1VTZyb3lLdUZFZ0pSSkFLSUp4Y1h4V0hSdlVoZkhMNWsyWUNJZktvd3p1T1ZveGEyM1gwZ0N1TDDSAdQBQVVfeXFMTTViejRUaEZzYTRRSmpaQnJTOGJtVDhVZXZMdjNfc2VieTJWLTk0a3B0OXBrUG1qbFZWS2ZMWk94UnZ4WlNhZnZQakliNndxb0F2N1FaSWFxekVqSkJDRlFHM09KUF9NaXAyM0NzdFY2WU1UVU9sXzZwVHdqTDBCclVHejhiUWFJWUgtRExpYllnOHAwS2UzMmNQVXcxUy1RU29uaHFqSGVGYW4yYWpDOWhtTlQwaVVhRWVxTU4zV0hHcmJ0VFZ6clZqZm5mc3F0aUlsbTg?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "Second Reading: Texas Immigration Politics Resurface - The Texas Politics Project",
+        "title": "Governor-elect Gina Hinojosa talks her priorities | Inside Texas Politics: Dec. 13, 2026 - WFAA",
         "summary": "",
-        "source": "The Texas Politics Project",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1luOUxweU9tSUd5Tk1Sd3pNWlVCZXFIc010cHI2R0N0U3JRUVFUOTBmb3dESW9hYkFrVmRyTXN1ZDZBbUU0OHdhY2VxTnlmQjBKOGdoNHBRMk5LdFVMaHZSaTl2WHN2NWRlZGN6UEdHNV9sTjlTME1YdVNadzNjVkhWbWFqZmpBZ3d6NVNzLXRBd3M?oc=5"
+        "source": "WFAA",
+        "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNZlJvVThGcFFUNmQyZWM3RHE5NEE1WWZPekNBdXVQZzNjandBb2NBTnktd2xUOEdrZGk3QnVIVVdiU0FDVk00bS1rNGRNTldQSnVRbURNdk9HSkVfSHN2dTN5VUFmUGNudTVoY0w5RmYtTmpTNGhDT2RmdGZBMExHV0RxMkdONEhGWkQ1UlNQQ2MybmJ2Z1drdkZNM1ZHdVQxSmVSZV9ncmF0S0pCdlZxWndwazBIMi1oNWxndU5VNWdHU3hlUUJMNDlPYlZlbzFtSFF2UG1mbGxUWmZnQUFUZkZBLTVWUzVLVTlQLXRCSmtZV3F4NTlYNnNoU3V4UnRQM3kyRENVQ2l4dmt2NFZMb2hLdkU?oc=5"
       }
     ]
   },
@@ -134,39 +134,39 @@
         "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUnlpbVRsc3RIRElTcHVfNlZSc1N6aW92OGZOX2E3OGp4VDJCeWJyTnl0ZUxia0tVZE1RY0IxM2huR2JmaW5YT3NtbzdWVVk3T2ZITXc0YzNhdV9QTkV4cG1GUXc3SDRNLVVsVUhDTUlPekMwR1hNV0RzVzMxN2N5aGwwZlZkMThnbmF4dThGR0RzdWlIblk3Um9WcXhySjlVLXNHSmhiTmZoLVhIcjZ1UWRoZnNDZXcxRGp3ZlVVemw3TmhBTXBMUm1mZkxUdTZQbFhGcW16U0V5cF9JWExWVi1xajAyVmZm?oc=5"
       },
       {
-        "tag": "Tracking",
-        "title": "Kingston study finds international students facing increased anti-Indian racism at work, in public, and at SLC - Kingstonist News",
+        "tag": "Racism",
+        "title": "‘We are all Jacky.' Black, Asian leaders urge unity amid racist rhetoric after Chinese chef's death - NBC Los Angeles",
         "summary": "",
-        "source": "Kingstonist News",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRk5NMWtFTlhKMVZyWXdFcDRMX3BWQU9MOFBfNnpueDNGSk11OTdqNUx4VzJoZGZ2VHJiLVltOG8yX183S2kySWNBVmtWb1hLaC1LZm95QVk3b0RySjlqUk82WVc1eVFZNS05em9XR0VUWlJKYmk1N3RLbmtzN1NEZ0xfWFlzZnIyMTRidjVXaEI2emZ6RGV4ek5fbW9LT29IMWZ0S2tFN2ZRODdXX0xveTVteFhNNEl0bkhjVkJ1LW1JN29XX1ZWdTcwb1VSMjdjQ0tPNXpudGg5UQ?oc=5"
+        "source": "NBC Los Angeles",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQellueWpZbk0wVXNQQmlTTUd1OGtYdWt2TzB4bUp4bVJ6NTlkaEhjTnowYmt0VWt4SFVkTTJHZ05TZ2kxNUhiVGU5YkUtWHRTN2RPZmFXdExEaUR1bzJQMlhWN2wwRjVaZDRKRTByTi1qQnMwejJqZVA1b0lfZVNFcWkwLXBtUkRWSHNlbDJR0gGWAUFVX3lxTE80UER3T0pHa21QRUotdjZTeTM2SkNVMnFLd1pBbHVoMlpkdUVGQWhsWXBjYXdlM21VeXhRcDI3N1ZkbUt1Z0RHdWpEUVBaWlZFbVVtYlR6THpuYlBCdFdBNGdnY0lnbXFqcktEOWxyVWx3ZHZkM0VQQUprRWlXVGI5X2FienpRcC1pZnZ2N2ZDLW9ZdENRZw?oc=5"
       },
       {
         "tag": "Racism",
-        "title": "There is a term for the fatigue people of color feel over persistent racism in the U.S. - PBS",
+        "title": "A political blame game has emerged after New York City subway killing of Jacky Jie Cai Liang - The Guardian",
         "summary": "",
-        "source": "PBS",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWm5lRm1TejlCTVdfUkg1RGxOMVpjazNlUzFWSXRwdWprV1V1dWQ1dGZhMm5Bb2VXWWl4d2NxeGNpd0N3OThjTng5eHV0cW9RUl9sRHBfQ1o0aGxKZDEzMHdvcUtlbTBfR3NHaTNkenh3eGRvOGdUc3hpXzJRbElfSWdmOW5ocnMxTEdMTFE1UDJzNnN2ZUlHRHh1MFgtRXo4WHVxdkdXeGNGYjRldXYwci1fd1NWc3NlaG4wM2Vlaw?oc=5"
+        "source": "The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY3lmWk9WUGhlRFFKcTRZc200X0tjOW5QUDRKZmFRYjJZRGMtTDQxcFpqQzJ3MHF6cXpNbjhzd05FSzBTZ2ZhU3lRNzNaOGxsQlczQ1lyalh0RkRGNVgzSmZVNWJGaF9wVWpxZ0lhUS01MGQ5UEJGRVdmVkp3eWhyejdTdUZLbDJJTm5MQlZIRktvbnMy?oc=5"
       }
     ]
   },
   "sports": {
     "mavericks": {
-      "headline": "Trail Blazers vs. Mavericks (Dec 10, 2026) Live Score - ESPN",
-      "summary": "",
-      "source": "ESPN",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FbmN4cldDQzBLMVlvbGhSQ2JDeWRWcXBGTW9sT3RVWXFRak4zTWFpYjBRbklGOC02cmIyQUFYNUJLb0tEb0RTaVpTZ01IYzYtdXBkSjl5Qnp4SnZxTkpuTTd3S2k0QzNraFM2a25MOGNSWEFoamJZOERaS3Y?oc=5"
-    },
-    "cowboys": {
-      "headline": "Big Picture: 5 Cowboys bye-week storylines - Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "summary": "",
-      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObUMtUFlSNEFpbWd1RzkyeFVwOERwMXFDWGtGRi1IcnF0V3N5NnlEWlppeGhtaHBncEw5N3c3a0hVdjJWaXkxaUp5cnRuekQ4NGNFU0xrRnQ0YzVxa1RPSVR3SkFzQk5oOHRJZ1RwYVdJLVpib2pwZWZtZ1pySGtzZk1B?oc=5"
-    },
-    "longhorns": {
-      "headline": "Texas Standout Transferring After Being Dismissed From Program - Yahoo Sports",
+      "headline": "Lakers' Proposed Trade Package for Mavericks' Daniel Gafford is Absurd - Yahoo Sports",
       "summary": "",
       "source": "Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYllqeGxJR2JOR0kyWXpfSWpaZXdoUEliNE9pdmk5NE5ZOGtzY3NEN2JQWXllQ01QQ1d3WWtJYnVYYmRyQ3BXUDJoZTJCUVFiMEJtdjgySWc3b1FHX1JYRDc5d1k1ZHludi1rc2VUZC1iQ3ZYU05UeUdZT1NDcldjR1ZVbmlROWNFQTY4Zk5fenFPd2s4R2dEekFDUk1BTmd2Q1BjMC12NGtNNkZsaGc?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWkw2ZlVvQWViSDEwWVRsX1hxZUZYSl9nRFZycW9ha3A5Y3ZwakFNVm5kSVA3eDMyVG5mdDVTd3c0TWNUWFNZUEIta2hxTXJWZTRTa0l3NzNXVUU0SkN4azBneGJzMXhzZ1BmT3pKSng5R0NhcUxkdTNoRFFZTEl2WC0ycEo2RUZJYmkzdzdQdjgxSDRobXZv?oc=5"
+    },
+    "cowboys": {
+      "headline": "Spagnola: Looking back can be little frightening - Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "summary": "",
+      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYjBsdk00TVdnMTJybU1xOHZ2MUhxT0g2a0ZzOVJZNThGYWd5UG40eGdxN09oZnE4Nnl3RlJoSkRSTkdGSnVEYUdUckFJMm5wMzZsbnRxT3VWSGFWUGhyMUVUY19lTXhVV3RwODI4aUFfeUxiY0lLLTMtb1RTSGdPUTNrOF9xOXBFVEE?oc=5"
+    },
+    "longhorns": {
+      "headline": "Texas Longhorns Losing Another Player to Transfer Portal Before CFP - Sports Illustrated",
+      "summary": "",
+      "source": "Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUzBZWURaYUpjSktScDJfNUlTZmhxTENtbzJ3V3Fxb2dLNDRWbU5iSi02eWUzV0NFNXBBSVZrYmZ3MzZmMjN6Tkt1X09tM19xRGhLQ0I2OXV6ZC1TU01sTWZZMjJDX1FTakw3c2lRQ2pZQUtwdUZ1LXdyemRPSzdjLWpLYWg0cDdzblFmekUzYnBNSk5feE5PZVV0Z0J0R2w3VlRIVU9FVE5WRTF4SHc?oc=5"
     }
   }
 }
