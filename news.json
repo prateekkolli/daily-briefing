@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-12T04:38:30",
+  "updated": "2026-12-13T03:23:55",
   "tech": [
     {
       "tag": "AI",
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only…",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
     },
     {
       "tag": "AI",
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this…",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
     },
     {
       "tag": "AI",
-      "title": "The minimalist phones are starting to figure it out",
-      "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI…",
       "source": "",
-      "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
     }
   ],
   "economy": [
@@ -49,64 +49,64 @@
   "science": [
     {
       "tag": "Science",
-      "title": "Earth may owe its existence to giant magnetic storms on dying stars",
-      "summary": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story…",
+      "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+      "summary": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm"
     },
     {
       "tag": "Science",
-      "title": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
-      "summary": "The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interference from the Moon. Unlike most meteor showers, the Geminids originate from a mysterious asteroid rather than a comet. Scientists suspect an ancient cosmic catastrophe may…",
+      "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
+      "summary": "NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in unprecedented cosmic detail. Accomplished in just nine hours, the remarkable feat offers a glimpse of how Roman could revolutionize our…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm"
     },
     {
       "tag": "Science",
-      "title": "Cannabis may be ruining your sleep without you even realizing it",
-      "summary": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not notice the decline in sleep quality detected by wearable monitors.",
+      "title": "Shark-mounted cameras reveal the secret lives of the world’s largest fish",
+      "summary": "Shark-mounted cameras have revealed that whale sharks are surprisingly versatile feeders, casually snacking at depths previously overlooked by researchers. Their diverse feeding strategies may explain how the world's largest fish thrives in oceans where food is often scarce.",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm"
     }
   ],
   "politics": {
     "national": [
       {
         "tag": "National",
-        "title": "What we know about the Milwaukee Islamic center shooting",
-        "summary": "At least two people — including the suspected shooter — are dead after a shooting at the Islamic Da'wa Center in Milwaukee, Wisc., according to local law enforcement.",
+        "title": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
+        "summary": "NPR's Felix Contreras speaks with political reporters, including the Wall Street Journal's Sabrina Rodriguez and Holly Otterbein of Axios, about the impact of Alexandria Ocasio-Cortez's Senate bid.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque"
+        "link": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching"
       },
       {
         "tag": "National",
-        "title": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
-        "summary": "Milwaukee police chief Jeffrey Norman said authorities recovered multiple rifles, magazines and \"ballistic armor with a swastika on it\" belonging to the suspect at the scene.",
+        "title": "A majority of states will soon be led by Democratic governors",
+        "summary": "In January, there will be more Democrats running states than Republicans after major wins up and down the ballot in the midterm election, raising questions about priorities amid divided government.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center"
+        "link": "https://www.npr.org/2026/12/12/nx-s1-6068103/a-majority-of-states-will-soon-be-led-by-democratic-governors"
       },
       {
         "tag": "National",
-        "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
-        "summary": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time.",
+        "title": "Senate passes stopgap bill, narrowly averting government shutdown",
+        "summary": "The federal government narrowly avoided running out funding on Friday, after the Senate voted to fund the government through mid-March.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation"
+        "link": "https://www.npr.org/2026/12/12/nx-s1-6073177/senate-passes-stopgap-bill-narrowly-averting-government-shutdown"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "EAST TEXAS POLITICS: Retiring chief justice of Tyler-based appeals court on his career, what’s next - KLTV.com",
+        "title": "This Week in Texas: HISD superintendent, 2027 Houston mayor's race - ABC13 Houston",
         "summary": "",
-        "source": "KLTV.com",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN1FSU1RhVFo2NEpPQy1Nd1NVRmdyNWYwT0ZCdzhmZHpmUFloRGFWSnNVMmpqZU84MGdiUHl1LXBjVnpWZTVCa0Zody1WeVkya3ZFOXlKT2lVdHZYb3NJRnJpWU4xSU1OWWVqamNIMTBlNEU2U2V6dlNPcHFKRG9FaWZYNzhiQzh1VTZyb3lLdUZFZ0pSSkFLSUp4Y1h4V0hSdlVoZkhMNWsyWUNJZktvd3p1T1ZveGEyM1gwZ0N1TDDSAdQBQVVfeXFMTTViejRUaEZzYTRRSmpaQnJTOGJtVDhVZXZMdjNfc2VieTJWLTk0a3B0OXBrUG1qbFZWS2ZMWk94UnZ4WlNhZnZQakliNndxb0F2N1FaSWFxekVqSkJDRlFHM09KUF9NaXAyM0NzdFY2WU1UVU9sXzZwVHdqTDBCclVHejhiUWFJWUgtRExpYllnOHAwS2UzMmNQVXcxUy1RU29uaHFqSGVGYW4yYWpDOWhtTlQwaVVhRWVxTU4zV0hHcmJ0VFZ6clZqZm5mc3F0aUlsbTg?oc=5"
+        "source": "ABC13 Houston",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU3NmQjVOdEVfM05rOXNnSFNGakVaMUlRcVl2SVpyd1lQTS1VQmZPOFpGQzNfaDNsX2hBdGNqbXJneHdqWFJrRTd2bW8xb1M3bkg3R0duV0d4TUZjNXNNNmxJN0VoaVlxcWUtVFBWVkRPd1RjbzFSRTFQa1NFemlyY1FCRjlYN2pYTU1FVjMxeVc1Z9IBlwFBVV95cUxPNVkxYUpoaU5HakliYmtFeTFueDJ2S0VDTFpxN1gtVkRhNXJ1UklIZEdfZ2JOYWo3ZE9SN2NiUFNRc20tSThPdVhYbGFtX1lmU1NkaTljaWJqSFF0TkNEWm1tTmFZa2ZOSGc2eC1Oa2JPZlBDamNFYklkZ2MzejluZWcybWdCVWRlaXpsQzM4MGtwVDR5NUFR?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "Governor-elect Gina Hinojosa talks her priorities | Inside Texas Politics: Dec. 13, 2026 - WFAA",
+        "title": "State of Texas: State faces uncertainty over $7.5 billion in federal border reimbursements - KWKT - FOX 44",
         "summary": "",
-        "source": "WFAA",
-        "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNZlJvVThGcFFUNmQyZWM3RHE5NEE1WWZPekNBdXVQZzNjandBb2NBTnktd2xUOEdrZGk3QnVIVVdiU0FDVk00bS1rNGRNTldQSnVRbURNdk9HSkVfSHN2dTN5VUFmUGNudTVoY0w5RmYtTmpTNGhDT2RmdGZBMExHV0RxMkdONEhGWkQ1UlNQQ2MybmJ2Z1drdkZNM1ZHdVQxSmVSZV9ncmF0S0pCdlZxWndwazBIMi1oNWxndU5VNWdHU3hlUUJMNDlPYlZlbzFtSFF2UG1mbGxUWmZnQUFUZkZBLTVWUzVLVTlQLXRCSmtZV3F4NTlYNnNoU3V4UnRQM3kyRENVQ2l4dmt2NFZMb2hLdkU?oc=5"
+        "source": "KWKT - FOX 44",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQUZJUjJuaDRxSml0bWxUQXVjUkwyeFVCdXJfOWdFQWFVUm5tN2VSc0RGUFVlLURFSlppQTd4OUp0V25VQlFWM0czbWNyWVJaR2ZVbW85MU1Ld2F1OWlOOUZvSUplMFo2dEZXNDdnQVJkeG1KZEt2UllWWXZ6NnNYVzB3VWVXdVgzaDhRd00wLWxzSENiM1NQVjFYdXNVNDlraXNBeml5cG9Vd3NFY1BsVFhBd2t4NWJNemQyX016RjFIMXF6SVZkUmowcU5YczBO0gHWAUFVX3lxTE9nRS1MTTlFZmhYeTBlNWRPeGVNZFF4VTFnMnZPX0o3RHNLcDdyLTcwalhYYVpGRmxNVHA5WlB5LXo5THBkNnVUX2Jod0Fack4yNDduQjFvcENhdkhGT3pGWVlTcE9pVUdaZS1VOFFQUS02cXgzR1UxSE1kWDVKNVVxeE5XNHdWS2k5Q1N0UTZwcDd3SFl1ejI5ME1YX2JLTU1takl3eU85Q1NPaERnbVV5N1lYU2FPVkpQemhJdnowbUFRcFZCMmRtUWtRQUZsQzJob3FUY3c?oc=5"
       }
     ]
   },
@@ -134,39 +134,39 @@
         "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUnlpbVRsc3RIRElTcHVfNlZSc1N6aW92OGZOX2E3OGp4VDJCeWJyTnl0ZUxia0tVZE1RY0IxM2huR2JmaW5YT3NtbzdWVVk3T2ZITXc0YzNhdV9QTkV4cG1GUXc3SDRNLVVsVUhDTUlPekMwR1hNV0RzVzMxN2N5aGwwZlZkMThnbmF4dThGR0RzdWlIblk3Um9WcXhySjlVLXNHSmhiTmZoLVhIcjZ1UWRoZnNDZXcxRGp3ZlVVemw3TmhBTXBMUm1mZkxUdTZQbFhGcW16U0V5cF9JWExWVi1xajAyVmZm?oc=5"
       },
       {
-        "tag": "Racism",
-        "title": "‘We are all Jacky.' Black, Asian leaders urge unity amid racist rhetoric after Chinese chef's death - NBC Los Angeles",
+        "tag": "Tracking",
+        "title": "Indian-origin Canadians are targets of increasing violence: Experts - New Canadian Media",
         "summary": "",
-        "source": "NBC Los Angeles",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQellueWpZbk0wVXNQQmlTTUd1OGtYdWt2TzB4bUp4bVJ6NTlkaEhjTnowYmt0VWt4SFVkTTJHZ05TZ2kxNUhiVGU5YkUtWHRTN2RPZmFXdExEaUR1bzJQMlhWN2wwRjVaZDRKRTByTi1qQnMwejJqZVA1b0lfZVNFcWkwLXBtUkRWSHNlbDJR0gGWAUFVX3lxTE80UER3T0pHa21QRUotdjZTeTM2SkNVMnFLd1pBbHVoMlpkdUVGQWhsWXBjYXdlM21VeXhRcDI3N1ZkbUt1Z0RHdWpEUVBaWlZFbVVtYlR6THpuYlBCdFdBNGdnY0lnbXFqcktEOWxyVWx3ZHZkM0VQQUprRWlXVGI5X2FienpRcC1pZnZ2N2ZDLW9ZdENRZw?oc=5"
+        "source": "New Canadian Media",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZW1nakJOeE1MLV9ZcWdnME5KaFFtYXptVnhrVlNxelJKSklJRkFpODVVNFpEMFJBeDdxSUxlQUkyemxQanR3UmczandhTXdQZkpueVhJdk15NHNTSDM0bko1M3pXYVlnTm1oV01KcjhoaTJ4ZWFia3k2eFdlZnVza2RBVHBLMmtzbkwtYmJWdzFneG5ZaC16MFd5Yw?oc=5"
       },
       {
-        "tag": "Racism",
-        "title": "A political blame game has emerged after New York City subway killing of Jacky Jie Cai Liang - The Guardian",
+        "tag": "Tracking",
+        "title": "WSO Canada and Sikh Federation Canada Release ‘Envisioning Khalistan’ Report - Sikh Siyasat News",
         "summary": "",
-        "source": "The Guardian",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY3lmWk9WUGhlRFFKcTRZc200X0tjOW5QUDRKZmFRYjJZRGMtTDQxcFpqQzJ3MHF6cXpNbjhzd05FSzBTZ2ZhU3lRNzNaOGxsQlczQ1lyalh0RkRGNVgzSmZVNWJGaF9wVWpxZ0lhUS01MGQ5UEJGRVdmVkp3eWhyejdTdUZLbDJJTm5MQlZIRktvbnMy?oc=5"
+        "source": "Sikh Siyasat News",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYmw4TURkSmxzZDFPVHJtOWJubmFzcWJ6MWMxaEY1Qk9CUGoxaFFrd0tpRnpBN1BDeXc2cVpoSlg2YTFVLVdUd2gtcGNaa081Uzk4T3A0WHBSU1lpdkd0b3NjdnY0MzN5VjRJdGNVUTZQZVhnRHJDZ0FGcENPWGpGZXBkZlpoNjR3SV9Lc0JxVGdsTWVWem54M2lSdUlCVDFWbndDX2R3?oc=5"
       }
     ]
   },
   "sports": {
     "mavericks": {
-      "headline": "Lakers' Proposed Trade Package for Mavericks' Daniel Gafford is Absurd - Yahoo Sports",
+      "headline": "Dusty May: Irving intends to play through thumb fracture - NBA.com",
       "summary": "",
-      "source": "Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWkw2ZlVvQWViSDEwWVRsX1hxZUZYSl9nRFZycW9ha3A5Y3ZwakFNVm5kSVA3eDMyVG5mdDVTd3c0TWNUWFNZUEIta2hxTXJWZTRTa0l3NzNXVUU0SkN4azBneGJzMXhzZ1BmT3pKSng5R0NhcUxkdTNoRFFZTEl2WC0ycEo2RUZJYmkzdzdQdjgxSDRobXZv?oc=5"
+      "source": "NBA.com",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcHZaMHEwakdCUWdVNVQtRHBBMHhjejJENEFTTXR1VG5RRG1OX2pfTkZqQV9LNkRaV1pxTlNTOFFjYXNLUmJhSVM5NVJrRTVuTmFxR2tCRGhhSDVlVU42dWlxYXhYQ1AtTUJoblhLOGw1VlZXSXBzNWRNOWlPRGZqd2VqUzhZelhTREFJWHJB?oc=5"
     },
     "cowboys": {
-      "headline": "Spagnola: Looking back can be little frightening - Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "headline": "3 Dallas Cowboys players fined for illegal tackles on Seahawks star - Yahoo Sports",
       "summary": "",
-      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYjBsdk00TVdnMTJybU1xOHZ2MUhxT0g2a0ZzOVJZNThGYWd5UG40eGdxN09oZnE4Nnl3RlJoSkRSTkdGSnVEYUdUckFJMm5wMzZsbnRxT3VWSGFWUGhyMUVUY19lTXhVV3RwODI4aUFfeUxiY0lLLTMtb1RTSGdPUTNrOF9xOXBFVEE?oc=5"
+      "source": "Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEdybEpEUjR4QUVOWC1ERGREaFdxd2k2UU1tTXE3cGZTYXBUY1BSS3hyLWw3STVmZFNfYlE3QkhIVGRlSXJVaXVYVkhGZmJYZFV1WXdpVkJGVWNYRmNKRmtqcXd3WTc4dmVmOFc5YnFtRy1VaG1MbkQ5Z1lmVGxjY3dGLUdCdTBibVJR?oc=5"
     },
     "longhorns": {
-      "headline": "Texas Longhorns Losing Another Player to Transfer Portal Before CFP - Sports Illustrated",
+      "headline": "Does Texas play today? Longhorns' schedule for upcoming College Football Playoff - Austin American-Statesman",
       "summary": "",
-      "source": "Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUzBZWURaYUpjSktScDJfNUlTZmhxTENtbzJ3V3Fxb2dLNDRWbU5iSi02eWUzV0NFNXBBSVZrYmZ3MzZmMjN6Tkt1X09tM19xRGhLQ0I2OXV6ZC1TU01sTWZZMjJDX1FTakw3c2lRQ2pZQUtwdUZ1LXdyemRPSzdjLWpLYWg0cDdzblFmekUzYnBNSk5feE5PZVV0Z0J0R2w3VlRIVU9FVE5WRTF4SHc?oc=5"
+      "source": "Austin American-Statesman",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNHdVNGg3UjVlVkJpbUFyZUVGdlhBOVBrRFRvOEZDZFBydnVCMXRqb1FEeENqZ0RjaDFKUGE0dy1LYkY3Wm8ybjlpaG5aV3pRaFBPRkU2UG9mRW1tRkc2V0VReFVwMmFMVzNKY0ZUYkwxT2Z1cWZwWUFxOXBlVl9MdGZxeVY4bE1EY2V2VU1IMlduMFdkYnh2bXg4TUw0aGJhWWxLalZWc25mTlhMa1E?oc=5"
     }
   }
 }
