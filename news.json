@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T03:23:55",
+  "updated": "2026-12-14T02:44:04",
   "tech": [
     {
       "tag": "AI",
@@ -26,6 +26,13 @@
   "economy": [
     {
       "tag": "Economy",
+      "title": "Crypto and private equity could come to your 401(k) under new Labor Department rule",
+      "summary": "The Department of Labor has lowered the guardrails that have kept riskier private assets out of employees' retirement accounts.",
+      "source": "",
+      "link": "https://www.npr.org/2026/12/13/nx-s1-6069511/crypto-and-private-equity-could-come-to-your-401k-under-new-labor-department-rule"
+    },
+    {
+      "tag": "Economy",
       "title": "Will this law lower your electricity bill?",
       "summary": "For the first time in decades, the U.S. will take a new approach to getting certain infrastructure projects off the ground. But will it actually save you money?",
       "source": "",
@@ -37,76 +44,69 @@
       "summary": "NPR's Steve Inskeep speaks with economist Ken Rogoff about the Consumer Price Index inflation report released Thursday.",
       "source": "",
       "link": "https://www.npr.org/2026/12/11/nx-s1-6070992/economist-discusses-latest-consumer-price-index-report"
-    },
-    {
-      "tag": "Economy",
-      "title": "Can the lessons of 1929 help us avert another economic crisis?",
-      "summary": "The New York Times financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty. Originally broadcast Dec. 10, 2025.",
-      "source": "",
-      "link": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis"
     }
   ],
   "science": [
     {
       "tag": "Science",
-      "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
-      "summary": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions…",
+      "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+      "summary": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine reptiles.",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
     },
     {
       "tag": "Science",
-      "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
-      "summary": "NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in unprecedented cosmic detail. Accomplished in just nine hours, the remarkable feat offers a glimpse of how Roman could revolutionize our…",
+      "title": "Time itself may have a tiny flaw that no clock can escape",
+      "summary": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the precision of even the most perfect clock imaginable. Although these fluctuations are…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm"
     },
     {
       "tag": "Science",
-      "title": "Shark-mounted cameras reveal the secret lives of the world’s largest fish",
-      "summary": "Shark-mounted cameras have revealed that whale sharks are surprisingly versatile feeders, casually snacking at depths previously overlooked by researchers. Their diverse feeding strategies may explain how the world's largest fish thrives in oceans where food is often scarce.",
+      "title": "Creatine may help build muscle and strength even without exercise",
+      "summary": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program. Those who combined creatine with exercise and dieting also experienced greater improvements in body composition, suggesting the supplement could…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
     }
   ],
   "politics": {
     "national": [
       {
         "tag": "National",
-        "title": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
-        "summary": "NPR's Felix Contreras speaks with political reporters, including the Wall Street Journal's Sabrina Rodriguez and Holly Otterbein of Axios, about the impact of Alexandria Ocasio-Cortez's Senate bid.",
+        "title": "How midterm losses are emboldening Republicans to push back against Trump",
+        "summary": "China is a source of many of the challenges facing the Trump administration at the moment.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching"
+        "link": "https://www.npr.org/2026/12/13/nx-s1-6072470/how-midterm-losses-are-emboldening-republicans-to-push-back-against-trump"
       },
       {
         "tag": "National",
-        "title": "A majority of states will soon be led by Democratic governors",
-        "summary": "In January, there will be more Democrats running states than Republicans after major wins up and down the ballot in the midterm election, raising questions about priorities amid divided government.",
+        "title": "All eyes are on Trump and Xi at the Miami G20 summit",
+        "summary": "President Trump will meet China's President Xi Jinping again this week. They will be attending a summit of world leaders in Miami starting Monday.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/12/nx-s1-6068103/a-majority-of-states-will-soon-be-led-by-democratic-governors"
+        "link": "https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit"
       },
       {
         "tag": "National",
-        "title": "Senate passes stopgap bill, narrowly averting government shutdown",
-        "summary": "The federal government narrowly avoided running out funding on Friday, after the Senate voted to fund the government through mid-March.",
+        "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+        "summary": "A federal judge issued a preliminary injunction to halt potential work the Trump administration planned for Washington's historic East Potomac Park golf course, citing recent administration actions",
         "source": "",
-        "link": "https://www.npr.org/2026/12/12/nx-s1-6073177/senate-passes-stopgap-bill-narrowly-averting-government-shutdown"
+        "link": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "This Week in Texas: HISD superintendent, 2027 Houston mayor's race - ABC13 Houston",
-        "summary": "",
-        "source": "ABC13 Houston",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU3NmQjVOdEVfM05rOXNnSFNGakVaMUlRcVl2SVpyd1lQTS1VQmZPOFpGQzNfaDNsX2hBdGNqbXJneHdqWFJrRTd2bW8xb1M3bkg3R0duV0d4TUZjNXNNNmxJN0VoaVlxcWUtVFBWVkRPd1RjbzFSRTFQa1NFemlyY1FCRjlYN2pYTU1FVjMxeVc1Z9IBlwFBVV95cUxPNVkxYUpoaU5HakliYmtFeTFueDJ2S0VDTFpxN1gtVkRhNXJ1UklIZEdfZ2JOYWo3ZE9SN2NiUFNRc20tSThPdVhYbGFtX1lmU1NkaTljaWJqSFF0TkNEWm1tTmFZa2ZOSGc2eC1Oa2JPZlBDamNFYklkZ2MzejluZWcybWdCVWRlaXpsQzM4MGtwVDR5NUFR?oc=5"
+        "title": "Inside Texas Politics - kens5.com",
+        "summary": "Inside Texas Politics kens5.com",
+        "source": "kens5.com",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR0JPb3lnd20wMWtlcWxKajl3N2JxSUVQZVlLck1lY21Rak5WdDFleUxPdFRhZHM4OFd6bkRnbmhiSWtqTUZwX3ZadjNwcVc1ZDc0MUR4WmJqZ05NZUtyY085bFBlb002N0YzV3ROUGt4RFNIZi1MbUNlaVlhM25RNFZ6M0JWX2QxblBQb3FqUWNIbV9wRURDN1Z3MDl6bS1Q?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "State of Texas: State faces uncertainty over $7.5 billion in federal border reimbursements - KWKT - FOX 44",
+        "title": "Inside Texas Politics: Governor-elect Gina Hinojosa on trying to end school vouchers - WFAA",
         "summary": "",
-        "source": "KWKT - FOX 44",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQUZJUjJuaDRxSml0bWxUQXVjUkwyeFVCdXJfOWdFQWFVUm5tN2VSc0RGUFVlLURFSlppQTd4OUp0V25VQlFWM0czbWNyWVJaR2ZVbW85MU1Ld2F1OWlOOUZvSUplMFo2dEZXNDdnQVJkeG1KZEt2UllWWXZ6NnNYVzB3VWVXdVgzaDhRd00wLWxzSENiM1NQVjFYdXNVNDlraXNBeml5cG9Vd3NFY1BsVFhBd2t4NWJNemQyX016RjFIMXF6SVZkUmowcU5YczBO0gHWAUFVX3lxTE9nRS1MTTlFZmhYeTBlNWRPeGVNZFF4VTFnMnZPX0o3RHNLcDdyLTcwalhYYVpGRmxNVHA5WlB5LXo5THBkNnVUX2Jod0Fack4yNDduQjFvcENhdkhGT3pGWVlTcE9pVUdaZS1VOFFQUS02cXgzR1UxSE1kWDVKNVVxeE5XNHdWS2k5Q1N0UTZwcDd3SFl1ejI5ME1YX2JLTU1takl3eU85Q1NPaERnbVV5N1lYU2FPVkpQemhJdnowbUFRcFZCMmRtUWtRQUZsQzJob3FUY3c?oc=5"
+        "source": "WFAA",
+        "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQQnJpUmxKek14ZG1vMTR2RVJ4a2tWUlZMWGtDWjFXQ2IzYmVyWDBubTFxMjBvSjFON3VZRGdYNkhmT0d2aTZoZHlOMzFTWUZkWmdrMFZFcHBGVlFadTZGZzNKVTNxZDFuTzRRc2NCYVZoNUZZZ1NDRHBNNGRpMUtpaFZMazlhZnN3TUlIaGtmVjRzYUdWLUUwc1NjaVo0T2VzR3pfWjV5c25CWno0anJXMFBGVmJCZEFMTnF4ZF9YdF9FUEFUVzJvTkZBSmc5cWhQWXdvWWsxYzlZQ01UZllTS0M2X3RyNU4tMzg4RDJ5QXRWc0ZvMEdaaWRpT1I0eEdRRzF4amlQaG9RVnU5TmtJV1RvbHdQaDl1NGc?oc=5"
       }
     ]
   },
@@ -142,31 +142,31 @@
       },
       {
         "tag": "Tracking",
-        "title": "WSO Canada and Sikh Federation Canada Release ‘Envisioning Khalistan’ Report - Sikh Siyasat News",
+        "title": "Latest News, India News, Breaking News, Business, Bollywood, Cricket, Videos & Photos - NDTV",
         "summary": "",
-        "source": "Sikh Siyasat News",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYmw4TURkSmxzZDFPVHJtOWJubmFzcWJ6MWMxaEY1Qk9CUGoxaFFrd0tpRnpBN1BDeXc2cVpoSlg2YTFVLVdUd2gtcGNaa081Uzk4T3A0WHBSU1lpdkd0b3NjdnY0MzN5VjRJdGNVUTZQZVhnRHJDZ0FGcENPWGpGZXBkZlpoNjR3SV9Lc0JxVGdsTWVWem54M2lSdUlCVDFWbndDX2R3?oc=5"
+        "source": "NDTV",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZVNXWXI5dmszeHpZR2pkSTNlRV92YXN6VHh0dmpDc0ZrQ1lDNEdiYmgzTnRvOVhyV0NuV3RyamR6T3F5cW84X0tQWndnZ2hyajJhZWd5NlkzbU5FZnFuS01Vbjc3R0VyTFQwVmJXRnNKckRKNnMxSm5lNW4yU3ZQbXBhdEsta1lUTTVvSGh3cWZ0Nk0?oc=5"
       }
     ]
   },
   "sports": {
     "mavericks": {
-      "headline": "Dusty May: Irving intends to play through thumb fracture - NBA.com",
+      "headline": "Mavericks-Bucks preview: What's Daniel Gafford doing for an encore? - NBA.com",
       "summary": "",
       "source": "NBA.com",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcHZaMHEwakdCUWdVNVQtRHBBMHhjejJENEFTTXR1VG5RRG1OX2pfTkZqQV9LNkRaV1pxTlNTOFFjYXNLUmJhSVM5NVJrRTVuTmFxR2tCRGhhSDVlVU42dWlxYXhYQ1AtTUJoblhLOGw1VlZXSXBzNWRNOWlPRGZqd2VqUzhZelhTREFJWHJB?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOGdSZkx0TlYxRUttVTlyNFplTmpYWGdFMWd2ejN1YUJ3ZkdyS3hRUzRwQmVLdTM2bWF6R3EtaE5ud2F4WTkweS11Zkh3cFF3TFpjMTZMTktJY3FEMWE2bF9NQnBORHBMSkZJT1g5bmlHaEN4RG9LUFhOU0FfSFcxY0Y4d2pqazNOZk9ySXhTOU5QNFNBaXNHOWhn?oc=5"
     },
     "cowboys": {
-      "headline": "3 Dallas Cowboys players fined for illegal tackles on Seahawks star - Yahoo Sports",
+      "headline": "Dallas Cowboys roundtable discussion: Bye week questions - Blogging The Boys",
       "summary": "",
-      "source": "Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEdybEpEUjR4QUVOWC1ERGREaFdxd2k2UU1tTXE3cGZTYXBUY1BSS3hyLWw3STVmZFNfYlE3QkhIVGRlSXJVaXVYVkhGZmJYZFV1WXdpVkJGVWNYRmNKRmtqcXd3WTc4dmVmOFc5YnFtRy1VaG1MbkQ5Z1lmVGxjY3dGLUdCdTBibVJR?oc=5"
+      "source": "Blogging The Boys",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDVqOXVvbG9ncUVmM0VSV19CNzM1YUZTZk5sdkpxMm91T3F2WXk1N1QxYjRhd1llalI2bVRwcl9ORE5mQW1CTFJEVVpMT2dzTmh5V3V2bEUyREM0eGhIbTY1dmx2Q1Z1LTZRQTBaeG4ydUh4M0RYc29hTmxaQkZvUk5IWDhzZ1VxX0F0UXFKaGliVkM5VnlEVFN1QTZ1MFFTMUVRU3gyR0NPUXBidXVzM2V1czdpdjQ?oc=5"
     },
     "longhorns": {
-      "headline": "Does Texas play today? Longhorns' schedule for upcoming College Football Playoff - Austin American-Statesman",
+      "headline": "One Player Is Becoming Indispensable to Sean Miller's Texas Longhorns - Sports Illustrated",
       "summary": "",
-      "source": "Austin American-Statesman",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNHdVNGg3UjVlVkJpbUFyZUVGdlhBOVBrRFRvOEZDZFBydnVCMXRqb1FEeENqZ0RjaDFKUGE0dy1LYkY3Wm8ybjlpaG5aV3pRaFBPRkU2UG9mRW1tRkc2V0VReFVwMmFMVzNKY0ZUYkwxT2Z1cWZwWUFxOXBlVl9MdGZxeVY4bE1EY2V2VU1IMlduMFdkYnh2bXg4TUw0aGJhWWxLalZWc25mTlhMa1E?oc=5"
+      "source": "Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeVMwWHBJUEtvLU1GclptT1dsYzVRUGhVdElNQkxPWnlMc0pUV25iYjRWVEZZbkVSQWJkSFNmZlkyUUpuOWFJZFJ4R0wxNTVfaHpZY1ZES1ZDSXhFYWsxVDNqTHdOREQxWjNNTVloVEt2aE96VkRwYzdvMndqeHBuZ01VR08tOEZkYXNqNFl2NTF4RzZFWEdfSHdJNGlPZlN5UVFyTjg5aFJGczB1SWtwS3pFQQ?oc=5"
     }
   }
 }
