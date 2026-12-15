@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-14T02:44:04",
+  "updated": "2026-12-15T08:59:18",
   "tech": [
     {
       "tag": "AI",
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in…",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
     },
     {
       "tag": "AI",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or…",
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg…",
       "source": "",
-      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
     },
     {
       "tag": "AI",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI…",
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "summary": "",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
+      "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
     }
   ],
   "economy": [
@@ -49,64 +49,64 @@
   "science": [
     {
       "tag": "Science",
-      "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
-      "summary": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine reptiles.",
+      "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+      "summary": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm"
     },
     {
       "tag": "Science",
-      "title": "Time itself may have a tiny flaw that no clock can escape",
-      "summary": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the precision of even the most perfect clock imaginable. Although these fluctuations are…",
+      "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+      "summary": "A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune. The proposed planet is distinct from the larger and…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm"
     },
     {
       "tag": "Science",
-      "title": "Creatine may help build muscle and strength even without exercise",
-      "summary": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program. Those who combined creatine with exercise and dieting also experienced greater improvements in body composition, suggesting the supplement could…",
+      "title": "Diamonds aren’t forever at eight times the speed of sound",
+      "summary": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact. This unexpected…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm"
     }
   ],
   "politics": {
     "national": [
       {
         "tag": "National",
-        "title": "How midterm losses are emboldening Republicans to push back against Trump",
-        "summary": "China is a source of many of the challenges facing the Trump administration at the moment.",
+        "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
+        "summary": "A federal judge on Monday dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a journalist. The Trump administration has made three separate attempts to prosecute Comey.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/13/nx-s1-6072470/how-midterm-losses-are-emboldening-republicans-to-push-back-against-trump"
+        "link": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey"
       },
       {
         "tag": "National",
-        "title": "All eyes are on Trump and Xi at the Miami G20 summit",
-        "summary": "President Trump will meet China's President Xi Jinping again this week. They will be attending a summit of world leaders in Miami starting Monday.",
+        "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
+        "summary": "The White House held an extraordinary \"hearing\" to weigh mortgage fraud allegations against Fed Governor Lisa Cook. She didn't participate in the hearing, which critics have dubbed a \"kangaroo court.\"",
         "source": "",
-        "link": "https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit"
+        "link": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook"
       },
       {
         "tag": "National",
-        "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
-        "summary": "A federal judge issued a preliminary injunction to halt potential work the Trump administration planned for Washington's historic East Potomac Park golf course, citing recent administration actions",
+        "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+        "summary": "The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the King James version.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo"
+        "link": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "Inside Texas Politics - kens5.com",
-        "summary": "Inside Texas Politics kens5.com",
-        "source": "kens5.com",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR0JPb3lnd20wMWtlcWxKajl3N2JxSUVQZVlLck1lY21Rak5WdDFleUxPdFRhZHM4OFd6bkRnbmhiSWtqTUZwX3ZadjNwcVc1ZDc0MUR4WmJqZ05NZUtyY085bFBlb002N0YzV3ROUGt4RFNIZi1MbUNlaVlhM25RNFZ6M0JWX2QxblBQb3FqUWNIbV9wRURDN1Z3MDl6bS1Q?oc=5"
+        "title": "Inside Texas Politics: Governor-elect Gina Hinojosa on what it would take to bring casinos here - WFAA",
+        "summary": "",
+        "source": "WFAA",
+        "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPRkVMM2ItT1cyWEJMal9oV1VJQnVELU0xQTNYcHU0N2FvOXA4WFVlbVN1Y3hndEFVWXJMVThlU2taUXpLWUY5bzhZbzl2MXFaNU1jaWM3dGk3YUtkcGFxZm9pTnpGQUlsdlBqN0VpMmRvVF9rbDRrdVlaX2VEUklVTWc1dlNhaDhNbkhCZDNwNVhlYmFkcFkzMDNGLVMwaThfdXdKYzVmQVVwQlB2cjdwVkQyM3A3OTJwU2JrQ1ktc2xhUk5Sa0pzMVBBUEpNSGRCNnEzWUxUc1ljV1ZFMkJLb1p0cElHWEFMdlFYX1hHdFljZW1tSE1fN3ZKemJWakV1XzFsYmJ4OTd0Wnc5VXl4TndYWm5hODlQS2c?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "Inside Texas Politics: Governor-elect Gina Hinojosa on trying to end school vouchers - WFAA",
+        "title": "Gina Hinojosa | Texas Governor, Political Beliefs, Family, Education, & Biography - Britannica",
         "summary": "",
-        "source": "WFAA",
-        "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQQnJpUmxKek14ZG1vMTR2RVJ4a2tWUlZMWGtDWjFXQ2IzYmVyWDBubTFxMjBvSjFON3VZRGdYNkhmT0d2aTZoZHlOMzFTWUZkWmdrMFZFcHBGVlFadTZGZzNKVTNxZDFuTzRRc2NCYVZoNUZZZ1NDRHBNNGRpMUtpaFZMazlhZnN3TUlIaGtmVjRzYUdWLUUwc1NjaVo0T2VzR3pfWjV5c25CWno0anJXMFBGVmJCZEFMTnF4ZF9YdF9FUEFUVzJvTkZBSmc5cWhQWXdvWWsxYzlZQ01UZllTS0M2X3RyNU4tMzg4RDJ5QXRWc0ZvMEdaaWRpT1I0eEdRRzF4amlQaG9RVnU5TmtJV1RvbHdQaDl1NGc?oc=5"
+        "source": "Britannica",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwQjI5ZEFRQzVMV2VnMUl1XzVOdC1VSVVjWDJuWE5FUVFwYXZXUTE3M1JhSjF1bmJVMkVtTVhYQW5mZHJhZkVLYVFKbXNtb0toSzVmb2xqbU1aQ25UUjRz?oc=5"
       }
     ]
   },
@@ -128,10 +128,17 @@
     "items": [
       {
         "tag": "Tracking",
-        "title": "Fact File: Rise in online anti-South Asian hate has real-world consequences - Toronto Star",
+        "title": "Fact File: Rise in online anti-South Asian hate has real-world consequences - Calgary Journal",
         "summary": "",
-        "source": "Toronto Star",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUnlpbVRsc3RIRElTcHVfNlZSc1N6aW92OGZOX2E3OGp4VDJCeWJyTnl0ZUxia0tVZE1RY0IxM2huR2JmaW5YT3NtbzdWVVk3T2ZITXc0YzNhdV9QTkV4cG1GUXc3SDRNLVVsVUhDTUlPekMwR1hNV0RzVzMxN2N5aGwwZlZkMThnbmF4dThGR0RzdWlIblk3Um9WcXhySjlVLXNHSmhiTmZoLVhIcjZ1UWRoZnNDZXcxRGp3ZlVVemw3TmhBTXBMUm1mZkxUdTZQbFhGcW16U0V5cF9JWExWVi1xajAyVmZm?oc=5"
+        "source": "Calgary Journal",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTjN2UU03bWFzXzl6SXBoMkNHVVJXYWJYcjBmcVVQWHFlcjdtWk5VZDdzMHVVZXQycW1INFJYaE0zc2VSc094bkZoa19VeDRSVWRKcENKcVBxQTh6ZVczMTlOZU9IWTZKRmR3YjRVRkVNZUtReHVDTWdWUGxvUXJqQzQ2T3prZy1ZazVTV1ZUSG9UbGZDUm05WVhzZVJ1ZjJtN0RlUmFqTTRvWWpYX0o1M1FB?oc=5"
+      },
+      {
+        "tag": "Tracking",
+        "title": "Seattle Diwali Event Targeted by Anti-Hindu Protesters - FāVS News",
+        "summary": "",
+        "source": "FāVS News",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oY0Z4NHlwWDBfOUItLTN1bVk3b3dPcmlzY2Q5ampDZUs2Um9Gb1RpRVAwcjhLeFZjbnVwQTdoRF9zektCcW5nR2VaWExVX1JUZzZSRDFVR2ttMVpXWmo1bmlwclQtbUE3UTdJaFJkYXRvMU5DaUFIRF9B?oc=5"
       },
       {
         "tag": "Tracking",
@@ -139,34 +146,27 @@
         "summary": "",
         "source": "New Canadian Media",
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZW1nakJOeE1MLV9ZcWdnME5KaFFtYXptVnhrVlNxelJKSklJRkFpODVVNFpEMFJBeDdxSUxlQUkyemxQanR3UmczandhTXdQZkpueVhJdk15NHNTSDM0bko1M3pXYVlnTm1oV01KcjhoaTJ4ZWFia3k2eFdlZnVza2RBVHBLMmtzbkwtYmJWdzFneG5ZaC16MFd5Yw?oc=5"
-      },
-      {
-        "tag": "Tracking",
-        "title": "Latest News, India News, Breaking News, Business, Bollywood, Cricket, Videos & Photos - NDTV",
-        "summary": "",
-        "source": "NDTV",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZVNXWXI5dmszeHpZR2pkSTNlRV92YXN6VHh0dmpDc0ZrQ1lDNEdiYmgzTnRvOVhyV0NuV3RyamR6T3F5cW84X0tQWndnZ2hyajJhZWd5NlkzbU5FZnFuS01Vbjc3R0VyTFQwVmJXRnNKckRKNnMxSm5lNW4yU3ZQbXBhdEsta1lUTTVvSGh3cWZ0Nk0?oc=5"
       }
     ]
   },
   "sports": {
     "mavericks": {
-      "headline": "Mavericks-Bucks preview: What's Daniel Gafford doing for an encore? - NBA.com",
+      "headline": "Flagg conjures up third-quarter magic as Mavericks skin Bucks - NBA.com",
       "summary": "",
       "source": "NBA.com",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOGdSZkx0TlYxRUttVTlyNFplTmpYWGdFMWd2ejN1YUJ3ZkdyS3hRUzRwQmVLdTM2bWF6R3EtaE5ud2F4WTkweS11Zkh3cFF3TFpjMTZMTktJY3FEMWE2bF9NQnBORHBMSkZJT1g5bmlHaEN4RG9LUFhOU0FfSFcxY0Y4d2pqazNOZk9ySXhTOU5QNFNBaXNHOWhn?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMFRvVEkwQklHUGZfT09vZlo3am1VUVpKZkRhVkJFc1pvb0FsWmFvTExoRk9CMDVsLXE4MzRtNzAwb2lUNGUyWXlGN1o5ZXRxWC1pVThiZUFmZ0VrS3lKeWduNW9jRTFhc2VZYk92a1o2MWlEVHR3LV9VdnBoRVRxeVU3WmthWjhZV09HSmR5Yjc1NExsY3c?oc=5"
     },
     "cowboys": {
-      "headline": "Dallas Cowboys roundtable discussion: Bye week questions - Blogging The Boys",
+      "headline": "Brian Schottenheimer on Cowboys' bye week discussions, potential personnel changes - Dallas Cowboys | Official Site of the Dallas Cowboys",
       "summary": "",
-      "source": "Blogging The Boys",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDVqOXVvbG9ncUVmM0VSV19CNzM1YUZTZk5sdkpxMm91T3F2WXk1N1QxYjRhd1llalI2bVRwcl9ORE5mQW1CTFJEVVpMT2dzTmh5V3V2bEUyREM0eGhIbTY1dmx2Q1Z1LTZRQTBaeG4ydUh4M0RYc29hTmxaQkZvUk5IWDhzZ1VxX0F0UXFKaGliVkM5VnlEVFN1QTZ1MFFTMUVRU3gyR0NPUXBidXVzM2V1czdpdjQ?oc=5"
+      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHVNRzlxcFhSTHhBbU12WEhNV1RmaG1NMjZqWnpZdDNoWjMyYTRPYXpUUDRqTkliSUJaX1ZTWGl3ekhBQjFJYURfbHlhdzdCbzVNV3ZQS21lNUh4NGU5VEZnNy1RYXZ0dlgtYUVyblBNcWJna2Y4UXg1b3VlbWtaZnBNM2lIaFlkcU1VN0pqRUc1anZPcUZ4UUlCU1dRWU9JTDJGa1ExRVdvaF9sR2hnamlGWEV5dw?oc=5"
     },
     "longhorns": {
-      "headline": "One Player Is Becoming Indispensable to Sean Miller's Texas Longhorns - Sports Illustrated",
+      "headline": "Hero Kanu Hints at Return From Injury for Texas Before College Football Playoff - Sports Illustrated",
       "summary": "",
       "source": "Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeVMwWHBJUEtvLU1GclptT1dsYzVRUGhVdElNQkxPWnlMc0pUV25iYjRWVEZZbkVSQWJkSFNmZlkyUUpuOWFJZFJ4R0wxNTVfaHpZY1ZES1ZDSXhFYWsxVDNqTHdOREQxWjNNTVloVEt2aE96VkRwYzdvMndqeHBuZ01VR08tOEZkYXNqNFl2NTF4RzZFWEdfSHdJNGlPZlN5UVFyTjg5aFJGczB1SWtwS3pFQQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS2JqVnBvdmIwQnpVaV92bDdHajFIcEliWXBIU2M2Y2RWSjR0T1NHY0N4RFN6M2haVG4yRVRSWkNNTV8tM2FjYm14TXhqQWd5NlRXUkI3ZldNaUVGQlp3MFpFakN3MFhVajIzLUt5RlJDSGN6VzJ4Wk03Q19taHpLeWc4MXBjQzdET2hYVG5xNDdYM0RJU0hMMV9oYk9ienJqOTlqSVY1YTR0NmdYZGRtQ2RNRkJ2TVUzb1dwNnJ3?oc=5"
     }
   }
 }
