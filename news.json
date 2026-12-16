@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-15T08:59:18",
+  "updated": "2026-12-16T05:17:16",
   "tech": [
     {
       "tag": "AI",
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click…",
+      "title": "Gemini’s computer use is now free on Mac",
+      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
     },
     {
       "tag": "AI",
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg…",
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks…",
       "source": "",
-      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
     },
     {
       "tag": "AI",
-      "title": "Apple is delaying Siri Recap and Live Rewind",
-      "summary": "",
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety…",
       "source": "",
-      "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
     }
   ],
   "economy": [
@@ -49,6 +49,13 @@
   "science": [
     {
       "tag": "Science",
+      "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+      "summary": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved…",
+      "source": "",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
+    },
+    {
+      "tag": "Science",
       "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
       "summary": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to…",
       "source": "",
@@ -56,57 +63,50 @@
     },
     {
       "tag": "Science",
-      "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
-      "summary": "A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune. The proposed planet is distinct from the larger and…",
+      "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+      "summary": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm"
-    },
-    {
-      "tag": "Science",
-      "title": "Diamonds aren’t forever at eight times the speed of sound",
-      "summary": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact. This unexpected…",
-      "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm"
     }
   ],
   "politics": {
     "national": [
       {
         "tag": "National",
-        "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
-        "summary": "A federal judge on Monday dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a journalist. The Trump administration has made three separate attempts to prosecute Comey.",
+        "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+        "summary": "For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender identity.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey"
+        "link": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state"
       },
       {
         "tag": "National",
-        "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
-        "summary": "The White House held an extraordinary \"hearing\" to weigh mortgage fraud allegations against Fed Governor Lisa Cook. She didn't participate in the hearing, which critics have dubbed a \"kangaroo court.\"",
+        "title": "BBC lawyers to question Trump under oath next month in defamation case",
+        "summary": "While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook"
+        "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit"
       },
       {
         "tag": "National",
-        "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
-        "summary": "The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the King James version.",
+        "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
+        "summary": "Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn't do enough to address the longer term economic viability of American farms.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments"
+        "link": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "Inside Texas Politics: Governor-elect Gina Hinojosa on what it would take to bring casinos here - WFAA",
+        "title": "Lawsuit accuses Texas family detention center of profiting from unsafe drinking water - The Texas Tribune",
         "summary": "",
-        "source": "WFAA",
-        "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPRkVMM2ItT1cyWEJMal9oV1VJQnVELU0xQTNYcHU0N2FvOXA4WFVlbVN1Y3hndEFVWXJMVThlU2taUXpLWUY5bzhZbzl2MXFaNU1jaWM3dGk3YUtkcGFxZm9pTnpGQUlsdlBqN0VpMmRvVF9rbDRrdVlaX2VEUklVTWc1dlNhaDhNbkhCZDNwNVhlYmFkcFkzMDNGLVMwaThfdXdKYzVmQVVwQlB2cjdwVkQyM3A3OTJwU2JrQ1ktc2xhUk5Sa0pzMVBBUEpNSGRCNnEzWUxUc1ljV1ZFMkJLb1p0cElHWEFMdlFYX1hHdFljZW1tSE1fN3ZKemJWakV1XzFsYmJ4OTd0Wnc5VXl4TndYWm5hODlQS2c?oc=5"
+        "source": "The Texas Tribune",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWTRzNzdQMlBXaWlpSnRHUDhGUkNKbGc2b2Vqa2J2MENYR2w3cjhhM1dNM3h4ODhiZjVaQ0J2UEt3SHo3TlNYUnZwU2lIeGVZTUs2RDV0VkFDVktwYlZ6dVo2N3lwcFRoYm45X2d4S2xzVDZpYlh3b1VyRnZVV3FGOVhqV3pMV3VLUTU1dnZYYUFGZWNmaW5XOG5IZlRRdlBYWWw5b2RtNUJhVE0?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "Gina Hinojosa | Texas Governor, Political Beliefs, Family, Education, & Biography - Britannica",
+        "title": "Texas lawmakers ask Trump to ‘Operation Warp Speed’ screwworm response - KXAN Austin",
         "summary": "",
-        "source": "Britannica",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwQjI5ZEFRQzVMV2VnMUl1XzVOdC1VSVVjWDJuWE5FUVFwYXZXUTE3M1JhSjF1bmJVMkVtTVhYQW5mZHJhZkVLYVFKbXNtb0toSzVmb2xqbU1aQ25UUjRz?oc=5"
+        "source": "KXAN Austin",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5weTFTaGdBSDk2MXB0OXc2MzNPVGlFUzZETnJSRm03aEUwOVdvM0JObC0tN0ZlN2hiZ2V0TDg2eUdUUDFjdU9yTExOYnI1Q0EyVDlaNzk0YkFBcjZaNzdhbW5MNVR1Z2ZrV0hQRTBldVNzMk9qdXktNVB0NXLSAYIBQVVfeXFMTjF1d21pNnFzZ29iaFJNVGtGZGNBaHNBNl9zc1pYQ3JpM2VWNjNtc3RZcnRrWjY1NS1VWDF0X3ljOVhyeWJJZi1veUNzaVUwVnlwVm4xNlJJWE04M3ZlZmZ4UXB4RllNbm5tTXphYXVBNVppcDFRb3IxZ21CcWRxVGJ6UQ?oc=5"
       }
     ]
   },
@@ -142,31 +142,31 @@
       },
       {
         "tag": "Tracking",
-        "title": "Indian-origin Canadians are targets of increasing violence: Experts - New Canadian Media",
+        "title": "Krishnamoorthi Presses FBI Over Absence of Hate Crime Charges in Hindu Temple Plot - INDIA New England News",
         "summary": "",
-        "source": "New Canadian Media",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZW1nakJOeE1MLV9ZcWdnME5KaFFtYXptVnhrVlNxelJKSklJRkFpODVVNFpEMFJBeDdxSUxlQUkyemxQanR3UmczandhTXdQZkpueVhJdk15NHNTSDM0bko1M3pXYVlnTm1oV01KcjhoaTJ4ZWFia3k2eFdlZnVza2RBVHBLMmtzbkwtYmJWdzFneG5ZaC16MFd5Yw?oc=5"
+        "source": "INDIA New England News",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQzUycmVRTjdCZ3VmemJTN0xDUnAzNVpIazRhRkxMbnF6YXh1S1pydTU2QjFkYkVkQkFKZTZ2a2VELVBrSjlsVkhzc041dTBQenBJdkFLcUpma3VFVTJEMHJ2d2hWOXljSk1mM281ZldSRnNxNng5bm1ZWUxrZ3BfUGdUSjhmUXA0eW9objM2bEkwVFU5TmM3R04tTldMd1czSkxBZ05Ba3BjUkhNc0ttZw?oc=5"
       }
     ]
   },
   "sports": {
     "mavericks": {
-      "headline": "Flagg conjures up third-quarter magic as Mavericks skin Bucks - NBA.com",
+      "headline": "Mavericks Get Good News on Kyrie Irving, Bad News on Another Starter - Yahoo Sports",
       "summary": "",
-      "source": "NBA.com",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMFRvVEkwQklHUGZfT09vZlo3am1VUVpKZkRhVkJFc1pvb0FsWmFvTExoRk9CMDVsLXE4MzRtNzAwb2lUNGUyWXlGN1o5ZXRxWC1pVThiZUFmZ0VrS3lKeWduNW9jRTFhc2VZYk92a1o2MWlEVHR3LV9VdnBoRVRxeVU3WmthWjhZV09HSmR5Yjc1NExsY3c?oc=5"
+      "source": "Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYlhpSnJZSmJhOEpLMGhkaVdGUTc4Z3hSV2NBVExzQm1EX1ZxNF9tS19MemljYTk2QS04RHhJdDE1NU9JV1QycFlqdkZHUWJoRTR2c2NTMFo5UWNTRTlEVWVKdlJLOG5MT2xKWjA1YjhTQUlxQWV0aEl1N2x3dWtqZDdqaUoweDVtTE5hWm5R?oc=5"
     },
     "cowboys": {
-      "headline": "Brian Schottenheimer on Cowboys' bye week discussions, potential personnel changes - Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "headline": "Big Picture: 10 Cowboys-Rams Storylines - Dallas Cowboys | Official Site of the Dallas Cowboys",
       "summary": "",
       "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHVNRzlxcFhSTHhBbU12WEhNV1RmaG1NMjZqWnpZdDNoWjMyYTRPYXpUUDRqTkliSUJaX1ZTWGl3ekhBQjFJYURfbHlhdzdCbzVNV3ZQS21lNUh4NGU5VEZnNy1RYXZ0dlgtYUVyblBNcWJna2Y4UXg1b3VlbWtaZnBNM2lIaFlkcU1VN0pqRUc1anZPcUZ4UUlCU1dRWU9JTDJGa1ExRVdvaF9sR2hnamlGWEV5dw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xaVlyX3paTklleWNiTFZsbXRsb2dwU09uYTZ2aDA0RTZ0RkFMcjdUYjhKczV0VnBJczQwdGhTSUJBOUp4M0xRTVpzT0VLRUpSQXI1RktEOUVVREhiY01SVUZzdkszOXJnWWFPQS1pNXh4VmhUTXdoSjAxcmZrUQ?oc=5"
     },
     "longhorns": {
-      "headline": "Hero Kanu Hints at Return From Injury for Texas Before College Football Playoff - Sports Illustrated",
+      "headline": "The Band Perry to headline Longhorn City Limits presented by Hollister on December 19 - University of Texas Athletics",
       "summary": "",
-      "source": "Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS2JqVnBvdmIwQnpVaV92bDdHajFIcEliWXBIU2M2Y2RWSjR0T1NHY0N4RFN6M2haVG4yRVRSWkNNTV8tM2FjYm14TXhqQWd5NlRXUkI3ZldNaUVGQlp3MFpFakN3MFhVajIzLUt5RlJDSGN6VzJ4Wk03Q19taHpLeWc4MXBjQzdET2hYVG5xNDdYM0RJU0hMMV9oYk9ienJqOTlqSVY1YTR0NmdYZGRtQ2RNRkJ2TVUzb1dwNnJ3?oc=5"
+      "source": "University of Texas Athletics",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdzJxZGxQSWw1WVpnOVhoa1FMandlQWk3amhiMW9HYUM1ZEVZa1Atb3ZuT1RvSGw3OVFQWDNCWlZ0TklkcS11NmhDMloyWnVjREZGUm1kWHlELU1IeEpfOEhpYzFDUC0xQ2wyTC1UcDljWTFIV3FTdjhjZXJxb0g3QW9VMEE4NG1lN1A0MjdaMlRMUEMxeHV5UWc1UHJyZEowcUlhak15d2xrcmdZU19nZmlDamhXM19YQW4xd2VPdmNsSGw4QnMzRTJEWEhKeWdveG90T0JqQVR0Q0s3Sk9pSmxfWjZxUGRDVGF0Y2ZvcE5pbXg5NkRZcw?oc=5"
     }
   }
 }
