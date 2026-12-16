@@ -1,112 +1,112 @@
 {
-  "updated": "2026-12-16T05:17:16",
+  "updated": "2026-12-16T20:28:26",
   "tech": [
     {
       "tag": "AI",
-      "title": "Gemini’s computer use is now free on Mac",
-      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
     },
     {
       "tag": "AI",
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks…",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators…",
       "source": "",
-      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
     },
     {
       "tag": "AI",
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety…",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks.…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
     }
   ],
   "economy": [
+    {
+      "tag": "Economy",
+      "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
+      "summary": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
+      "source": "",
+      "link": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money"
+    },
+    {
+      "tag": "Economy",
+      "title": "Despite near-record taxpayer subsidies, farmers scrape by",
+      "summary": "Federal farm subsidies hit near-record levels this year, accounting for more than a third of farm income. Farmers say the payments didn't make up for money lost over President Trump's foreign policy.",
+      "source": "",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6058040/despite-near-record-taxpayer-subsidies-farmers-scrape-by"
+    },
     {
       "tag": "Economy",
       "title": "Crypto and private equity could come to your 401(k) under new Labor Department rule",
       "summary": "The Department of Labor has lowered the guardrails that have kept riskier private assets out of employees' retirement accounts.",
       "source": "",
       "link": "https://www.npr.org/2026/12/13/nx-s1-6069511/crypto-and-private-equity-could-come-to-your-401k-under-new-labor-department-rule"
-    },
-    {
-      "tag": "Economy",
-      "title": "Will this law lower your electricity bill?",
-      "summary": "For the first time in decades, the U.S. will take a new approach to getting certain infrastructure projects off the ground. But will it actually save you money?",
-      "source": "",
-      "link": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill"
-    },
-    {
-      "tag": "Economy",
-      "title": "Economist discusses latest Consumer Price Index report",
-      "summary": "NPR's Steve Inskeep speaks with economist Ken Rogoff about the Consumer Price Index inflation report released Thursday.",
-      "source": "",
-      "link": "https://www.npr.org/2026/12/11/nx-s1-6070992/economist-discusses-latest-consumer-price-index-report"
     }
   ],
   "science": [
+    {
+      "tag": "Science",
+      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+      "summary": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and suggest that…",
+      "source": "",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
+    },
+    {
+      "tag": "Science",
+      "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+      "summary": "Researchers have uncovered evidence that Sir John Gage, a powerful enforcer of Henry VIII’s religious reforms, secretly safeguarded a dangerous Catholic manuscript. The discovery of six missing pages reveals his conflicting loyalties and offers a fascinating glimpse into clandestine efforts to…",
+      "source": "",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm"
+    },
     {
       "tag": "Science",
       "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
       "summary": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved…",
       "source": "",
       "link": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
-    },
-    {
-      "tag": "Science",
-      "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
-      "summary": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to…",
-      "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm"
-    },
-    {
-      "tag": "Science",
-      "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
-      "summary": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of…",
-      "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm"
     }
   ],
   "politics": {
     "national": [
       {
         "tag": "National",
-        "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
-        "summary": "For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender identity.",
+        "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
+        "summary": "The New York Times Chief Congressional Correspondent Carl Hulse takes stock of the dramatic changes coming to Washington in January, as Democrats control the House and Senate with healthy majorities.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state"
+        "link": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house"
       },
       {
         "tag": "National",
-        "title": "BBC lawyers to question Trump under oath next month in defamation case",
-        "summary": "While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office.",
+        "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+        "summary": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit"
+        "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick"
       },
       {
         "tag": "National",
-        "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
-        "summary": "Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn't do enough to address the longer term economic viability of American farms.",
+        "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
+        "summary": "With funding from Lutnick's Department of Commerce, and money raised by his former firm on Wall Street, USA Rare Earth vaulted to the top.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability"
+        "link": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "Lawsuit accuses Texas family detention center of profiting from unsafe drinking water - The Texas Tribune",
+        "title": "Texas politics is entering a new era. Here's what's at stake for lawmakers and Texans in 2027. - CBS News",
         "summary": "",
-        "source": "The Texas Tribune",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWTRzNzdQMlBXaWlpSnRHUDhGUkNKbGc2b2Vqa2J2MENYR2w3cjhhM1dNM3h4ODhiZjVaQ0J2UEt3SHo3TlNYUnZwU2lIeGVZTUs2RDV0VkFDVktwYlZ6dVo2N3lwcFRoYm45X2d4S2xzVDZpYlh3b1VyRnZVV3FGOVhqV3pMV3VLUTU1dnZYYUFGZWNmaW5XOG5IZlRRdlBYWWw5b2RtNUJhVE0?oc=5"
+        "source": "CBS News",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc1Jhd1VIU3U5c2ZKSlVfM05xV2hWa1hNNm1scVI3RENlRk1sd0Nzd3NOTEZOSTdsaEF5MzBNVHJub0tjRmo5VlVlOGtVZkNOMG1SMThwODB4TmJ4cnhfckVuVmtLSk1TZXRETGt1WU9jSWd1MHo0d3haSXpjRGgzQk9TTVFkT3FFaXVIZ1g4X2w3dFlw?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "Texas lawmakers ask Trump to ‘Operation Warp Speed’ screwworm response - KXAN Austin",
+        "title": "Texas’s Right-Wing Billionaire Bully Now Wants to Play Nice With Dems - Texas Monthly",
         "summary": "",
-        "source": "KXAN Austin",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5weTFTaGdBSDk2MXB0OXc2MzNPVGlFUzZETnJSRm03aEUwOVdvM0JObC0tN0ZlN2hiZ2V0TDg2eUdUUDFjdU9yTExOYnI1Q0EyVDlaNzk0YkFBcjZaNzdhbW5MNVR1Z2ZrV0hQRTBldVNzMk9qdXktNVB0NXLSAYIBQVVfeXFMTjF1d21pNnFzZ29iaFJNVGtGZGNBaHNBNl9zc1pYQ3JpM2VWNjNtc3RZcnRrWjY1NS1VWDF0X3ljOVhyeWJJZi1veUNzaVUwVnlwVm4xNlJJWE04M3ZlZmZ4UXB4RllNbm5tTXphYXVBNVppcDFRb3IxZ21CcWRxVGJ6UQ?oc=5"
+        "source": "Texas Monthly",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObHd4RThMX1QzcTRERVVPUzI5elJzZjNQaFpKeUxicVg4eVducHRUVFBtaWlkaG12SzRzbmdEVEVnbnd1YU85OUd2Vmp1UmlvQVR0U2Q5N2pic015Q19ycmZoZE1zWnJmT0tRMFo2TW1Mbm82REtLQWt0TXNvN2RqcQ?oc=5"
       }
     ]
   },
@@ -142,31 +142,39 @@
       },
       {
         "tag": "Tracking",
-        "title": "Krishnamoorthi Presses FBI Over Absence of Hate Crime Charges in Hindu Temple Plot - INDIA New England News",
+        "title": "Poll: Most US voters say Indian immigrants assimilate, but concerns over jobs persist - New India Abroad",
         "summary": "",
-        "source": "INDIA New England News",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQzUycmVRTjdCZ3VmemJTN0xDUnAzNVpIazRhRkxMbnF6YXh1S1pydTU2QjFkYkVkQkFKZTZ2a2VELVBrSjlsVkhzc041dTBQenBJdkFLcUpma3VFVTJEMHJ2d2hWOXljSk1mM281ZldSRnNxNng5bm1ZWUxrZ3BfUGdUSjhmUXA0eW9objM2bEkwVFU5TmM3R04tTldMd1czSkxBZ05Ba3BjUkhNc0ttZw?oc=5"
+        "source": "New India Abroad",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVk54RDMxQ3NQNjJ6cWhCeW1wRVcwdDJuTEFxZnBpcHhkOFNNR2lMSFdka0g0V0xXVXAzVUJkc25QWG5kcnZuTkJQQ0xMa1cwdENmelRfU1RiM1BYUmxuQTZ3d2Vha3JadTZNMmxnTGEzY2ViME16Z3dfal8xanY3NWdmZXJ2RFRMNmw4RUczSWZRcUdSUlBndFJQQlRkYjdjRmZIVl80Q0Zva0VJVk1MUTJXYlprN2Z5bV9BNHNyWmF2ejNReEl4aHVESG53RDQ?oc=5"
       }
     ]
   },
   "sports": {
     "mavericks": {
-      "headline": "Mavericks Get Good News on Kyrie Irving, Bad News on Another Starter - Yahoo Sports",
+      "headline": "Dallas Mavericks vs Brooklyn Nets Dec 16, 2026 Game Summary - NBA.com",
       "summary": "",
-      "source": "Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYlhpSnJZSmJhOEpLMGhkaVdGUTc4Z3hSV2NBVExzQm1EX1ZxNF9tS19MemljYTk2QS04RHhJdDE1NU9JV1QycFlqdkZHUWJoRTR2c2NTMFo5UWNTRTlEVWVKdlJLOG5MT2xKWjA1YjhTQUlxQWV0aEl1N2x3dWtqZDdqaUoweDVtTE5hWm5R?oc=5"
+      "source": "NBA.com",
+      "link": "https://news.google.com/rss/articles/CBMiugRBVV95cUxOZWNCY1F3QnFhNG5xc1d0YW00bE95SGM3TERBSjRINTFnbmlBVUNMMGU0NHU2NHVJd1FjcGVJRWdEM0ZDQ2hxeTAtbWFfZVhxSm5EOENja1B4dTJOM0xSMjViU2k4VFZlVkl2elpBUm94c0Q3NlpjNFJFVWtpZXNRc0lvNnZEYmJzZVBXUDhuV0NiQlRlYWtIMU9WUy1RMG4wREZDLXVVX1pKNHRIRkRpMlNTWG1SOUdqTUtsMDdqU3VUNTdqZmNWamd6VEduRU5YZEhRamhLYmtSNHlJWHR6bDN4bEh6UXJMTjh6RHo4OVcxaGRfb3hVMFVzWjlMczhpcUp5TEtiMjdzQUhuNU8zN3A3bjRQNFU2Mm53RFo3YllrMVZ5UmtPSF9rc01CUm5PRFhDNWRGOE0xREMtbHdjekhtejZTR2pnVDkxdjlwMzVaLTVheHEyaUNORFpuQTBrYlBMOGxqS0RvcG02d0wyaFE1eXUtaW5vd1g4b1BtRV80ZmhVWmVfWWktbTNxd2hNdHMzaHJja3I1YkxrY2JpWGJMQkpQd3YxOUVQMk52VnF1eUNsd2wtc0Q2MnJTRGx5UnhqNUMzUWpWU0d5Z1pfTnprWUltWHl4VEpVWm16c3lfN193NmN0R3FXVVFMSXhuQzVmY0NvUElmSjVzejNZQU5oQjIxblQ2Nl9jUmhZdERSWFgyYXBzX19MOE91NUhPU3N5c2xtMFpEeGZlRXdDUjRaR2FydU8yYnc?oc=5"
     },
     "cowboys": {
-      "headline": "Big Picture: 10 Cowboys-Rams Storylines - Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "headline": "2027 Cowboys free agency: 24 players with expiring contracts in Dallas - Dallas Cowboys | Official Site of the Dallas Cowboys",
       "summary": "",
       "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xaVlyX3paTklleWNiTFZsbXRsb2dwU09uYTZ2aDA0RTZ0RkFMcjdUYjhKczV0VnBJczQwdGhTSUJBOUp4M0xRTVpzT0VLRUpSQXI1RktEOUVVREhiY01SVUZzdkszOXJnWWFPQS1pNXh4VmhUTXdoSjAxcmZrUQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWUtUWG9Dc3d4X0FuV245dEJKOFNyejRENEhJM0RnaTVlcFc5X2RPTDdpS19rMjZDeHVvcm1ONXE0OTZlaU5PdHBreDVaRy1qekhONHZ2RllFeEtkZFAwSEdOVGM5bmtUNXpmRGVtem55OHRoVG9wYU9NbDB4R2dwWDdwMFFrejhEVXBKNVFtRWlnLUtfUzNsTHBlaldQWjRUYnFkS2pEUQ?oc=5"
     },
     "longhorns": {
-      "headline": "The Band Perry to headline Longhorn City Limits presented by Hollister on December 19 - University of Texas Athletics",
-      "summary": "",
+      "headline": "Football’s 2027 schedule announced - University of Texas Athletics",
+      "summary": "Football’s 2027 schedule announced University of Texas Athletics",
       "source": "University of Texas Athletics",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdzJxZGxQSWw1WVpnOVhoa1FMandlQWk3amhiMW9HYUM1ZEVZa1Atb3ZuT1RvSGw3OVFQWDNCWlZ0TklkcS11NmhDMloyWnVjREZGUm1kWHlELU1IeEpfOEhpYzFDUC0xQ2wyTC1UcDljWTFIV3FTdjhjZXJxb0g3QW9VMEE4NG1lN1A0MjdaMlRMUEMxeHV5UWc1UHJyZEowcUlhak15d2xrcmdZU19nZmlDamhXM19YQW4xd2VPdmNsSGw4QnMzRTJEWEhKeWdveG90T0JqQVR0Q0s3Sk9pSmxfWjZxUGRDVGF0Y2ZvcE5pbXg5NkRZcw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQWk0Zmgwa0swb1l0Y3IydHJZRENIcWZjU1NzNVBiNGJqYzBvQzVXRWp5UUVRVjMzZndNdkxJbC1nMzBvZUIybElHUG9zQ1RmZjBKQk5Na1Z6WERvaWhGMWRPeU45X2JGMzJ1NGx5V2hjejYzcV9tYWh0N3hYaE1iVFl3?oc=5"
     }
-  }
+  },
+  "breakingSports": [
+    "What we're hearing on the coaching carousel, the NFC East, more: Fowler and Graziano share NFL buzz",
+    "Power Rankings: Best, worst teams through 14 weeks, plus shocking statistical rankings",
+    "Sources: Texas Tech could forfeit CFP game if ineligible QB Castellanos plays",
+    "Bucs excuse Irving for 'personal reasons'; Mayfield to back RB 'no matter what'",
+    "Amid AD rumors, Nurse dismisses idea that Sixers are looking to trade Embiid",
+    "Texas Tech board chair Campbell on QB Castellanos: 'Going to play either way'"
+  ]
 }
