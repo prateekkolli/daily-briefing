@@ -1,29 +1,36 @@
 {
-  "updated": "2026-12-17T17:22:21",
+  "updated": "2026-12-18T16:58:26",
   "tech": [
     {
       "tag": "AI",
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both…",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post…",
       "source": "",
-      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
     },
     {
       "tag": "AI",
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives,…",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new…",
       "source": "",
-      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
     },
     {
       "tag": "AI",
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+      "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
     }
   ],
   "economy": [
+    {
+      "tag": "Economy",
+      "title": "How does parental leave affect consumption habits?",
+      "summary": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
+      "source": "",
+      "link": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits"
+    },
     {
       "tag": "Economy",
       "title": "How is Russia punching above its economic weight?",
@@ -37,13 +44,6 @@
       "summary": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
       "source": "",
       "link": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money"
-    },
-    {
-      "tag": "Economy",
-      "title": "Despite near-record taxpayer subsidies, farmers scrape by",
-      "summary": "Federal farm subsidies hit near-record levels this year, accounting for more than a third of farm income. Farmers say the payments didn't make up for money lost over President Trump's foreign policy.",
-      "source": "",
-      "link": "https://www.npr.org/2026/12/16/nx-s1-6058040/despite-near-record-taxpayer-subsidies-farmers-scrape-by"
     }
   ],
   "science": [
@@ -73,40 +73,40 @@
     "national": [
       {
         "tag": "National",
-        "title": "Epstein survivor reacts to Trump's veto of Epstein transparency legislation",
-        "summary": "NPR speaks with Dani Bensky, a survivor of Jeffrey Epstein's abuse, about President Trump's late night veto of Epstein transparency legislation.",
+        "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+        "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/17/nx-s1-6082670/epstein-survivor-reacts-to-trumps-veto-of-epstein-transparency-legislation"
+        "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts"
       },
       {
         "tag": "National",
-        "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
-        "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
+        "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+        "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick"
+        "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill"
       },
       {
         "tag": "National",
-        "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
-        "summary": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
+        "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+        "summary": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
+        "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "Politics and Policy: Converging Public Opinion in California and Texas - Carnegie Endowment for International Peace",
+        "title": "Timeline: Dan Patrick’s rise to power and 20 years reshaping Texas politics - Houston Chronicle",
         "summary": "",
-        "source": "Carnegie Endowment for International Peace",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLTA5dG5ON00wbTdvY2cwRjdFeXpENDQ0b195V0dVNElFcFV4bFRaQVpONGpHUWZqRnphaVZWeGJlaXZjQ1o2QXFYSXpFa2xqSUZSNVNHc1FYdG1WRnJQb3luSHJxTEhOMThPaG9GX2dLUW9Wd0dzQU5mUUF0UEZqMHRnM0JIcnF4UHFDMkI3aTJMTFNqeTNUWks0MTRXRDNsak1uR1FhVW9IZnRKRHB2Mlk4Yjc1RnBsYThYQ3MzSEVoaHptb09UZGZKOWtfaDdaV01YNW8yUlNsU3JuTDRlOXZUMlY5NjhLaFVzOA?oc=5"
+        "source": "Houston Chronicle",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RWXNLSDVtUlhEaDBSX1N0SXQxWEt6Vmh4TW5ZLWpjazFPZlNIYWN2Z2NNeEl3alYwcW8tTzFpTlpCZ2JfRVMtZlczS1BVRHdqR1I3QXpMTWJXNm1ZN1VCR2pCRXhTRWN0UUVRdEVhX0MzVTU5bERSaQ?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "Texas saw slowest population growth since 1988 amid immigration crackdown - The Texas Tribune",
+        "title": "Looking Back and Forward After a Watershed Year In Texas Politics - The Texas Politics Project",
         "summary": "",
-        "source": "The Texas Tribune",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMkdobzlDNHRMcFdHbDM4LUlIZTRHYjI4SGxEU252aUExNWYxTVdTRWZYdVhoeFVXaGpkTG9RQ2hEMXctM2NKb3FTdUkyb2o4b1g0T1IxU3RHWFh4aDEtcFE1N1ZhMTljb1ZMQ21kVFZza3pSTEJZVndiU3dZY3V6OGx3?oc=5"
+        "source": "The Texas Politics Project",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOWNDdkJxb0RGWE45aDhZcENTdU9mdmp5WWZ4YVk2Q1JISTRheGthWXEtRUwzSGF0cjBfellMQ2x4cDZpR0ZuUEh4ZW8wdE5jRmN5YzFCRXo1eUZLa3czZ2VDajRxN0RJb1piS1hFNkRSRVk3a2lWN3U0TldWcFcxYlJBaGZsbVVjMWx3S1Z4eV90dXBvcVBHcnN3bU5HMDJidjZpZUtn?oc=5"
       }
     ]
   },
@@ -151,22 +151,22 @@
   },
   "sports": {
     "mavericks": {
-      "headline": "The Mavericks have a draft pick problem as trade season begins - The Smoking Cuban",
+      "headline": "Spencer Dinwiddie | Guard | Dallas Mavericks - NBA.com",
       "summary": "",
-      "source": "The Smoking Cuban",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb25wbGw2b3BLaUt5U0ZOTnFyRGU1RkFON0tuajdXZzdtU1E4U3ZEa2RrYy1SUkZrc0x6LVpPUXB2RGJEQ3RkMEpsSXhjOWZMcGFhRUp0WUp2aG9XUnQ0bDVhenBMMTlZZXptWENfa1Y1aDdualpJamtMLWxRRkctZXVVbVVtdTZtSGx6TA?oc=5"
+      "source": "NBA.com",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xdU9OR2w0VllMMnQxOTBTVHlCbHQtdWxvV3p1dXNQOWV5OTR4M2RhUEEwbTR2cHJWRnBGOVZlcklVTER1RVJGMlRzUWw1ZnJjRUk5ZzZQMW1UMUdFYmZqTEZQWUM1MVJ1SGIxa3QxS2tieXRxNkVhREpuLVhLOUU?oc=5"
     },
     "cowboys": {
-      "headline": "Dallas Cowboys-Rams Uniform Matchup Brings Rare But Beloved Combo To Week 15 - Sports Illustrated",
+      "headline": "Cowboys-Rams: How to Watch, Listen, Stream in Week 15 - Dallas Cowboys | Official Site of the Dallas Cowboys",
       "summary": "",
-      "source": "Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV19qS2lndmZma2kxWXQ0RE1Tc0JKZWJxVTd4THNmeUVhT3BfQmZkRExuNGhyeFdvTnlVcmdPdzZMMnZxVXlsWjdjV2ZXYVc4TXNBSl83Ml9FUXJsWnZWWGRxT1RLRnNrODlCOE92NGVJUVdMMHlfNUxkUjVNLXMzdHFwTkVVZE9SYy1xMW9NeExROTd6ZjlCRnJUQk44UzJqLUdkclA5NUs?oc=5"
+      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOUV3a1ZPS0hHZEF6VTFWTUIzZkhRRkpGYlR3VnJsOXE1U1F5UHFhMlB5eW1qMnN3el9DcGRsb21jSm0tQWZrU0VZRVd2dUFudjA5VEtLSVhkQ0lFQnd2Z2tHUzJBWW0zTmxHWl94dlAwbVdEeWRXeTNVeEZudmhqZTlZZkFWUzZEN3FidWZ3?oc=5"
     },
     "longhorns": {
-      "headline": "Football’s 2027 schedule announced - University of Texas Athletics",
-      "summary": "Football’s 2027 schedule announced University of Texas Athletics",
-      "source": "University of Texas Athletics",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQWk0Zmgwa0swb1l0Y3IydHJZRENIcWZjU1NzNVBiNGJqYzBvQzVXRWp5UUVRVjMzZndNdkxJbC1nMzBvZUIybElHUG9zQ1RmZjBKQk5Na1Z6WERvaWhGMWRPeU45X2JGMzJ1NGx5V2hjejYzcV9tYWh0N3hYaE1iVFl3?oc=5"
+      "headline": "Longhorns Daily News: Texas football’s three consensus All-Americans are all on defense for first time in program history - Burnt Orange Nation",
+      "summary": "",
+      "source": "Burnt Orange Nation",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOXd3RUVSWFlnSTJJN204ZXJMNl9GTlB0NXQyS1RTemVuMUlFNFZvMFlIUWdmck5YcnJ2Yl83djdwdk1OYVFEMlNERHdzQ0E4ckpxdFUtckwyajdaSlpQQmRiZkNZazhIb1h5UTVjdVpmNnVnUWU0U1plb0xEZ3RQN1Zldll3Q0NFbmFSaEFmT0NvTTJYTk03X1EyRjdIZmh5bndiY2ZwSlc?oc=5"
     }
   }
 }
