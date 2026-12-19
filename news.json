@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-18T16:58:26",
+  "updated": "2026-12-19T16:06:51",
   "tech": [
     {
       "tag": "AI",
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post…",
+      "title": "The year AI got better, and the backlash got worse",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
     },
     {
       "tag": "AI",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new…",
+      "title": "Of course AI can’t make GTA VI",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
     },
     {
       "tag": "AI",
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of…",
+      "title": "Our favorite Installer things of 2026",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone…",
       "source": "",
-      "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
     }
   ],
   "economy": [
@@ -49,6 +49,13 @@
   "science": [
     {
       "tag": "Science",
+      "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+      "summary": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a…",
+      "source": "",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
+    },
+    {
+      "tag": "Science",
       "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
       "summary": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes drive evolutionary innovation.",
       "source": "",
@@ -60,53 +67,46 @@
       "summary": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
       "source": "",
       "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
-    },
-    {
-      "tag": "Science",
-      "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
-      "summary": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual…",
-      "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
     }
   ],
   "politics": {
     "national": [
       {
         "tag": "National",
-        "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-        "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
+        "title": "Howard Lutnick had a rough week before Congress. What did his testimony reveal?",
+        "summary": "Commerce Secretary Howard Lutnick did himself few favors before Congress this week. But what did we actually learn from his testimony?",
         "source": "",
-        "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts"
+        "link": "https://www.npr.org/2026/12/19/nx-s1-6085202/howard-lutnick-had-a-rough-week-before-congress-what-did-his-testimony-reveal"
       },
       {
         "tag": "National",
-        "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-        "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
+        "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
+        "summary": "Congress overrode President Trump's veto of the Epstein Files Transparency Act, after he accused them of having the \"Epstein yips.\" And Commerce Secretary Howard Lutnick had a rough hearing on Nvidia.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill"
+        "link": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia"
       },
       {
         "tag": "National",
-        "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-        "summary": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
+        "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
+        "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override"
+        "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "Timeline: Dan Patrick’s rise to power and 20 years reshaping Texas politics - Houston Chronicle",
+        "title": "Where does 2026 fit in Texas political history? - Houston Chronicle",
         "summary": "",
         "source": "Houston Chronicle",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RWXNLSDVtUlhEaDBSX1N0SXQxWEt6Vmh4TW5ZLWpjazFPZlNIYWN2Z2NNeEl3alYwcW8tTzFpTlpCZ2JfRVMtZlczS1BVRHdqR1I3QXpMTWJXNm1ZN1VCR2pCRXhTRWN0UUVRdEVhX0MzVTU5bERSaQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEZPd2Z1bFdWWElqTzR3MzJ5U0t1S3ZVVTBDejlfUFQtb3pWc0pwNDhqY0djUGFYZ1VwYkMwVVdWTF90UG8yMHh2ZnBQMldCUVFrQ2FadFhpVVpEN2ZfUGRxNTBvejdyYzhYU3paQzdUSEFhU3prcUVXU1hpTDdmRXZtWUEtRXhyUTVoNDA1NWprX1Qza0lTWFVKZl9KMFNyZHNBUE5hZ2xUb3M2MjUwT2FubVQ4b1VhM3Ixdg?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "Looking Back and Forward After a Watershed Year In Texas Politics - The Texas Politics Project",
+        "title": "EAST TEXAS POLITICS: Rep. Nathaniel Moran on AI: ‘We’ve got to start with human control’ - KLTV.com",
         "summary": "",
-        "source": "The Texas Politics Project",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOWNDdkJxb0RGWE45aDhZcENTdU9mdmp5WWZ4YVk2Q1JISTRheGthWXEtRUwzSGF0cjBfellMQ2x4cDZpR0ZuUEh4ZW8wdE5jRmN5YzFCRXo1eUZLa3czZ2VDajRxN0RJb1piS1hFNkRSRVk3a2lWN3U0TldWcFcxYlJBaGZsbVVjMWx3S1Z4eV90dXBvcVBHcnN3bU5HMDJidjZpZUtn?oc=5"
+        "source": "KLTV.com",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNakVhWmlRcXdibjJ1eWozVGRIUzJ1Y0JKNDg4dHNpMExCXzNzU3dhVE5qa2lla05ZSmg4NWYwNFZrNFVScjBoSEh0a3h4alByNmlzNmYzVnhWbms2SHBaSWlYSDd1RTNHVDNyVDhHS2ptZmduQ2FsTzJxMERub1JTTzJ2NC1CQ1hjalBFMXdubVR5V29KVGI5QnhqSzlHWUx2VTJ0Y05GWkJpTEZkSXfSAcIBQVVfeXFMUDNtNGlhbUhya2JUSWhHMENEWGREODhCcXRGS1dWN2FaQmFPeEhGQ2R5SUV5VTBSNjdUWGpKcmw3UllIWkpiQmxsMFltWUYxRUQwT3ZDOTJaU3hLSWVZTTREeGlfdjF6VHBsWlRQOE5JTDhIR2hWcWxHVWVGVXBlSi16S2J6MG9GcjhxT292aUVyS09OVEExdldVMVVGRk1KY1k1UXE4T1Z1ZHJIblk0LVY1eWg0cEZmLVVkM1p0Nk82dUE?oc=5"
       }
     ]
   },
@@ -151,22 +151,22 @@
   },
   "sports": {
     "mavericks": {
-      "headline": "Spencer Dinwiddie | Guard | Dallas Mavericks - NBA.com",
-      "summary": "",
-      "source": "NBA.com",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xdU9OR2w0VllMMnQxOTBTVHlCbHQtdWxvV3p1dXNQOWV5OTR4M2RhUEEwbTR2cHJWRnBGOVZlcklVTER1RVJGMlRzUWw1ZnJjRUk5ZzZQMW1UMUdFYmZqTEZQWUM1MVJ1SGIxa3QxS2tieXRxNkVhREpuLVhLOUU?oc=5"
+      "headline": "Chicago Bulls @ Dallas Mavericks Odds - FanDuel Sportsbook",
+      "summary": "Chicago Bulls @ Dallas Mavericks Odds FanDuel Sportsbook",
+      "source": "FanDuel Sportsbook",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVldrbkVRY19fV1U0QmJmQmg2WlhmZlFQLXo4a3pMYmgydnJ0NmVmNmcyZGdnTkhXWUdteHF4YnY3R0xKTXRsTWdydWxBU2FiZHhMSTJUdURPeFlfTUhDaGJzdXV0cXVHSXhFVExUU2RBUmZXNHB1VFBoMzBBS2tZRGlwTHVxT2NuWTVRZ1J4MVk?oc=5"
     },
     "cowboys": {
-      "headline": "Cowboys-Rams: How to Watch, Listen, Stream in Week 15 - Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "headline": "Gut Feeling: Staff predictions for Cowboys-Rams - Dallas Cowboys | Official Site of the Dallas Cowboys",
       "summary": "",
       "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOUV3a1ZPS0hHZEF6VTFWTUIzZkhRRkpGYlR3VnJsOXE1U1F5UHFhMlB5eW1qMnN3el9DcGRsb21jSm0tQWZrU0VZRVd2dUFudjA5VEtLSVhkQ0lFQnd2Z2tHUzJBWW0zTmxHWl94dlAwbVdEeWRXeTNVeEZudmhqZTlZZkFWUzZEN3FidWZ3?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc3BOS0JUUi1NWDFUdkdyOGdJQkh4VjdXYk1DOFpYQktDbzNUZ2xSTUNDN2k1TmJiQWxRaUFtdGlPZ0tHLTJTeXA4NmZmTFZLeU9CTUJWdndtc2J3b0xJT1R5dUhEWkEzaG5tU1ZYRjRydHZYRV9IY1g2SVlyaFVHUDJQblBHNDB5QVZDWVdEQkM?oc=5"
     },
     "longhorns": {
-      "headline": "Longhorns Daily News: Texas football’s three consensus All-Americans are all on defense for first time in program history - Burnt Orange Nation",
+      "headline": "How to watch Texas vs Boise State in the College Football Playoff today - Austin American-Statesman",
       "summary": "",
-      "source": "Burnt Orange Nation",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOXd3RUVSWFlnSTJJN204ZXJMNl9GTlB0NXQyS1RTemVuMUlFNFZvMFlIUWdmck5YcnJ2Yl83djdwdk1OYVFEMlNERHdzQ0E4ckpxdFUtckwyajdaSlpQQmRiZkNZazhIb1h5UTVjdVpmNnVnUWU0U1plb0xEZ3RQN1Zldll3Q0NFbmFSaEFmT0NvTTJYTk03X1EyRjdIZmh5bndiY2ZwSlc?oc=5"
+      "source": "Austin American-Statesman",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT0R6VHhzajRaQjlMalQtazd1UDJNMk10TTZYWUpnd0gyX3NDNFlxYTVuc1Z4X1dJT1pJM09nakJTVWdYb2tzNnpqNTJDMTlWZTh5TGdkVWhGbnJTN09VYXliXy1Gdmo2LV9kX1lqX3Mta19HTWs4OWYzZHVjQkw2MzNpMUczektHNzZ2MUxfbnhKdEItcWp6bTV6d0ZSdklW?oc=5"
     }
   }
 }
