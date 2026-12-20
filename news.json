@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-19T16:06:51",
+  "updated": "2026-12-20T16:24:34",
   "tech": [
+    {
+      "tag": "AI",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left…",
+      "source": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    },
     {
       "tag": "AI",
       "title": "The year AI got better, and the backlash got worse",
@@ -14,16 +21,16 @@
       "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make…",
       "source": "",
       "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
-    },
-    {
-      "tag": "AI",
-      "title": "Our favorite Installer things of 2026",
-      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone…",
-      "source": "",
-      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
     }
   ],
   "economy": [
+    {
+      "tag": "Economy",
+      "title": "Buy now, pay later loans being used more and more for groceries",
+      "summary": "With high food prices and the availability of \"buy now, pay later\" loans, more U.S. consumers are paying their grocery bills in installments.",
+      "source": "",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries"
+    },
     {
       "tag": "Economy",
       "title": "How does parental leave affect consumption habits?",
@@ -37,13 +44,6 @@
       "summary": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine. So why does Russia with its relatively small economy not seem that bothered?",
       "source": "",
       "link": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight"
-    },
-    {
-      "tag": "Economy",
-      "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
-      "summary": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
-      "source": "",
-      "link": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money"
     }
   ],
   "science": [
@@ -73,40 +73,40 @@
     "national": [
       {
         "tag": "National",
-        "title": "Howard Lutnick had a rough week before Congress. What did his testimony reveal?",
-        "summary": "Commerce Secretary Howard Lutnick did himself few favors before Congress this week. But what did we actually learn from his testimony?",
+        "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+        "summary": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/19/nx-s1-6085202/howard-lutnick-had-a-rough-week-before-congress-what-did-his-testimony-reveal"
+        "link": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress"
       },
       {
         "tag": "National",
-        "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
-        "summary": "Congress overrode President Trump's veto of the Epstein Files Transparency Act, after he accused them of having the \"Epstein yips.\" And Commerce Secretary Howard Lutnick had a rough hearing on Nvidia.",
+        "title": "Politics chat: Republicans break with Trump on the Epstein files",
+        "summary": "Despite setbacks delivered by Congressional Republicans, President Trump says he sees no change to his influence in the GOP.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia"
+        "link": "https://www.npr.org/2026/12/20/nx-s1-6085578/politics-chat-republicans-break-with-trump-on-the-epstein-files"
       },
       {
         "tag": "National",
-        "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
-        "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
+        "title": "4 million Americans have no vote in Congress. Who represents them?",
+        "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash"
+        "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "Where does 2026 fit in Texas political history? - Houston Chronicle",
+        "title": "How did almost everyone get Texas politics so wrong in 2026? - Austin American-Statesman",
         "summary": "",
-        "source": "Houston Chronicle",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEZPd2Z1bFdWWElqTzR3MzJ5U0t1S3ZVVTBDejlfUFQtb3pWc0pwNDhqY0djUGFYZ1VwYkMwVVdWTF90UG8yMHh2ZnBQMldCUVFrQ2FadFhpVVpEN2ZfUGRxNTBvejdyYzhYU3paQzdUSEFhU3prcUVXU1hpTDdmRXZtWUEtRXhyUTVoNDA1NWprX1Qza0lTWFVKZl9KMFNyZHNBUE5hZ2xUb3M2MjUwT2FubVQ4b1VhM3Ixdg?oc=5"
+        "source": "Austin American-Statesman",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOW16WF9heUEzVmhaaFBnbzdxT2NtTUZmS3ZFTEc1MlpPUzhHc1B2azFGYlhJNU02cGZCbFdQMVJ4a2t3cXVzZTAwVG5zYTY4ZHRkRTlqWHh5VFNCcXpPM0NlTkRIWHdWSElNWm5QVGRMS1JDbXFGQ2ZQSmp6RVltWU1OdXFYelB6bEtfMDVQVi1sYmpxWmczNXdJV1oxYWhOWjZGTmZWRWpRS2M?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "EAST TEXAS POLITICS: Rep. Nathaniel Moran on AI: ‘We’ve got to start with human control’ - KLTV.com",
-        "summary": "",
-        "source": "KLTV.com",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNakVhWmlRcXdibjJ1eWozVGRIUzJ1Y0JKNDg4dHNpMExCXzNzU3dhVE5qa2lla05ZSmg4NWYwNFZrNFVScjBoSEh0a3h4alByNmlzNmYzVnhWbms2SHBaSWlYSDd1RTNHVDNyVDhHS2ptZmduQ2FsTzJxMERub1JTTzJ2NC1CQ1hjalBFMXdubVR5V29KVGI5QnhqSzlHWUx2VTJ0Y05GWkJpTEZkSXfSAcIBQVVfeXFMUDNtNGlhbUhya2JUSWhHMENEWGREODhCcXRGS1dWN2FaQmFPeEhGQ2R5SUV5VTBSNjdUWGpKcmw3UllIWkpiQmxsMFltWUYxRUQwT3ZDOTJaU3hLSWVZTTREeGlfdjF6VHBsWlRQOE5JTDhIR2hWcWxHVWVGVXBlSi16S2J6MG9GcjhxT292aUVyS09OVEExdldVMVVGRk1KY1k1UXE4T1Z1ZHJIblk0LVY1eWg0cEZmLVVkM1p0Nk82dUE?oc=5"
+        "title": "Inside Texas Politics - newswest9.com",
+        "summary": "Inside Texas Politics newswest9.com",
+        "source": "newswest9.com",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa0szaVJEaUFkOWRGY1VVa2tYNjZNXy1KV1lUdFJNRmFPeXlIWEwteG1aM0Z6ZEtyX2JpQUpCQmlERmx3UzdBX05FQjd0cVRWcUNyVXNpLXV6QldxeWRjM2RHWGRkQXRrQUhfWkc1cVJxclIxRTVxNjRrcWlDbGpESmg3S3BOcWFMM0VQcHNRbE0wS21FUHhJa3pVR1dJQ1cxQ1BnNGhhMmpRN1ZsVVhUUQ?oc=5"
       }
     ]
   },
@@ -151,22 +151,30 @@
   },
   "sports": {
     "mavericks": {
-      "headline": "Chicago Bulls @ Dallas Mavericks Odds - FanDuel Sportsbook",
-      "summary": "Chicago Bulls @ Dallas Mavericks Odds FanDuel Sportsbook",
-      "source": "FanDuel Sportsbook",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVldrbkVRY19fV1U0QmJmQmg2WlhmZlFQLXo4a3pMYmgydnJ0NmVmNmcyZGdnTkhXWUdteHF4YnY3R0xKTXRsTWdydWxBU2FiZHhMSTJUdURPeFlfTUhDaGJzdXV0cXVHSXhFVExUU2RBUmZXNHB1VFBoMzBBS2tZRGlwTHVxT2NuWTVRZ1J4MVk?oc=5"
+      "headline": "Mavericks' Cooper Flagg Lights Up Bulls for 48 Points In Final Game as Teenager - Sports Illustrated",
+      "summary": "",
+      "source": "Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUXVIQnktelVVMkwySTlCS0dibEM3UHdqVzFvSzZMZHdHUVlZa01KVHdSWUEyNHVLOXBzZ0tfY3M0ZVE4cnRYa1JXbThEMHRPNFpkTUtYeV9EeTU3dWlqVG85SWVpOWd6eGN6M1o4X1c4VG9oamJiVmxURjZHZDVCSnN0RE9wQnBQVHlvUVJfYzhEZmhFTFdxTTJNLTNNT0lHRjJpYklNdjVrZUZKOXppak5JT2NxUmJzeGQ0?oc=5"
     },
     "cowboys": {
-      "headline": "Gut Feeling: Staff predictions for Cowboys-Rams - Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "headline": "Los Angeles Rams vs. Dallas Cowboys: How to watch, listen to and live stream Week 15 - Rams",
       "summary": "",
-      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc3BOS0JUUi1NWDFUdkdyOGdJQkh4VjdXYk1DOFpYQktDbzNUZ2xSTUNDN2k1TmJiQWxRaUFtdGlPZ0tHLTJTeXA4NmZmTFZLeU9CTUJWdndtc2J3b0xJT1R5dUhEWkEzaG5tU1ZYRjRydHZYRV9IY1g2SVlyaFVHUDJQblBHNDB5QVZDWVdEQkM?oc=5"
+      "source": "Rams",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnp1Uk1mUXJOM2NZRTBrLWExUDhoLVBhaXFtbmlDSG1BTnFZTmZtYkxKbF9kSElRRXl3X0U0d1EtVVR2d0ktc3JOekZyaGtOSG5tdTVMdWRTVHhDdk1NZExjWl9yMG5uMXhjbGtnWDZ1M2xXNnMyT2E2bjRqMVF5Sm1GTkp2UXlsY0ptTGM3R09tbVloeDV3ZFRmVC1tMy1ISU0xUVlWOXVENEtncGxkX0J1ZjNqUQ?oc=5"
     },
     "longhorns": {
-      "headline": "How to watch Texas vs Boise State in the College Football Playoff today - Austin American-Statesman",
+      "headline": "Texas football advances to Rose Bowl in CFP quarterfinals after beating Boise State - Austin American-Statesman",
       "summary": "",
       "source": "Austin American-Statesman",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT0R6VHhzajRaQjlMalQtazd1UDJNMk10TTZYWUpnd0gyX3NDNFlxYTVuc1Z4X1dJT1pJM09nakJTVWdYb2tzNnpqNTJDMTlWZTh5TGdkVWhGbnJTN09VYXliXy1Gdmo2LV9kX1lqX3Mta19HTWs4OWYzZHVjQkw2MzNpMUczektHNzZ2MUxfbnhKdEItcWp6bTV6d0ZSdklW?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnhDLVhIWC1EVW54TnpOdHAxMkhVNEE5VWZfM0Y3SzRKbUg0R0didVp0MVRSWV9rR3YyNktEdERLZXVLazVxRUdFb3d6eW0ySUYzQlNnU2I4UTRfa05FV1g2ZHlKaFdNQmRLY2xxNGs3YldwelVCSlFCa2RwbEVzT0RkU0FLOV9ieWZJZjhMdTM3ZklnZGVVUDhzOHgyLVRwQzJSZHRidW9jTkpXb0Ew?oc=5"
     }
-  }
+  },
+  "breakingSports": [
+    "Connelly: How Iowa Iowa'd things and the chaotic Texas Tech-Miami finish",
+    "College Football Playoff: What you need to know about all four quarterfinal games",
+    "Sources: Bucs currently focused on supporting Irving, not RB's football future",
+    "Senate passes college sports bill; NCAA calls it 'huge win' for athletes",
+    "Ex-NHL goaltender Niemi, who helped end Blackhawks' Cup drought, dies at 43",
+    "Castellanos' improbable journey ends in heartbreak as Texas Tech falls in 2OT"
+  ]
 }
