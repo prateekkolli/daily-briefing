@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-20T16:24:34",
+  "updated": "2026-12-21T20:29:14",
   "tech": [
     {
       "tag": "AI",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left…",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
     },
     {
       "tag": "AI",
-      "title": "The year AI got better, and the backlash got worse",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our…",
       "source": "",
-      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
     },
     {
       "tag": "AI",
-      "title": "Of course AI can’t make GTA VI",
-      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make…",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its…",
       "source": "",
-      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
+      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
     }
   ],
   "economy": [
@@ -49,64 +49,64 @@
   "science": [
     {
       "tag": "Science",
-      "title": "Honeybee semen contains a secret weapon against a deadly parasite",
-      "summary": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a…",
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+      "summary": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
     },
     {
       "tag": "Science",
-      "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
-      "summary": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes drive evolutionary innovation.",
+      "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+      "summary": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery remains on track.",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm"
     },
     {
       "tag": "Science",
-      "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
-      "summary": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
+      "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
+      "summary": "Astronomers propose that the mysterious Little Red Dots detected by James Webb may be ancient globular clusters in the making, powered by extraordinarily massive stars. This surprising connection could explain both the apparent disappearance of these enigmatic cosmic objects and the strange…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm"
     }
   ],
   "politics": {
     "national": [
       {
         "tag": "National",
-        "title": "Senate burns the midnight oil in last gasp of 119th Congress",
-        "summary": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill.",
+        "title": "The lawsuits are starting. When could we see more Epstein files?",
+        "summary": "Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress"
+        "link": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files"
       },
       {
         "tag": "National",
-        "title": "Politics chat: Republicans break with Trump on the Epstein files",
-        "summary": "Despite setbacks delivered by Congressional Republicans, President Trump says he sees no change to his influence in the GOP.",
+        "title": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
+        "summary": "Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel's new government turned violent.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/20/nx-s1-6085578/politics-chat-republicans-break-with-trump-on-the-epstein-files"
+        "link": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent"
       },
       {
         "tag": "National",
-        "title": "4 million Americans have no vote in Congress. Who represents them?",
-        "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
+        "title": "Trump faces pushback from his own party on major issues",
+        "summary": "The end of the congressional term came with unusual pushback on President Trump from members of his own party. Will it last?",
         "source": "",
-        "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress"
+        "link": "https://www.npr.org/2026/12/21/nx-s1-6087142/as-congressional-term-ended-trump-faced-pushback-from-his-own-party-on-major-issues"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "How did almost everyone get Texas politics so wrong in 2026? - Austin American-Statesman",
+        "title": "City of Austin sues comptroller over ending tax on streaming - The Texas Tribune",
         "summary": "",
-        "source": "Austin American-Statesman",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOW16WF9heUEzVmhaaFBnbzdxT2NtTUZmS3ZFTEc1MlpPUzhHc1B2azFGYlhJNU02cGZCbFdQMVJ4a2t3cXVzZTAwVG5zYTY4ZHRkRTlqWHh5VFNCcXpPM0NlTkRIWHdWSElNWm5QVGRMS1JDbXFGQ2ZQSmp6RVltWU1OdXFYelB6bEtfMDVQVi1sYmpxWmczNXdJV1oxYWhOWjZGTmZWRWpRS2M?oc=5"
+        "source": "The Texas Tribune",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOekRBYl80Sy01MWtsbmpVUGdmMTZZNWs4aS1QcWJUQ08zbV82WGlROTd0cXIwYmtBSXBXdHVVYjFCeXRhNlVwT211SDMxNkZBbGRFQVEtQmZwUzQ1blcyalBDSFVocjNKUFNJUmRjZmMyTjY2LWJzaDItT003T0w5aVhzZmZFYTItNldRMU9lRV9EeVFqN1RQSVlwQkpaMDdYaXc?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "Inside Texas Politics - newswest9.com",
-        "summary": "Inside Texas Politics newswest9.com",
-        "source": "newswest9.com",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa0szaVJEaUFkOWRGY1VVa2tYNjZNXy1KV1lUdFJNRmFPeXlIWEwteG1aM0Z6ZEtyX2JpQUpCQmlERmx3UzdBX05FQjd0cVRWcUNyVXNpLXV6QldxeWRjM2RHWGRkQXRrQUhfWkc1cVJxclIxRTVxNjRrcWlDbGpESmg3S3BOcWFMM0VQcHNRbE0wS21FUHhJa3pVR1dJQ1cxQ1BnNGhhMmpRN1ZsVVhUUQ?oc=5"
+        "title": "POLITICO Names Sejal Govindarao Author of Texas Playbook - Politico",
+        "summary": "",
+        "source": "Politico",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX09haXpWYlJHcGc0el9VVzZ0R3Y1VWxyTk82Y1pRSGlZekdwZjJZdkVGNGVXTUxBVm93VnVTNnJmOGQyRjNyVXRORG1HYWd2b2JxTWYtbU9oT0hkTGZKbVJLQjNwRnZLOWYydFpTc2dORHRyVXAwNHVickw4Q1UyZ1hHbHF6QkpIUlpjWnBSNjhzdmlFcHBxY2N3ZzAzRTB2emhiekoybzJ0VXVrTUV1TUVQRDNfMmlpM0RQeloyNA?oc=5"
       }
     ]
   },
@@ -128,53 +128,45 @@
     "items": [
       {
         "tag": "Tracking",
-        "title": "Fact File: Rise in online anti-South Asian hate has real-world consequences - Calgary Journal",
-        "summary": "",
-        "source": "Calgary Journal",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTjN2UU03bWFzXzl6SXBoMkNHVVJXYWJYcjBmcVVQWHFlcjdtWk5VZDdzMHVVZXQycW1INFJYaE0zc2VSc094bkZoa19VeDRSVWRKcENKcVBxQTh6ZVczMTlOZU9IWTZKRmR3YjRVRkVNZUtReHVDTWdWUGxvUXJqQzQ2T3prZy1ZazVTV1ZUSG9UbGZDUm05WVhzZVJ1ZjJtN0RlUmFqTTRvWWpYX0o1M1FB?oc=5"
-      },
-      {
-        "tag": "Tracking",
-        "title": "Seattle Diwali Event Targeted by Anti-Hindu Protesters - FāVS News",
-        "summary": "",
-        "source": "FāVS News",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oY0Z4NHlwWDBfOUItLTN1bVk3b3dPcmlzY2Q5ampDZUs2Um9Gb1RpRVAwcjhLeFZjbnVwQTdoRF9zektCcW5nR2VaWExVX1JUZzZSRDFVR2ttMVpXWmo1bmlwclQtbUE3UTdJaFJkYXRvMU5DaUFIRF9B?oc=5"
-      },
-      {
-        "tag": "Tracking",
         "title": "Krishnamoorthi Presses FBI Over Absence of Hate Crime Charges in Hindu Temple Plot - INDIA New England News",
         "summary": "",
         "source": "INDIA New England News",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQzUycmVRTjdCZ3VmemJTN0xDUnAzNVpIazRhRkxMbnF6YXh1S1pydTU2QjFkYkVkQkFKZTZ2a2VELVBrSjlsVkhzc041dTBQenBJdkFLcUpma3VFVTJEMHJ2d2hWOXljSk1mM281ZldSRnNxNng5bm1ZWUxrZ3BfUGdUSjhmUXA0eW9objM2bEkwVFU5TmM3R04tTldMd1czSkxBZ05Ba3BjUkhNc0ttZw?oc=5"
+      },
+      {
+        "tag": "Tracking",
+        "title": "Latest News, India News, Breaking News, Business, Bollywood, Cricket, Videos & Photos - NDTV",
+        "summary": "",
+        "source": "NDTV",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZVNXWXI5dmszeHpZR2pkSTNlRV92YXN6VHh0dmpDc0ZrQ1lDNEdiYmgzTnRvOVhyV0NuV3RyamR6T3F5cW84X0tQWndnZ2hyajJhZWd5NlkzbU5FZnFuS01Vbjc3R0VyTFQwVmJXRnNKckRKNnMxSm5lNW4yU3ZQbXBhdEsta1lUTTVvSGh3cWZ0Nk0?oc=5"
+      },
+      {
+        "tag": "Tracking",
+        "title": "Democratic gains boost hopes for Diwali federal holiday: Congresswoman Meng - New India Abroad",
+        "summary": "",
+        "source": "New India Abroad",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORHUxc0gwMUgzcm5hMUtZdVkxemRGXzBMV2lVUXNTU1R5cDR2MFhROEpmWUtyUWU5eFhpSkM2WmFIWlVxalhDUlNsLVlaMm5YMUlONVdMNl9oWGlQdHBWdXJwNms1aDQzVEZqQkpqQkZYWEp6N0kyRkhzWVR1emtuZUZpSmVOOVQxTExFRWxMX2xKc0otRFp6NEJCTnR0YWlLSERFMTJrenFDM3NkX0wyajhIMFBwMV9XNHc?oc=5"
       }
     ]
   },
   "sports": {
     "mavericks": {
-      "headline": "Mavericks' Cooper Flagg Lights Up Bulls for 48 Points In Final Game as Teenager - Sports Illustrated",
-      "summary": "",
-      "source": "Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUXVIQnktelVVMkwySTlCS0dibEM3UHdqVzFvSzZMZHdHUVlZa01KVHdSWUEyNHVLOXBzZ0tfY3M0ZVE4cnRYa1JXbThEMHRPNFpkTUtYeV9EeTU3dWlqVG85SWVpOWd6eGN6M1o4X1c4VG9oamJiVmxURjZHZDVCSnN0RE9wQnBQVHlvUVJfYzhEZmhFTFdxTTJNLTNNT0lHRjJpYklNdjVrZUZKOXppak5JT2NxUmJzeGQ0?oc=5"
+      "headline": "Dereck Lively II Injury Update - NBA.com",
+      "summary": "Dereck Lively II Injury Update NBA.com",
+      "source": "NBA.com",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tUVRxbFNNNWxMV2RmejhGR1REYlFtNE82bUVOQjg5LVhlaHM4SzV4R3EteTFFMzVCcW90U1hiN2JjbmRHaGI3MUNCLW1YTlpORUN2cVRQc1Jub0R5VHJyZ1ZQUkxLaVlSVXV2d25Hdw?oc=5"
     },
     "cowboys": {
-      "headline": "Los Angeles Rams vs. Dallas Cowboys: How to watch, listen to and live stream Week 15 - Rams",
+      "headline": "Pic 6: News and notes from Cowboys' 30-23 loss to Rams - Dallas Cowboys | Official Site of the Dallas Cowboys",
       "summary": "",
-      "source": "Rams",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnp1Uk1mUXJOM2NZRTBrLWExUDhoLVBhaXFtbmlDSG1BTnFZTmZtYkxKbF9kSElRRXl3X0U0d1EtVVR2d0ktc3JOekZyaGtOSG5tdTVMdWRTVHhDdk1NZExjWl9yMG5uMXhjbGtnWDZ1M2xXNnMyT2E2bjRqMVF5Sm1GTkp2UXlsY0ptTGM3R09tbVloeDV3ZFRmVC1tMy1ISU0xUVlWOXVENEtncGxkX0J1ZjNqUQ?oc=5"
+      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSWFRSkxBX2RxWVlNZlRodXhHRUdudEFadWxSb2RLakhfQTJ6NGxRYmJ5Q0pubG8yRGF3TE82Wnc3Q3FtcUtWZHBhckx4eDRsOWpYcnZaOWE0Yzk4NDJhalVRLUlWV253M3ZCTUsySFRpNFU5S0JpeTFSZUcxbmVUMW1xc0VoZmQ1VDlZQlBIWm8?oc=5"
     },
     "longhorns": {
-      "headline": "Texas football advances to Rose Bowl in CFP quarterfinals after beating Boise State - Austin American-Statesman",
-      "summary": "",
-      "source": "Austin American-Statesman",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnhDLVhIWC1EVW54TnpOdHAxMkhVNEE5VWZfM0Y3SzRKbUg0R0didVp0MVRSWV9rR3YyNktEdERLZXVLazVxRUdFb3d6eW0ySUYzQlNnU2I4UTRfa05FV1g2ZHlKaFdNQmRLY2xxNGs3YldwelVCSlFCa2RwbEVzT0RkU0FLOV9ieWZJZjhMdTM3ZklnZGVVUDhzOHgyLVRwQzJSZHRidW9jTkpXb0Ew?oc=5"
+      "headline": "Volleyball adds setter Cristin Cline - University of Texas Athletics",
+      "summary": "Volleyball adds setter Cristin Cline University of Texas Athletics",
+      "source": "University of Texas Athletics",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX29ST3JMOUZkLVdPUUlBellzRE9HUGVGTWtJTVdkbldOcTZNWWJGYWJsVmtNeXU3WHVBejR6VFVuWktoTnk1dUJMcUlFYmlmblVmVEc2cVRoSXpvbHJxU0ZlenlkaXRSZGxwQTZkeXNVbGRGSDVJX1JleUREb3dhVDNrMnhfMkVqb3ByYnpKWGttV1VDc0VOZFBvZw?oc=5"
     }
-  },
-  "breakingSports": [
-    "Connelly: How Iowa Iowa'd things and the chaotic Texas Tech-Miami finish",
-    "College Football Playoff: What you need to know about all four quarterfinal games",
-    "Sources: Bucs currently focused on supporting Irving, not RB's football future",
-    "Senate passes college sports bill; NCAA calls it 'huge win' for athletes",
-    "Ex-NHL goaltender Niemi, who helped end Blackhawks' Cup drought, dies at 43",
-    "Castellanos' improbable journey ends in heartbreak as Texas Tech falls in 2OT"
-  ]
+  }
 }
