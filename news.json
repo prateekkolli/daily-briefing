@@ -1,29 +1,36 @@
 {
-  "updated": "2026-12-21T20:29:14",
+  "updated": "2026-12-22T18:24:30",
   "tech": [
     {
       "tag": "AI",
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping…",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
     },
     {
       "tag": "AI",
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our…",
+      "title": "Meta Muses can now talk to each other",
+      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange…",
       "source": "",
-      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
+      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
     },
     {
       "tag": "AI",
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its…",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the…",
       "source": "",
-      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
     }
   ],
   "economy": [
+    {
+      "tag": "Economy",
+      "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+      "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market looked.",
+      "source": "",
+      "link": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder"
+    },
     {
       "tag": "Economy",
       "title": "Buy now, pay later loans being used more and more for groceries",
@@ -37,76 +44,69 @@
       "summary": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
       "source": "",
       "link": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits"
-    },
-    {
-      "tag": "Economy",
-      "title": "How is Russia punching above its economic weight?",
-      "summary": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine. So why does Russia with its relatively small economy not seem that bothered?",
-      "source": "",
-      "link": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight"
     }
   ],
   "science": [
     {
       "tag": "Science",
-      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-      "summary": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
+      "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+      "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
     },
     {
       "tag": "Science",
-      "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
-      "summary": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery remains on track.",
+      "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+      "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
     },
     {
       "tag": "Science",
-      "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
-      "summary": "Astronomers propose that the mysterious Little Red Dots detected by James Webb may be ancient globular clusters in the making, powered by extraordinarily massive stars. This surprising connection could explain both the apparent disappearance of these enigmatic cosmic objects and the strange…",
+      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+      "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
     }
   ],
   "politics": {
     "national": [
       {
         "tag": "National",
-        "title": "The lawsuits are starting. When could we see more Epstein files?",
-        "summary": "Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon.",
+        "title": "Red Cross says there is 'no mechanism' to sell its D.C. HQ to Trump's foundation",
+        "summary": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files"
+        "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library"
       },
       {
         "tag": "National",
-        "title": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
-        "summary": "Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel's new government turned violent.",
+        "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+        "summary": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent"
+        "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule"
       },
       {
         "tag": "National",
-        "title": "Trump faces pushback from his own party on major issues",
-        "summary": "The end of the congressional term came with unusual pushback on President Trump from members of his own party. Will it last?",
+        "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+        "summary": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/21/nx-s1-6087142/as-congressional-term-ended-trump-faced-pushback-from-his-own-party-on-major-issues"
+        "link": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "City of Austin sues comptroller over ending tax on streaming - The Texas Tribune",
+        "title": "TribCast: Assessing Gov. Greg Abbott’s legacy - The Texas Tribune",
         "summary": "",
         "source": "The Texas Tribune",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOekRBYl80Sy01MWtsbmpVUGdmMTZZNWs4aS1QcWJUQ08zbV82WGlROTd0cXIwYmtBSXBXdHVVYjFCeXRhNlVwT211SDMxNkZBbGRFQVEtQmZwUzQ1blcyalBDSFVocjNKUFNJUmRjZmMyTjY2LWJzaDItT003T0w5aVhzZmZFYTItNldRMU9lRV9EeVFqN1RQSVlwQkpaMDdYaXc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oSnBjb1liU1hzX0xIaXVZSkNFQmdqZm5qRldjZEFYalU2OUtBbFVTZmRtRGFBYVpMNjViSXdad1pVd05PaEgxZXFUdlRaWHRITFFMMUVZeUJabmU1RV83MFFZYnpJSlRiNVhQMnJETVBueXdVTnVJ?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "POLITICO Names Sejal Govindarao Author of Texas Playbook - Politico",
+        "title": "Top Houston donor in 2026 Texas races spent $18M on his own campaign and lost - Houston Chronicle",
         "summary": "",
-        "source": "Politico",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX09haXpWYlJHcGc0el9VVzZ0R3Y1VWxyTk82Y1pRSGlZekdwZjJZdkVGNGVXTUxBVm93VnVTNnJmOGQyRjNyVXRORG1HYWd2b2JxTWYtbU9oT0hkTGZKbVJLQjNwRnZLOWYydFpTc2dORHRyVXAwNHVickw4Q1UyZ1hHbHF6QkpIUlpjWnBSNjhzdmlFcHBxY2N3ZzAzRTB2emhiekoybzJ0VXVrTUV1TUVQRDNfMmlpM0RQeloyNA?oc=5"
+        "source": "Houston Chronicle",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSEZ2aUpjMGNDcWhmaXhuOTFRb2pkSG1fWXZQclBVVVBsR2pBMzR5NGtLdWpFbFd2bkZtZ0NJclVzTC1FM0hxaHJPWmhPU2hHQmxCMmhOV3R6cm5oWXVBTklLaTBFazNvUmpPdHdzYnFhc0R5ekdVcXByNDc4ZEJkT1U3V2JIUm84X0ZJTVlyNXJIS1NTSC04YXgzdHpsM2FreWg2MU5XVnpITGJybWJpLUhuNngzaDZi?oc=5"
       }
     ]
   },
@@ -128,45 +128,53 @@
     "items": [
       {
         "tag": "Tracking",
-        "title": "Krishnamoorthi Presses FBI Over Absence of Hate Crime Charges in Hindu Temple Plot - INDIA New England News",
+        "title": "Indian American Lawmakers Call for Action Against Rising Anti-Indian Hate - INDIA New England News",
         "summary": "",
         "source": "INDIA New England News",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQzUycmVRTjdCZ3VmemJTN0xDUnAzNVpIazRhRkxMbnF6YXh1S1pydTU2QjFkYkVkQkFKZTZ2a2VELVBrSjlsVkhzc041dTBQenBJdkFLcUpma3VFVTJEMHJ2d2hWOXljSk1mM281ZldSRnNxNng5bm1ZWUxrZ3BfUGdUSjhmUXA0eW9objM2bEkwVFU5TmM3R04tTldMd1czSkxBZ05Ba3BjUkhNc0ttZw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbk1OX3lxR3pibUxwbHVvRnpOV1hhc0lITFBDQXlFT3cxa0pxd0RuUlloeUZhRmZ3aWRTRG9hcmVRS20tUXQtR1VOVFdJVTZlWHY2VExfTGxfOVB2SWZZT1gzWFRzX2tuWG02Z2cxQ1Bad21kZ2s3ekJyaURwemlkVVExTlBDWm0tQlpITlZWdFNQTV9PZHpiSG1qR1JvdEZqLU4wNg?oc=5"
       },
       {
         "tag": "Tracking",
-        "title": "Latest News, India News, Breaking News, Business, Bollywood, Cricket, Videos & Photos - NDTV",
+        "title": "House Honors Indian Americans as Lawmakers Warn of Rising Anti-Indian Hate - South Asian Herald",
         "summary": "",
-        "source": "NDTV",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZVNXWXI5dmszeHpZR2pkSTNlRV92YXN6VHh0dmpDc0ZrQ1lDNEdiYmgzTnRvOVhyV0NuV3RyamR6T3F5cW84X0tQWndnZ2hyajJhZWd5NlkzbU5FZnFuS01Vbjc3R0VyTFQwVmJXRnNKckRKNnMxSm5lNW4yU3ZQbXBhdEsta1lUTTVvSGh3cWZ0Nk0?oc=5"
+        "source": "South Asian Herald",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaGhoakJKR2U1Z0ozRE1NcEN4eThmVW9LeGljUG1OTnhId1VhTTVrVWVhWWREdERENEZZT0pkSUhWQnZaazBlQ1QtUHA1MUU3RnVVU0cxT2llRG1odWZUVTBpNmVGNWtfb3BCSWd1bTBCdUpxMG1XZTFFaEFDRWZKazI3SWJzVElPOTZFdktrVjBTOHdLNVE4SGcyX1Q3bVBwLXJVVnpLSQ?oc=5"
       },
       {
         "tag": "Tracking",
-        "title": "Democratic gains boost hopes for Diwali federal holiday: Congresswoman Meng - New India Abroad",
+        "title": "Anti-Indian hate to healthcare—what is Indian-American lawmakers’ focus after midterm victory - ThePrint",
         "summary": "",
-        "source": "New India Abroad",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORHUxc0gwMUgzcm5hMUtZdVkxemRGXzBMV2lVUXNTU1R5cDR2MFhROEpmWUtyUWU5eFhpSkM2WmFIWlVxalhDUlNsLVlaMm5YMUlONVdMNl9oWGlQdHBWdXJwNms1aDQzVEZqQkpqQkZYWEp6N0kyRkhzWVR1emtuZUZpSmVOOVQxTExFRWxMX2xKc0otRFp6NEJCTnR0YWlLSERFMTJrenFDM3NkX0wyajhIMFBwMV9XNHc?oc=5"
+        "source": "ThePrint",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR0RJY3VmamR0V0FFdEh0enR1MC12RG1UNl9pa241bnlOdUp5UG1sT3NfQ2dhVVRiV2JRR2UwdGczUEk0dVk0T2hWR2xCM2hsNGVqOFF6YTM3S2dCM3oyS2VyTlNqN2o2eHQ4czVjcmtlWmktN1FpeWN1LWMyQlhwV1hBbEtoZU1Tb2VKaGp6M2ZYUnhIUDJvUXYwMnhfZEtJRzdr0gGoAUFVX3lxTE1OMFY3YTlKMVk2Zm9Xd1lsdTlhWWk3b0MyZkZvODR5N1prMWRMem1yaklwckFncFVPUWZQbDV0T2wzLW1ndjhBUC0xSGNjTnJjOUc1ZXBqWWZ0bFdYSVBMaGlPeHFmRWtQNEtGcm1fSndFbzNNenNsYkZCb3psalpNZnFHSHZxendpdUFvczJ3OEQ3ZXVzbEtBTF9qeXV0TDhZRkJ4Q0M0ZQ?oc=5"
       }
     ]
   },
   "sports": {
     "mavericks": {
-      "headline": "Dereck Lively II Injury Update - NBA.com",
-      "summary": "Dereck Lively II Injury Update NBA.com",
+      "headline": "Dallas Mavericks vs Golden State Warriors Dec 22, 2026 Game Summary - NBA.com",
+      "summary": "",
       "source": "NBA.com",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tUVRxbFNNNWxMV2RmejhGR1REYlFtNE82bUVOQjg5LVhlaHM4SzV4R3EteTFFMzVCcW90U1hiN2JjbmRHaGI3MUNCLW1YTlpORUN2cVRQc1Jub0R5VHJyZ1ZQUkxLaVlSVXV2d25Hdw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SdnpOelF2V3MwWUxUcDdfZ0VmLTgxOHZWWTkySEk5RjBUdU9CV2pQdmhHU2w3YUdabzZfdHhtcnhaZXZya1ZTQjI1SHdSOEpCdUdzdWFaMTEtdw?oc=5"
     },
     "cowboys": {
-      "headline": "Pic 6: News and notes from Cowboys' 30-23 loss to Rams - Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "headline": "Jerry Jones on George Pickens' situation, Brian Schottenheimer's future, more - Dallas Cowboys | Official Site of the Dallas Cowboys",
       "summary": "",
       "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSWFRSkxBX2RxWVlNZlRodXhHRUdudEFadWxSb2RLakhfQTJ6NGxRYmJ5Q0pubG8yRGF3TE82Wnc3Q3FtcUtWZHBhckx4eDRsOWpYcnZaOWE0Yzk4NDJhalVRLUlWV253M3ZCTUsySFRpNFU5S0JpeTFSZUcxbmVUMW1xc0VoZmQ1VDlZQlBIWm8?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSE4zVGdkeUdXbTNVSVRXZmtqajFUcVNGNVE1N2Mzb20tWEF3U0FIZXJtQVJ0U0w2S0N5a0lzWXJReTlFVE1pMHhFb05HajNrWnpkU2VxS0tQem9UNlktUUh5dHBEZDhEQkRwVl9qdWJkOHVReS1oenpBeU1QbjJyNzRZWmJBMFExOEV1cVBuRTE0aFdmcVozWlU2aEViLVdUdmRKMndJRHZGRlg4RVE?oc=5"
     },
     "longhorns": {
-      "headline": "Volleyball adds setter Cristin Cline - University of Texas Athletics",
-      "summary": "Volleyball adds setter Cristin Cline University of Texas Athletics",
+      "headline": "No. 2/2 Men's Basketball defeats Prairie View A&M, 117-55 - University of Texas Athletics",
+      "summary": "",
       "source": "University of Texas Athletics",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX29ST3JMOUZkLVdPUUlBellzRE9HUGVGTWtJTVdkbldOcTZNWWJGYWJsVmtNeXU3WHVBejR6VFVuWktoTnk1dUJMcUlFYmlmblVmVEc2cVRoSXpvbHJxU0ZlenlkaXRSZGxwQTZkeXNVbGRGSDVJX1JleUREb3dhVDNrMnhfMkVqb3ByYnpKWGttV1VDc0VOZFBvZw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcGlsRENDdjNneXpmMkhCTHFKcUJ2OGpkZFNKbUtyRUdxQklJLVNjTWstTUdQaGR0TGJ5UDFuVGpYYkZxeFNBS0wwQ3hiMVB2NjVZWWstS3hYOUVDcUxEMWJPQnAtTnNBOGVlcXBrV3J4b1RvQnZmcm5tdGEzMXdKZUxqUUJ6OW41WkYxYzlTbGlUZXZ4bzdiNl8wM2M?oc=5"
     }
-  }
+  },
+  "breakingSports": [
+    "The 26 best last-second college football endings since 2000",
+    "No panic: Miami has managed to stay calm in the clutch all season",
+    "Durant attorney slams Nike for 'improperly terminating a legend'",
+    "Sources: LeBron expected to remove backing from youth circuit amid KD-Nike split",
+    "NFL puts Ravens WR Bateman on commissioner exempt list after indictment",
+    "Sources: Falcons turning to Jones to be 4th starting QB this year"
+  ]
 }
