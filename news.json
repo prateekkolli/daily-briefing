@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-22T18:24:30",
+  "updated": "2026-12-23T18:17:40",
   "tech": [
     {
       "tag": "AI",
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and…",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing…",
       "source": "",
-      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
     },
     {
       "tag": "AI",
-      "title": "Meta Muses can now talk to each other",
-      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange…",
+      "title": "Claude is refusing to do a ton of math now",
+      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and…",
       "source": "",
-      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
     },
     {
       "tag": "AI",
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the…",
+      "title": "Friend’s AI pendant is now $999 per month",
+      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much…",
       "source": "",
-      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
     }
   ],
   "economy": [
@@ -56,57 +56,57 @@
     },
     {
       "tag": "Science",
+      "title": "A bizarre contagious cancer is spreading from fish to fish",
+      "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.",
+      "source": "",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
+    },
+    {
+      "tag": "Science",
       "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
       "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
       "source": "",
       "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
-    },
-    {
-      "tag": "Science",
-      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-      "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
-      "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
     }
   ],
   "politics": {
     "national": [
       {
         "tag": "National",
-        "title": "Red Cross says there is 'no mechanism' to sell its D.C. HQ to Trump's foundation",
-        "summary": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.",
+        "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+        "summary": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library"
+        "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation"
       },
       {
         "tag": "National",
-        "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
-        "summary": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.",
+        "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+        "summary": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule"
+        "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
       },
       {
         "tag": "National",
-        "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
-        "summary": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
+        "title": "Groups raise concerns about Trump's plan to sell Red Cross building to his foundation",
+        "summary": "The General Services Administration has agreed to sell the Washington, D.C., Red Cross headquarters complex to the Trump Library Foundation, raising a number of potentially thorny legal questions.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents"
+        "link": "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "TribCast: Assessing Gov. Greg Abbott’s legacy - The Texas Tribune",
+        "title": "Amarillo Mayor will not run for reelection, discusses why on Inside Texas Politics - WFAA",
         "summary": "",
-        "source": "The Texas Tribune",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oSnBjb1liU1hzX0xIaXVZSkNFQmdqZm5qRldjZEFYalU2OUtBbFVTZmRtRGFBYVpMNjViSXdad1pVd05PaEgxZXFUdlRaWHRITFFMMUVZeUJabmU1RV83MFFZYnpJSlRiNVhQMnJETVBueXdVTnVJ?oc=5"
+        "source": "WFAA",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUnFwMlpOZXQ2aTZoTkRjdkp3OUVySDFhbmpiVzdTMzA0Tk1PdVNMamtaNVZhRTVDRndhUE1wY2hPellnelJIWmV2bDR2QmR1MXdMTkxGMGZDUk5INVlOd2MzSmVMMTljTnFkYkFHeHB2eEsydy1qOE1JYndHUmRQcDAtbEF0YlRwZVNraU9vczZaeVhDMWJsSjZxalJMclV1Q1UwTmJXVnFkeDh1eTBkRnJMSE0ta1pBeUR4WTI0Z3VOU21hSWJpTTFtTEozdEwzOEhMVVhmbkxPelNHVmsxMDBOQ0tfaHduR3ZnXzhn?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "Top Houston donor in 2026 Texas races spent $18M on his own campaign and lost - Houston Chronicle",
+        "title": "How big is Texas’ data center boom? Officials still aren’t sure. - The Texas Tribune",
         "summary": "",
-        "source": "Houston Chronicle",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSEZ2aUpjMGNDcWhmaXhuOTFRb2pkSG1fWXZQclBVVVBsR2pBMzR5NGtLdWpFbFd2bkZtZ0NJclVzTC1FM0hxaHJPWmhPU2hHQmxCMmhOV3R6cm5oWXVBTklLaTBFazNvUmpPdHdzYnFhc0R5ekdVcXByNDc4ZEJkT1U3V2JIUm84X0ZJTVlyNXJIS1NTSC04YXgzdHpsM2FreWg2MU5XVnpITGJybWJpLUhuNngzaDZi?oc=5"
+        "source": "The Texas Tribune",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZkxFVkhuV1JkTW1OV252QjFaUjAtM0JuWHhlWFp0LTlRR21KaEVuVFY3T0IzQ3M1UTF1NEFNLXRCMW1nVWg4QnN2VlhYN3VkZnNGTGk1YUxDaVJBVlAtbTJRYTJ1bTFhdUItUGdya0xlLU5DVlRwZkozQUkxZ3NzRHNNMmRRSV9YR2c?oc=5"
       }
     ]
   },
@@ -128,17 +128,17 @@
     "items": [
       {
         "tag": "Tracking",
+        "title": "US Lawmakers Urge Action Against Anti-Indian Hate - South Asian Herald",
+        "summary": "",
+        "source": "South Asian Herald",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWEFoOHVxTXdZdElfeWhiTXh5aWJVVE1nOXc3M1lTZFpOYUFyYm1Ib01wdzhMcXNURk9JbTBhcExfdTgwUlhvaEtlcE1ZWDRWR2RDT1RNaUw0VzYzOFBsZkEyMGFNRXJzMk5FX19IRUM5R2hrWWVEUFdDUnRBbWFsZUpfSFhLZw?oc=5"
+      },
+      {
+        "tag": "Tracking",
         "title": "Indian American Lawmakers Call for Action Against Rising Anti-Indian Hate - INDIA New England News",
         "summary": "",
         "source": "INDIA New England News",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbk1OX3lxR3pibUxwbHVvRnpOV1hhc0lITFBDQXlFT3cxa0pxd0RuUlloeUZhRmZ3aWRTRG9hcmVRS20tUXQtR1VOVFdJVTZlWHY2VExfTGxfOVB2SWZZT1gzWFRzX2tuWG02Z2cxQ1Bad21kZ2s3ekJyaURwemlkVVExTlBDWm0tQlpITlZWdFNQTV9PZHpiSG1qR1JvdEZqLU4wNg?oc=5"
-      },
-      {
-        "tag": "Tracking",
-        "title": "House Honors Indian Americans as Lawmakers Warn of Rising Anti-Indian Hate - South Asian Herald",
-        "summary": "",
-        "source": "South Asian Herald",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaGhoakJKR2U1Z0ozRE1NcEN4eThmVW9LeGljUG1OTnhId1VhTTVrVWVhWWREdERENEZZT0pkSUhWQnZaazBlQ1QtUHA1MUU3RnVVU0cxT2llRG1odWZUVTBpNmVGNWtfb3BCSWd1bTBCdUpxMG1XZTFFaEFDRWZKazI3SWJzVElPOTZFdktrVjBTOHdLNVE4SGcyX1Q3bVBwLXJVVnpLSQ?oc=5"
       },
       {
         "tag": "Tracking",
@@ -151,30 +151,22 @@
   },
   "sports": {
     "mavericks": {
-      "headline": "Dallas Mavericks vs Golden State Warriors Dec 22, 2026 Game Summary - NBA.com",
+      "headline": "Highlights: Golden State Warriors vs. Dallas Mavericks | 12/22/26 - NBA.com",
       "summary": "",
       "source": "NBA.com",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SdnpOelF2V3MwWUxUcDdfZ0VmLTgxOHZWWTkySEk5RjBUdU9CV2pQdmhHU2w3YUdabzZfdHhtcnhaZXZya1ZTQjI1SHdSOEpCdUdzdWFaMTEtdw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSE5nUEZTaC14OEJqMkF6V1RJUnduM3BFei1rUExfSUpLU1d2VXNjQmVRTWZsc0kwUWVuUU0xbG1qZkdPT3Y4aDROYldPUGZWVjI1OWpzUFM3TUdqenlHeUdNUzhibGdxcHR6SEhDMG1xTnduSTlqRHdwTWZsWURoSHRwQV9JUnJBZ1pEOXRudWtxU3IwOWlEaUJqdmluQQ?oc=5"
     },
     "cowboys": {
-      "headline": "Jerry Jones on George Pickens' situation, Brian Schottenheimer's future, more - Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "headline": "Early Look at 3 CB Prospects Dallas Cowboys Must Consider in 2027 NFL Draft - Sports Illustrated",
       "summary": "",
-      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSE4zVGdkeUdXbTNVSVRXZmtqajFUcVNGNVE1N2Mzb20tWEF3U0FIZXJtQVJ0U0w2S0N5a0lzWXJReTlFVE1pMHhFb05HajNrWnpkU2VxS0tQem9UNlktUUh5dHBEZDhEQkRwVl9qdWJkOHVReS1oenpBeU1QbjJyNzRZWmJBMFExOEV1cVBuRTE0aFdmcVozWlU2aEViLVdUdmRKMndJRHZGRlg4RVE?oc=5"
+      "source": "Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRDdxNjF6ZXZyVnpkMzdVRXljZ1FVelhYNTdKem4xM1Myb1lPazlFNHlmNnpzQWZiUzhDUFRyTFhHRlV1ODhrbktBazF6NkRUdlFfbWt6dEcxdWRSYkNzc3BIbmo1RXpvRDRUNFE0VTJtY1RuV1ZfQllXZFBBU1NzWjk2aW1RT2xWN1NONm5HWmNyOEpiQWxLdXNXRDRPUVN6d1JFaF9FdHd4Mm5Z?oc=5"
     },
     "longhorns": {
-      "headline": "No. 2/2 Men's Basketball defeats Prairie View A&M, 117-55 - University of Texas Athletics",
+      "headline": "Predicting the offensive transfer portal needs for Texas - Burnt Orange Nation",
       "summary": "",
-      "source": "University of Texas Athletics",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcGlsRENDdjNneXpmMkhCTHFKcUJ2OGpkZFNKbUtyRUdxQklJLVNjTWstTUdQaGR0TGJ5UDFuVGpYYkZxeFNBS0wwQ3hiMVB2NjVZWWstS3hYOUVDcUxEMWJPQnAtTnNBOGVlcXBrV3J4b1RvQnZmcm5tdGEzMXdKZUxqUUJ6OW41WkYxYzlTbGlUZXZ4bzdiNl8wM2M?oc=5"
+      "source": "Burnt Orange Nation",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYVZuNzQ2eFpWSkdON3ZHbjFzanBpN3RFbTd0QlJkVFBJNkxGbXdRenlEb2dlOUdISWV1UTM0TG5wdy0yTFJRM0xxSlh5Qmp4dDYyaVktY0VrM21yNzc5SGdIV0NaLTRpSVNhbVVRU2JxOE1HaDFrUjd0eC1FY0ZNSl9oM2Y2c01OTmxoMlB5czhlbG9LQ041MGtUNktHcm1xVnNpY3k4OHBWcktWZlhpZQ?oc=5"
     }
-  },
-  "breakingSports": [
-    "The 26 best last-second college football endings since 2000",
-    "No panic: Miami has managed to stay calm in the clutch all season",
-    "Durant attorney slams Nike for 'improperly terminating a legend'",
-    "Sources: LeBron expected to remove backing from youth circuit amid KD-Nike split",
-    "NFL puts Ravens WR Bateman on commissioner exempt list after indictment",
-    "Sources: Falcons turning to Jones to be 4th starting QB this year"
-  ]
+  }
 }
