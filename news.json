@@ -1,52 +1,59 @@
 {
-  "updated": "2026-12-23T18:17:40",
+  "updated": "2026-12-24T17:58:34",
   "tech": [
     {
       "tag": "AI",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing…",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
     },
     {
       "tag": "AI",
-      "title": "Claude is refusing to do a ton of math now",
-      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and…",
+      "title": "The night sky is not your server farm",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do,…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
     },
     {
       "tag": "AI",
-      "title": "Friend’s AI pendant is now $999 per month",
-      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much…",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\"…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
     }
   ],
   "economy": [
     {
       "tag": "Economy",
-      "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
-      "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market looked.",
+      "title": "How this year's spending compares to previous years and predictions for the future",
+      "summary": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
       "source": "",
-      "link": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder"
+      "link": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future"
     },
     {
       "tag": "Economy",
-      "title": "Buy now, pay later loans being used more and more for groceries",
-      "summary": "With high food prices and the availability of \"buy now, pay later\" loans, more U.S. consumers are paying their grocery bills in installments.",
+      "title": "Economist discusses the record spending expected this holiday season",
+      "summary": "NPR's Leila Fadel speaks with economist Fergus McCormick of The Conference Board about the increase in holiday retail spending at a time when consumer confidence is low.",
       "source": "",
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries"
+      "link": "https://www.npr.org/2026/12/24/nx-s1-6089972/economist-discusses-the-record-spending-expected-this-holiday-season"
     },
     {
       "tag": "Economy",
-      "title": "How does parental leave affect consumption habits?",
-      "summary": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
+      "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip",
+      "summary": "A new report shows inflation in November was somewhat hotter than forecasters had expected. The Federal Reserve is expected to respond by raising interest rates again next month.",
       "source": "",
-      "link": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits"
+      "link": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip"
     }
   ],
   "science": [
+    {
+      "tag": "Science",
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+      "source": "",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+    },
     {
       "tag": "Science",
       "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
@@ -60,53 +67,46 @@
       "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.",
       "source": "",
       "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
-    },
-    {
-      "tag": "Science",
-      "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
-      "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
-      "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
     }
   ],
   "politics": {
     "national": [
       {
         "tag": "National",
-        "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
-        "summary": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.",
+        "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+        "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation"
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations"
       },
       {
         "tag": "National",
-        "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-        "summary": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
+        "title": "After Democrats won big in the midterms, there could be more swing states in 2028",
+        "summary": "With the presidential election kick-off looming and a significant midterm election shift toward Democrats in the rearview mirror, the map of swing states may be evolving.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6078525/after-democrats-won-big-in-the-midterms-there-could-be-more-swing-states-in-2028"
       },
       {
         "tag": "National",
-        "title": "Groups raise concerns about Trump's plan to sell Red Cross building to his foundation",
-        "summary": "The General Services Administration has agreed to sell the Washington, D.C., Red Cross headquarters complex to the Trump Library Foundation, raising a number of potentially thorny legal questions.",
+        "title": "U.S. and China agree to extend their trade truce for 6 months",
+        "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation"
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
       }
     ],
     "texas": [
+      {
+        "tag": "Texas",
+        "title": "Hand recount of Texas House race finds Republican won by five votes - The Texas Tribune",
+        "summary": "",
+        "source": "The Texas Tribune",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNTNmeFBLWTBnUTBiaEc3SmU1cWMzTEFYazFUbVBSVVZKSEZBX0JsWnYyUmZodlRLZzh2UXMwOGxidEV3MUp1VTdXM1IzWEdkREtDLWpXLWZqUlA4U25RbWRZM1FCbUVfTjJubmRBaDZJa1hNY1NFeXo0N2lGWUVvV1hralUzWXZtWkM3MHhaQmY0YVV4YUVDVzJDSmF4YUhMZWJUcFdIZGs?oc=5"
+      },
       {
         "tag": "Texas",
         "title": "Amarillo Mayor will not run for reelection, discusses why on Inside Texas Politics - WFAA",
         "summary": "",
         "source": "WFAA",
         "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUnFwMlpOZXQ2aTZoTkRjdkp3OUVySDFhbmpiVzdTMzA0Tk1PdVNMamtaNVZhRTVDRndhUE1wY2hPellnelJIWmV2bDR2QmR1MXdMTkxGMGZDUk5INVlOd2MzSmVMMTljTnFkYkFHeHB2eEsydy1qOE1JYndHUmRQcDAtbEF0YlRwZVNraU9vczZaeVhDMWJsSjZxalJMclV1Q1UwTmJXVnFkeDh1eTBkRnJMSE0ta1pBeUR4WTI0Z3VOU21hSWJpTTFtTEozdEwzOEhMVVhmbkxPelNHVmsxMDBOQ0tfaHduR3ZnXzhn?oc=5"
-      },
-      {
-        "tag": "Texas",
-        "title": "How big is Texas’ data center boom? Officials still aren’t sure. - The Texas Tribune",
-        "summary": "",
-        "source": "The Texas Tribune",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZkxFVkhuV1JkTW1OV252QjFaUjAtM0JuWHhlWFp0LTlRR21KaEVuVFY3T0IzQ3M1UTF1NEFNLXRCMW1nVWg4QnN2VlhYN3VkZnNGTGk1YUxDaVJBVlAtbTJRYTJ1bTFhdUItUGdya0xlLU5DVlRwZkozQUkxZ3NzRHNNMmRRSV9YR2c?oc=5"
       }
     ]
   },
@@ -151,22 +151,22 @@
   },
   "sports": {
     "mavericks": {
-      "headline": "Highlights: Golden State Warriors vs. Dallas Mavericks | 12/22/26 - NBA.com",
+      "headline": "Mavericks' Zaccharie Risacher-Cooper Flagg duo is becoming impossible to ignore - The Smoking Cuban",
       "summary": "",
-      "source": "NBA.com",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSE5nUEZTaC14OEJqMkF6V1RJUnduM3BFei1rUExfSUpLU1d2VXNjQmVRTWZsc0kwUWVuUU0xbG1qZkdPT3Y4aDROYldPUGZWVjI1OWpzUFM3TUdqenlHeUdNUzhibGdxcHR6SEhDMG1xTnduSTlqRHdwTWZsWURoSHRwQV9JUnJBZ1pEOXRudWtxU3IwOWlEaUJqdmluQQ?oc=5"
+      "source": "The Smoking Cuban",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTDhpeTlKX3VMc0s3a0t0WEFnZS1qSlVjWU1mdzJicDdPM2gwZjZIRjhRanFuNUNBWFZXdlhYb0gzRktsdlMzTFdkb3ZzcG53ZWlWZDlKOXJDdDJYaUs3bU9fNkRpYmdMcGtndkJRUmJjWVd5SzdVc3pOdEFMWHJEWXViTUktX1JOSlJ0OXNTN2FwdVphbHJNdVdWajFGaTBid2psQTdR?oc=5"
     },
     "cowboys": {
-      "headline": "Early Look at 3 CB Prospects Dallas Cowboys Must Consider in 2027 NFL Draft - Sports Illustrated",
+      "headline": "Mailbag: Should defensive-minded coach been hired? - Dallas Cowboys | Official Site of the Dallas Cowboys",
       "summary": "",
-      "source": "Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRDdxNjF6ZXZyVnpkMzdVRXljZ1FVelhYNTdKem4xM1Myb1lPazlFNHlmNnpzQWZiUzhDUFRyTFhHRlV1ODhrbktBazF6NkRUdlFfbWt6dEcxdWRSYkNzc3BIbmo1RXpvRDRUNFE0VTJtY1RuV1ZfQllXZFBBU1NzWjk2aW1RT2xWN1NONm5HWmNyOEpiQWxLdXNXRDRPUVN6d1JFaF9FdHd4Mm5Z?oc=5"
+      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT191cm12M2wxSjRMNm9DMTBVNG1vZjRfNTVpTGoweVRCZHVMN1JrREMxaW9pZmRQcllDQmhVODk2X0NIMm01U0gyb1JpanpDYUdsV1Y1cVBSMkZYaUJ5SDNxcVYzQ1V6N0dVWlU2R1BnOHF2dXRMVjhrN0NYT19GS3p1QVJNanJzVEpZ?oc=5"
     },
     "longhorns": {
-      "headline": "Predicting the offensive transfer portal needs for Texas - Burnt Orange Nation",
+      "headline": "Derrek Cooper is Longhorns' youngest offensive player. He may be their best. - Austin American-Statesman",
       "summary": "",
-      "source": "Burnt Orange Nation",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYVZuNzQ2eFpWSkdON3ZHbjFzanBpN3RFbTd0QlJkVFBJNkxGbXdRenlEb2dlOUdISWV1UTM0TG5wdy0yTFJRM0xxSlh5Qmp4dDYyaVktY0VrM21yNzc5SGdIV0NaLTRpSVNhbVVRU2JxOE1HaDFrUjd0eC1FY0ZNSl9oM2Y2c01OTmxoMlB5czhlbG9LQ041MGtUNktHcm1xVnNpY3k4OHBWcktWZlhpZQ?oc=5"
+      "source": "Austin American-Statesman",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaUVscDZIcGs5WVZRMjhiVF9lMW9ROUUyMlVtdlAtLTVWQVpLYjlKdk1ObUJMUzlOczdGODQzSjBlN01wY1U4Z2g4T2FuSzByMHZkaEFCS1o3RVFYRDFMUWRHX1lDR1VMTmd6Yk5nTFJRbGs0c0tla0FaQWxsOHN3Ukt0TElteUk3S09JYUNxaUdqUUpsaVBqal9RWDMyTFc4aHNackFEWlg?oc=5"
     }
   }
 }
