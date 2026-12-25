@@ -1,29 +1,36 @@
 {
-  "updated": "2026-12-24T17:58:34",
+  "updated": "2026-12-25T17:58:45",
   "tech": [
+    {
+      "tag": "AI",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+      "source": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+    },
+    {
+      "tag": "AI",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in…",
+      "source": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+    },
     {
       "tag": "AI",
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A…",
       "source": "",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
-    },
-    {
-      "tag": "AI",
-      "title": "The night sky is not your server farm",
-      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do,…",
-      "source": "",
-      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
-    },
-    {
-      "tag": "AI",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\"…",
-      "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
     }
   ],
   "economy": [
+    {
+      "tag": "Economy",
+      "title": "How AI companies can avoid paying their fair share",
+      "summary": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
+      "source": "",
+      "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share"
+    },
     {
       "tag": "Economy",
       "title": "How this year's spending compares to previous years and predictions for the future",
@@ -37,13 +44,6 @@
       "summary": "NPR's Leila Fadel speaks with economist Fergus McCormick of The Conference Board about the increase in holiday retail spending at a time when consumer confidence is low.",
       "source": "",
       "link": "https://www.npr.org/2026/12/24/nx-s1-6089972/economist-discusses-the-record-spending-expected-this-holiday-season"
-    },
-    {
-      "tag": "Economy",
-      "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip",
-      "summary": "A new report shows inflation in November was somewhat hotter than forecasters had expected. The Federal Reserve is expected to respond by raising interest rates again next month.",
-      "source": "",
-      "link": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip"
     }
   ],
   "science": [
@@ -73,6 +73,13 @@
     "national": [
       {
         "tag": "National",
+        "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+        "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+        "source": "",
+        "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+      },
+      {
+        "tag": "National",
         "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
         "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
         "source": "",
@@ -84,29 +91,22 @@
         "summary": "With the presidential election kick-off looming and a significant midterm election shift toward Democrats in the rearview mirror, the map of swing states may be evolving.",
         "source": "",
         "link": "https://www.npr.org/2026/12/24/nx-s1-6078525/after-democrats-won-big-in-the-midterms-there-could-be-more-swing-states-in-2028"
-      },
-      {
-        "tag": "National",
-        "title": "U.S. and China agree to extend their trade truce for 6 months",
-        "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
-        "source": "",
-        "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
       }
     ],
     "texas": [
+      {
+        "tag": "Texas",
+        "title": "Who is taking over the Texas Capitol in 2027 and who is heading out - Chron",
+        "summary": "",
+        "source": "Chron",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUJ1dzB0NFlaV1BOS1JYaDFlX0ItNGN2YlVQckNIWGhOU2F5M1EwTl94WXZid0xqcVgxUEU5dnN4TzdHSnU0bGdTdHpvQ1dSZ1l5VU95c1pOZ1VRcGp6MzhiVkQ0MWFsSHB2a2kyT1dOMW41YWowN1dtY1NzWWZJYg?oc=5"
+      },
       {
         "tag": "Texas",
         "title": "Hand recount of Texas House race finds Republican won by five votes - The Texas Tribune",
         "summary": "",
         "source": "The Texas Tribune",
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNTNmeFBLWTBnUTBiaEc3SmU1cWMzTEFYazFUbVBSVVZKSEZBX0JsWnYyUmZodlRLZzh2UXMwOGxidEV3MUp1VTdXM1IzWEdkREtDLWpXLWZqUlA4U25RbWRZM1FCbUVfTjJubmRBaDZJa1hNY1NFeXo0N2lGWUVvV1hralUzWXZtWkM3MHhaQmY0YVV4YUVDVzJDSmF4YUhMZWJUcFdIZGs?oc=5"
-      },
-      {
-        "tag": "Texas",
-        "title": "Amarillo Mayor will not run for reelection, discusses why on Inside Texas Politics - WFAA",
-        "summary": "",
-        "source": "WFAA",
-        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUnFwMlpOZXQ2aTZoTkRjdkp3OUVySDFhbmpiVzdTMzA0Tk1PdVNMamtaNVZhRTVDRndhUE1wY2hPellnelJIWmV2bDR2QmR1MXdMTkxGMGZDUk5INVlOd2MzSmVMMTljTnFkYkFHeHB2eEsydy1qOE1JYndHUmRQcDAtbEF0YlRwZVNraU9vczZaeVhDMWJsSjZxalJMclV1Q1UwTmJXVnFkeDh1eTBkRnJMSE0ta1pBeUR4WTI0Z3VOU21hSWJpTTFtTEozdEwzOEhMVVhmbkxPelNHVmsxMDBOQ0tfaHduR3ZnXzhn?oc=5"
       }
     ]
   },
@@ -151,22 +151,22 @@
   },
   "sports": {
     "mavericks": {
-      "headline": "Mavericks' Zaccharie Risacher-Cooper Flagg duo is becoming impossible to ignore - The Smoking Cuban",
+      "headline": "Dallas Mavericks Best Plays vs. Sacramento Kings - NBA.com",
       "summary": "",
-      "source": "The Smoking Cuban",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTDhpeTlKX3VMc0s3a0t0WEFnZS1qSlVjWU1mdzJicDdPM2gwZjZIRjhRanFuNUNBWFZXdlhYb0gzRktsdlMzTFdkb3ZzcG53ZWlWZDlKOXJDdDJYaUs3bU9fNkRpYmdMcGtndkJRUmJjWVd5SzdVc3pOdEFMWHJEWXViTUktX1JOSlJ0OXNTN2FwdVphbHJNdVdWajFGaTBid2psQTdR?oc=5"
+      "source": "NBA.com",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUmJ4TVdMdUtGV2szN254aEs2ZU9zNFFmdE9FcmJBcXo3ampBODYwWG8xS1N5SU85ZXRPUTZsblNTWnJZVlp5Y29rb0d2c01NUmdKQmx6MV9QejRQM2R1MTg2N0IwOXFBbmFIS0hfZkt0c0dCZ3drUTVlc3NKYXhnSi1HUEMxVDdDcHc?oc=5"
     },
     "cowboys": {
-      "headline": "Mailbag: Should defensive-minded coach been hired? - Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "headline": "Here We Goooo: Cowboys look to overcome strong Jaguars front, contain Trevor Lawrence - Dallas Cowboys | Official Site of the Dallas Cowboys",
       "summary": "",
       "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT191cm12M2wxSjRMNm9DMTBVNG1vZjRfNTVpTGoweVRCZHVMN1JrREMxaW9pZmRQcllDQmhVODk2X0NIMm01U0gyb1JpanpDYUdsV1Y1cVBSMkZYaUJ5SDNxcVYzQ1V6N0dVWlU2R1BnOHF2dXRMVjhrN0NYT19GS3p1QVJNanJzVEpZ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbXF2QU5FNnFUWF9oci05bkVLZWMzbDFRdFk1UzYtcFVaRkhEUHpHMDlpRzRpRGhUdlg0QVkxZUhlQVBmM3RmT1AzNUd2aHluZHI3dEltcFlGZ3hJZ01kaHg4TXFwVlR3SURFN2h2NWJoSXkyUEM4Ql9GaGpLa1ROc2NrS2pST2xIRXFPVU13R3JaTXUtYjFPWEFCTndxX0lpQkJZVmRnekktb3NrNm1rczF3cUNGUlJJcWc?oc=5"
     },
     "longhorns": {
-      "headline": "Derrek Cooper is Longhorns' youngest offensive player. He may be their best. - Austin American-Statesman",
+      "headline": "Texas football freshman makes catch of the year at Rose Bowl practice (video) - Austin American-Statesman",
       "summary": "",
       "source": "Austin American-Statesman",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaUVscDZIcGs5WVZRMjhiVF9lMW9ROUUyMlVtdlAtLTVWQVpLYjlKdk1ObUJMUzlOczdGODQzSjBlN01wY1U4Z2g4T2FuSzByMHZkaEFCS1o3RVFYRDFMUWRHX1lDR1VMTmd6Yk5nTFJRbGs0c0tla0FaQWxsOHN3Ukt0TElteUk3S09JYUNxaUdqUUpsaVBqal9RWDMyTFc4aHNackFEWlg?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVG5xRmVDMjFONkhBVlJjdTBueHhfT25VV0NRQkZoT1VlVnVYRnhzdHM3dnVoMjVzMGdBU2tzN01ad204QWRJWlM1cFQ0TFNzSTRUaURXam1mWnRHRGJNMFI1UnVRQ3FDUWRacUtRYm9KYnJoM1c2TGdCXzloNmJiUFNNdDczZ2hxbFNVZmpCUDlIVVBkOXFyd0NDMDBYYUVwdXN0YW1wSXVwUWtFZng2Mg?oc=5"
     }
   }
 }
