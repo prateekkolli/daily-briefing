@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:58:45",
+  "updated": "2026-12-26T17:00:20",
   "tech": [
     {
       "tag": "AI",
@@ -73,40 +73,40 @@
     "national": [
       {
         "tag": "National",
-        "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-        "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+        "title": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
+        "summary": "",
         "source": "",
-        "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+        "link": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028"
       },
       {
         "tag": "National",
-        "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
-        "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
+        "title": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
+        "summary": "The 119th Congress ends with a unanimous passage of a chips export bill and marks the close for the notable legislative careers of Rep. Nancy Pelosi (D-Calif.) and Sen. Mitch McConnell (R-Ky.).",
         "source": "",
-        "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations"
+        "link": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire"
       },
       {
         "tag": "National",
-        "title": "After Democrats won big in the midterms, there could be more swing states in 2028",
-        "summary": "With the presidential election kick-off looming and a significant midterm election shift toward Democrats in the rearview mirror, the map of swing states may be evolving.",
+        "title": "Ahead of 2028, Vance navigates the VP trap",
+        "summary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/24/nx-s1-6078525/after-democrats-won-big-in-the-midterms-there-could-be-more-swing-states-in-2028"
+        "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "Who is taking over the Texas Capitol in 2027 and who is heading out - Chron",
+        "title": "Police use of force on students surges in Houston school district - The Texas Tribune",
         "summary": "",
-        "source": "Chron",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUJ1dzB0NFlaV1BOS1JYaDFlX0ItNGN2YlVQckNIWGhOU2F5M1EwTl94WXZid0xqcVgxUEU5dnN4TzdHSnU0bGdTdHpvQ1dSZ1l5VU95c1pOZ1VRcGp6MzhiVkQ0MWFsSHB2a2kyT1dOMW41YWowN1dtY1NzWWZJYg?oc=5"
+        "source": "The Texas Tribune",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNam5PdTd3RjRxN1BZbm1qT05oV01yXzZLejhuaWMyWFluUU5PTTkydHU4c1pCZHUyQzZDUkwxaGtMZHFyWDNQT3pEZTlMZV9zUTFBWGFDQVhQQmNmV2lMQmVCNWo0OWJEMndwdnlTUjk4Q3pQTnFSY0pWcFgtNmwtTUFIX18?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "Hand recount of Texas House race finds Republican won by five votes - The Texas Tribune",
+        "title": "Tarrant County’s most important political moments in 2026 - Fort Worth Star-Telegram",
         "summary": "",
-        "source": "The Texas Tribune",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNTNmeFBLWTBnUTBiaEc3SmU1cWMzTEFYazFUbVBSVVZKSEZBX0JsWnYyUmZodlRLZzh2UXMwOGxidEV3MUp1VTdXM1IzWEdkREtDLWpXLWZqUlA4U25RbWRZM1FCbUVfTjJubmRBaDZJa1hNY1NFeXo0N2lGWUVvV1hralUzWXZtWkM3MHhaQmY0YVV4YUVDVzJDSmF4YUhMZWJUcFdIZGs?oc=5"
+        "source": "Fort Worth Star-Telegram",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYXdlSUhXbURuc1hWM1liOVRPMmFySU9UNU1rOTNxV25yTlYwWTV5MTlUTlozQ25tZ3VNRk5Mem9Qa0hnZnJyX3daN3ltdEkzVlJIdlJTRjB3YkJmQ3I3TmE2TnNmZUxQQkZTSE5yMmR0WUtmeE1BSUhmVjdOZHpYNDZn0gGCAUFVX3lxTE13dEV6a3dUdXllTUtJS2VCcGdVU3ZUcU41X012ZUFpUU8xR25oQWVUdzRrS19QWkw2UEVZdTZjS2hHbm04U1YtVjFGQmVLZWtCak81ZVRrR1lkUzBFLVdSOEF3aFZOUDVacDJKbXR3ZHhsVjJCWnlMamljdjVIOWVIbnc?oc=5"
       }
     ]
   },
@@ -151,22 +151,22 @@
   },
   "sports": {
     "mavericks": {
-      "headline": "Dallas Mavericks Best Plays vs. Sacramento Kings - NBA.com",
+      "headline": "Why The Mavericks Should Call The Magic About Anthony Black - Dallas Hoops Journal",
       "summary": "",
-      "source": "NBA.com",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUmJ4TVdMdUtGV2szN254aEs2ZU9zNFFmdE9FcmJBcXo3ampBODYwWG8xS1N5SU85ZXRPUTZsblNTWnJZVlp5Y29rb0d2c01NUmdKQmx6MV9QejRQM2R1MTg2N0IwOXFBbmFIS0hfZkt0c0dCZ3drUTVlc3NKYXhnSi1HUEMxVDdDcHc?oc=5"
+      "source": "Dallas Hoops Journal",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE82aHlsTTRfd01hUElnak4wb3otamt2UC1NQXV1MkZCemdCMzRScUZFOGU4M3FodC01VVB4MGhmRGNfWGxkX29SRXJxVVBvMm05SUZmLU1Ob2RrZXNzWXFVUDlHRUFYa3FFVHNNRFZjSDRNdXhPZFAtSjRhWTJidw?oc=5"
     },
     "cowboys": {
-      "headline": "Here We Goooo: Cowboys look to overcome strong Jaguars front, contain Trevor Lawrence - Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "headline": "Dallas Cowboys Get NFL Draft Christmas Gift, Nearing Guaranteed Top -18 Pick - Sports Illustrated",
       "summary": "",
-      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbXF2QU5FNnFUWF9oci05bkVLZWMzbDFRdFk1UzYtcFVaRkhEUHpHMDlpRzRpRGhUdlg0QVkxZUhlQVBmM3RmT1AzNUd2aHluZHI3dEltcFlGZ3hJZ01kaHg4TXFwVlR3SURFN2h2NWJoSXkyUEM4Ql9GaGpLa1ROc2NrS2pST2xIRXFPVU13R3JaTXUtYjFPWEFCTndxX0lpQkJZVmRnekktb3NrNm1rczF3cUNGUlJJcWc?oc=5"
+      "source": "Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUlFTYlUtcXhySS1Rc0dNRHNmNXNQd1RvZXpmQ1NWZi1QbTFJY0FHbDNQbC00M1I5MWdkSDBQS08zSGNzeFBiVXBQVDdqTENPSjFOUWY3SGhRSFdQRzRKdjhUYzB4NXpoM05CV28zSFpuX3BXTVhJMnZDcUVMZFpiUWNzaTBKR2lIc1ZGZWdzQ29HdEUxZGVSRkRsVkhTS1ppOEZMSXh5akZvUQ?oc=5"
     },
     "longhorns": {
-      "headline": "Texas football freshman makes catch of the year at Rose Bowl practice (video) - Austin American-Statesman",
+      "headline": "Texas Longhorns 2026 NCAA college football watch guide: Schedule, channels and live streams - Goal.com",
       "summary": "",
-      "source": "Austin American-Statesman",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVG5xRmVDMjFONkhBVlJjdTBueHhfT25VV0NRQkZoT1VlVnVYRnhzdHM3dnVoMjVzMGdBU2tzN01ad204QWRJWlM1cFQ0TFNzSTRUaURXam1mWnRHRGJNMFI1UnVRQ3FDUWRacUtRYm9KYnJoM1c2TGdCXzloNmJiUFNNdDczZ2hxbFNVZmpCUDlIVVBkOXFyd0NDMDBYYUVwdXN0YW1wSXVwUWtFZng2Mg?oc=5"
+      "source": "Goal.com",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMDVPOGJWbWFrMmJIRWNXU2dqWWRZcUZibng2ZjI1UVU3TjlyR2tldXlzN2Q0alNOa3JiSU12Z0VhWkNrQkZQRllPMU5OUHIzSUFBVTgxQkVteFBpa1RXcUxTbC1RMDljanhQdmMtVklTc2dUellxU0hMMUdJMGdUVUlhaGxUaE9HelE?oc=5"
     }
   }
 }
