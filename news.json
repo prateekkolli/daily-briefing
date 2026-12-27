@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T17:00:20",
+  "updated": "2026-12-27T17:32:54",
   "tech": [
     {
       "tag": "AI",
@@ -26,6 +26,13 @@
   "economy": [
     {
       "tag": "Economy",
+      "title": "The price of oil and gas saw wild fluctuations in 2026",
+      "summary": "The price of oil was one of the biggest stories of the year when gas prices shot up after the U.S. and Israel attacked Iran. We recap the consequences of this in 2026, both political and economic.",
+      "source": "",
+      "link": "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026"
+    },
+    {
+      "tag": "Economy",
       "title": "How AI companies can avoid paying their fair share",
       "summary": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
       "source": "",
@@ -37,13 +44,6 @@
       "summary": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
       "source": "",
       "link": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future"
-    },
-    {
-      "tag": "Economy",
-      "title": "Economist discusses the record spending expected this holiday season",
-      "summary": "NPR's Leila Fadel speaks with economist Fergus McCormick of The Conference Board about the increase in holiday retail spending at a time when consumer confidence is low.",
-      "source": "",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6089972/economist-discusses-the-record-spending-expected-this-holiday-season"
     }
   ],
   "science": [
@@ -73,40 +73,40 @@
     "national": [
       {
         "tag": "National",
-        "title": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
-        "summary": "",
+        "title": "Post-Trump, we could see the most wide open presidential race in more than a generation",
+        "summary": "NPR's Tamara Keith and Time Magazine Washington Bureau Chief Molly Ball discuss the wide-open fields for the 2028 presidential nominations.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028"
+        "link": "https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation"
       },
       {
         "tag": "National",
-        "title": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
-        "summary": "The 119th Congress ends with a unanimous passage of a chips export bill and marks the close for the notable legislative careers of Rep. Nancy Pelosi (D-Calif.) and Sen. Mitch McConnell (R-Ky.).",
+        "title": "Rep. Jim Himes discusses the possibility of a U.S. invasion of Cuba",
+        "summary": "NPR's Tamara Keith asks Rep. Jim Himes, D-Conn., about U.S. military exercises near Cuba and the possibility of a U.S. invasion.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire"
+        "link": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba"
       },
       {
         "tag": "National",
-        "title": "Ahead of 2028, Vance navigates the VP trap",
-        "summary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
+        "title": "Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba",
+        "summary": "Presidents tend to turn to foreign policy in their last years in office. Currently President Trump seems to be focusing on Cuba.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap"
+        "link": "https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "Police use of force on students surges in Houston school district - The Texas Tribune",
+        "title": "Lloyd Doggett made lemonade from Texas’ map fights — until the last one - Austin American-Statesman",
         "summary": "",
-        "source": "The Texas Tribune",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNam5PdTd3RjRxN1BZbm1qT05oV01yXzZLejhuaWMyWFluUU5PTTkydHU4c1pCZHUyQzZDUkwxaGtMZHFyWDNQT3pEZTlMZV9zUTFBWGFDQVhQQmNmV2lMQmVCNWo0OWJEMndwdnlTUjk4Q3pQTnFSY0pWcFgtNmwtTUFIX18?oc=5"
+        "source": "Austin American-Statesman",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObUlaN0ZpU3Q2dGhfS2R6LXJ1emU2UXBiOExQUmI3WjhmN0xnZzlrNGxWSzlncHl4Z2pKeWtJVTVtZFNuYllRYmFUQW1YTlhaTEQycWcyaGUzcTVGbVl2NDk0RVY4VlQ4MnFhWHFiLWRBQVRsakhncm5hZzFZaktHUzlfYlZMMzhPWWRZdjgwd1dfbm1hTk5UUVFyM0pCa0RP?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "Tarrant County’s most important political moments in 2026 - Fort Worth Star-Telegram",
-        "summary": "",
-        "source": "Fort Worth Star-Telegram",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYXdlSUhXbURuc1hWM1liOVRPMmFySU9UNU1rOTNxV25yTlYwWTV5MTlUTlozQ25tZ3VNRk5Mem9Qa0hnZnJyX3daN3ltdEkzVlJIdlJTRjB3YkJmQ3I3TmE2TnNmZUxQQkZTSE5yMmR0WUtmeE1BSUhmVjdOZHpYNDZn0gGCAUFVX3lxTE13dEV6a3dUdXllTUtJS2VCcGdVU3ZUcU41X012ZUFpUU8xR25oQWVUdzRrS19QWkw2UEVZdTZjS2hHbm04U1YtVjFGQmVLZWtCak81ZVRrR1lkUzBFLVdSOEF3aFZOUDVacDJKbXR3ZHhsVjJCWnlMamljdjVIOWVIbnc?oc=5"
+        "title": "Inside Texas Politics - newswest9.com",
+        "summary": "Inside Texas Politics newswest9.com",
+        "source": "newswest9.com",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZThRWEZlUVlfTmlaNDdwWUJ4azFvbnlLczdnODN2aUc3RmVlQl9rZ19uUW1WYUZPdHFkbnRUVlUyUHBOWVU3OHd5S3pTQXUtbkNTbjhHaWM5WFJzSUdPdk9zZmdhd3l6M2VNVDd1UXpFM3NHRFk2YU02ZUtRaVV4Yi11OW10QUhXUFllQ2hiZnVpYXRVYUhOMVV2SDFMajhOSnFCVWZRUWhGRTNWd1RvZw?oc=5"
       }
     ]
   },
@@ -151,22 +151,22 @@
   },
   "sports": {
     "mavericks": {
-      "headline": "Why The Mavericks Should Call The Magic About Anthony Black - Dallas Hoops Journal",
+      "headline": "Mavericks vs. Suns Recap: Dallas delivers in the clutch, beats Phoenix 117-109 - Mavs Moneyball",
       "summary": "",
-      "source": "Dallas Hoops Journal",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE82aHlsTTRfd01hUElnak4wb3otamt2UC1NQXV1MkZCemdCMzRScUZFOGU4M3FodC01VVB4MGhmRGNfWGxkX29SRXJxVVBvMm05SUZmLU1Ob2RrZXNzWXFVUDlHRUFYa3FFVHNNRFZjSDRNdXhPZFAtSjRhWTJidw?oc=5"
+      "source": "Mavs Moneyball",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSzVGOEswd2lrQk11S0tHdVpWdFVOekFpTkltczUzQUNQam11Nl9ROVBnaXJGS3F1bC1pVW5sM2FOWFFkRDh5MkdPaDQ5LUdvRTk4Wl93bkVmNkd1OGxCMUh6YlNQR1NDRzdmMzJqbTVmR0dodDc3MFdzdDd5SE9zd2p0RUZPbVpJSFd1T0I2aHpwU1hKcVB1VnVCM3BoU1ppOEQ5aE1CWUlVZko4Ul9mYV8zall6YmlrSXlQSmVLRTM?oc=5"
     },
     "cowboys": {
-      "headline": "Dallas Cowboys Get NFL Draft Christmas Gift, Nearing Guaranteed Top -18 Pick - Sports Illustrated",
+      "headline": "2 players likely entering their final 3 games as a Cowboy - Blogging The Boys",
       "summary": "",
-      "source": "Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUlFTYlUtcXhySS1Rc0dNRHNmNXNQd1RvZXpmQ1NWZi1QbTFJY0FHbDNQbC00M1I5MWdkSDBQS08zSGNzeFBiVXBQVDdqTENPSjFOUWY3SGhRSFdQRzRKdjhUYzB4NXpoM05CV28zSFpuX3BXTVhJMnZDcUVMZFpiUWNzaTBKR2lIc1ZGZWdzQ29HdEUxZGVSRkRsVkhTS1ppOEZMSXh5akZvUQ?oc=5"
+      "source": "Blogging The Boys",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaFlCc3k0dVQ2UGNpYXFiNS01aGtpcFNUaGtrVnhaN3lmVG5WcEd1bkV5VDF2Z0lnOS04S1RZRTJQaDhVSUlDS1hoVlp2ejhVdHZMNVUzY0VRdjU3MVZmNEM3RkRjaU9vaHV2QkdTWGJVUVFrNjhtY1o5YnBwVGdVMUNCV2RWLXBCYjNvcV9rQmY0SkdzQUoxYmd0UTJ1bDZidV9xRTk2UVRhbmlVOHpB?oc=5"
     },
     "longhorns": {
-      "headline": "Texas Longhorns 2026 NCAA college football watch guide: Schedule, channels and live streams - Goal.com",
+      "headline": "No. 3 Women’s Basketball preview: Harvard - University of Texas Athletics",
       "summary": "",
-      "source": "Goal.com",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMDVPOGJWbWFrMmJIRWNXU2dqWWRZcUZibng2ZjI1UVU3TjlyR2tldXlzN2Q0alNOa3JiSU12Z0VhWkNrQkZQRllPMU5OUHIzSUFBVTgxQkVteFBpa1RXcUxTbC1RMDljanhQdmMtVklTc2dUellxU0hMMUdJMGdUVUlhaGxUaE9HelE?oc=5"
+      "source": "University of Texas Athletics",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcGZTOUFUbEphT2F5V3Q2bDMtYVRYN1BjR0kwUVU0anBuLXN6U1NibEp0TndwMkQ1ZFdBRkRhc3EwWW9tVFlxalBseUlnZGFhMkk2Ul9YbUJVOEYwUUh3WUJfcjV3VGZTVy0xUnV2QVdKVXcxVXBPZE5RbmJDRzRzQUR1UkpUcnlYQlhMY0ZteXJESDNWaG16bjZXVmtsQ3d6?oc=5"
     }
   }
 }
