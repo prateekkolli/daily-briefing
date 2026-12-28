@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-27T17:32:54",
+  "updated": "2026-12-28T21:44:15",
   "tech": [
     {
       "tag": "AI",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
     },
     {
       "tag": "AI",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in…",
+      "title": "I’m ready to hand my inbox over to AI",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
     },
     {
       "tag": "AI",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A…",
+      "title": "The year AI broke our faith in the written world",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
     }
   ],
   "economy": [
+    {
+      "tag": "Economy",
+      "title": "Brookings Institution's David Wessel shares predictions for the U.S. economy in 2027",
+      "summary": "NPR's A Martinez speaks with David Wessel of the Brookings Institution about his predictions for the health of the economy in 2027.",
+      "source": "",
+      "link": "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027"
+    },
+    {
+      "tag": "Economy",
+      "title": "A look at the U.S. economy in 2026",
+      "summary": "2026 was a year of low unemployment and high inflation. How did the U.S. economy stack up?",
+      "source": "",
+      "link": "https://www.npr.org/2026/12/28/nx-s1-6088814/a-look-at-the-u-s-economy-in-2026"
+    },
     {
       "tag": "Economy",
       "title": "The price of oil and gas saw wild fluctuations in 2026",
       "summary": "The price of oil was one of the biggest stories of the year when gas prices shot up after the U.S. and Israel attacked Iran. We recap the consequences of this in 2026, both political and economic.",
       "source": "",
       "link": "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026"
-    },
-    {
-      "tag": "Economy",
-      "title": "How AI companies can avoid paying their fair share",
-      "summary": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
-      "source": "",
-      "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share"
-    },
-    {
-      "tag": "Economy",
-      "title": "How this year's spending compares to previous years and predictions for the future",
-      "summary": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
-      "source": "",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future"
     }
   ],
   "science": [
@@ -73,40 +73,40 @@
     "national": [
       {
         "tag": "National",
-        "title": "Post-Trump, we could see the most wide open presidential race in more than a generation",
-        "summary": "NPR's Tamara Keith and Time Magazine Washington Bureau Chief Molly Ball discuss the wide-open fields for the 2028 presidential nominations.",
+        "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
+        "summary": "The Constitution gives Congress the authority to declare war. But it has often been hesitant to rein in presidents who expand their powers as \"commander in chief.\" A new congress could change that.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation"
+        "link": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war"
       },
       {
         "tag": "National",
-        "title": "Rep. Jim Himes discusses the possibility of a U.S. invasion of Cuba",
-        "summary": "NPR's Tamara Keith asks Rep. Jim Himes, D-Conn., about U.S. military exercises near Cuba and the possibility of a U.S. invasion.",
+        "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+        "summary": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba"
+        "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
       },
       {
         "tag": "National",
-        "title": "Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba",
-        "summary": "Presidents tend to turn to foreign policy in their last years in office. Currently President Trump seems to be focusing on Cuba.",
+        "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+        "summary": "Singapore brings criminal charges against Megaspeed, a Singapore-based data center company at the center of the Nvidia scandal.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba"
+        "link": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "Lloyd Doggett made lemonade from Texas’ map fights — until the last one - Austin American-Statesman",
+        "title": "Five things to watch as Texas politics enters a new era in 2027 - Dallas News",
         "summary": "",
-        "source": "Austin American-Statesman",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObUlaN0ZpU3Q2dGhfS2R6LXJ1emU2UXBiOExQUmI3WjhmN0xnZzlrNGxWSzlncHl4Z2pKeWtJVTVtZFNuYllRYmFUQW1YTlhaTEQycWcyaGUzcTVGbVl2NDk0RVY4VlQ4MnFhWHFiLWRBQVRsakhncm5hZzFZaktHUzlfYlZMMzhPWWRZdjgwd1dfbm1hTk5UUVFyM0pCa0RP?oc=5"
+        "source": "Dallas News",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcFZYeDdfVFBDYnowMUh5eFlBcm5CU3RaWmw2enljeEIwc3o2ODY2dkI0eUlndzdqNkJ1aFpENzdFZWszZk1jcDJzLVROVHg1VmJEenUzcG1INFN2NkhpTTBhZUN6YlNVdmUwRE1uM0x1Z0lSbS1nbFJQN1ZjSlVKYTF4VnotREJqMy1GVmNzVThxckhoZ1oyZml0UDM?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "Inside Texas Politics - newswest9.com",
-        "summary": "Inside Texas Politics newswest9.com",
-        "source": "newswest9.com",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZThRWEZlUVlfTmlaNDdwWUJ4azFvbnlLczdnODN2aUc3RmVlQl9rZ19uUW1WYUZPdHFkbnRUVlUyUHBOWVU3OHd5S3pTQXUtbkNTbjhHaWM5WFJzSUdPdk9zZmdhd3l6M2VNVDd1UXpFM3NHRFk2YU02ZUtRaVV4Yi11OW10QUhXUFllQ2hiZnVpYXRVYUhOMVV2SDFMajhOSnFCVWZRUWhGRTNWd1RvZw?oc=5"
+        "title": "A look at some of The Texas Tribune’s best reads of 2026 - The Texas Tribune",
+        "summary": "",
+        "source": "The Texas Tribune",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yYzEyS1d3MzFMZzJMNi1nM01VR25vcXVITWVIUDV3bnZsNG0wbTg1eHVuSm9ZYmZ4N2FvNHJTYm9LUkxMem05TzdidUFKUGtKUXFHU3lqMGdGZ214N3BVYXZNeFdjcTVFVmcwX2JPQzk2M1dydFVPeHVn?oc=5"
       }
     ]
   },
@@ -151,22 +151,22 @@
   },
   "sports": {
     "mavericks": {
-      "headline": "Mavericks vs. Suns Recap: Dallas delivers in the clutch, beats Phoenix 117-109 - Mavs Moneyball",
-      "summary": "",
-      "source": "Mavs Moneyball",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSzVGOEswd2lrQk11S0tHdVpWdFVOekFpTkltczUzQUNQam11Nl9ROVBnaXJGS3F1bC1pVW5sM2FOWFFkRDh5MkdPaDQ5LUdvRTk4Wl93bkVmNkd1OGxCMUh6YlNQR1NDRzdmMzJqbTVmR0dodDc3MFdzdDd5SE9zd2p0RUZPbVpJSFd1T0I2aHpwU1hKcVB1VnVCM3BoU1ppOEQ5aE1CWUlVZko4Ul9mYV8zall6YmlrSXlQSmVLRTM?oc=5"
+      "headline": "Cooper Flagg Named Player of the Week - NBA.com",
+      "summary": "Cooper Flagg Named Player of the Week NBA.com",
+      "source": "NBA.com",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tNjB2SU5aVllwN1ZGcldleTRXdDVMV19uajF3bUtzNXEwcWlfQ3B3NVp2cXN6NXZWUklxcXh6WlFVcmJXRjdDSXhZUVp1Z3UzTkRkemE3LU0ya3VXQzNoY19lTFgxUk5WZkxTYUMwNklKX211TVE?oc=5"
     },
     "cowboys": {
-      "headline": "2 players likely entering their final 3 games as a Cowboy - Blogging The Boys",
+      "headline": "Dak Prescott on 'frustrating' loss to Jaguars, repeated struggles popping up - Dallas Cowboys | Official Site of the Dallas Cowboys",
       "summary": "",
-      "source": "Blogging The Boys",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaFlCc3k0dVQ2UGNpYXFiNS01aGtpcFNUaGtrVnhaN3lmVG5WcEd1bkV5VDF2Z0lnOS04S1RZRTJQaDhVSUlDS1hoVlp2ejhVdHZMNVUzY0VRdjU3MVZmNEM3RkRjaU9vaHV2QkdTWGJVUVFrNjhtY1o5YnBwVGdVMUNCV2RWLXBCYjNvcV9rQmY0SkdzQUoxYmd0UTJ1bDZidV9xRTk2UVRhbmlVOHpB?oc=5"
+      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUJYNjZtV1g4dUpzMTVsck00SVRaY09ZUmRBNFVxZUQ0dFNyZ0xWc2haQzRZMWtYVzVFN0p0YlJWQ0EtWXUzRThjbjRCZlgzSzJta2lNTHRodDRpc1FDVmNPeXR3MEJycTA3QkE4em9hRVhKeTlmcVlRaUJQaEpMeWJhR0hWZzZpMGhBdlppMWRUeGRRbDVoVWZIQ2xvZGNleDBHVWZKODlYTjF5?oc=5"
     },
     "longhorns": {
-      "headline": "No. 3 Women’s Basketball preview: Harvard - University of Texas Athletics",
+      "headline": "No. 5 Texas vs. No. 4 Wake Forest opponent preview: Stout Demon Deacon squad awaits Longhorns in Rose Bowl - Burnt Orange Nation",
       "summary": "",
-      "source": "University of Texas Athletics",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcGZTOUFUbEphT2F5V3Q2bDMtYVRYN1BjR0kwUVU0anBuLXN6U1NibEp0TndwMkQ1ZFdBRkRhc3EwWW9tVFlxalBseUlnZGFhMkk2Ul9YbUJVOEYwUUh3WUJfcjV3VGZTVy0xUnV2QVdKVXcxVXBPZE5RbmJDRzRzQUR1UkpUcnlYQlhMY0ZteXJESDNWaG16bjZXVmtsQ3d6?oc=5"
+      "source": "Burnt Orange Nation",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb1FqYnUwa2VnNExYY0ZSMkNPamRVMWlVMTdFNHNJcVc1TTI3TXhlSjl2Tm5jbHdsaFBvM3J1SzcxWVlMeVlsY2pFNHdleWJERGhDZkpCNnVzRndPdVdNcXBiYktGTUFJUk9Tbk83YmRJMEE2VmgyaWVtSDZNcy1vVmUySGRSOWhnSFdWa0Y1dXdJMTdYMWNlX0ZDaERLUzUxMDNRdFYtSlN1LXRuOEVlLVQ3c19Fdw?oc=5"
     }
   }
 }
