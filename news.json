@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-28T21:44:15",
+  "updated": "2026-12-29T19:16:54",
   "tech": [
     {
       "tag": "AI",
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our…",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
     },
     {
       "tag": "AI",
-      "title": "I’m ready to hand my inbox over to AI",
-      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
     },
     {
       "tag": "AI",
-      "title": "The year AI broke our faith in the written world",
-      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories…",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data…",
       "source": "",
-      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
     }
   ],
   "economy": [
@@ -73,40 +73,40 @@
     "national": [
       {
         "tag": "National",
-        "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
-        "summary": "The Constitution gives Congress the authority to declare war. But it has often been hesitant to rein in presidents who expand their powers as \"commander in chief.\" A new congress could change that.",
+        "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+        "summary": "Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon weigh in on the election of Scott Colom, the state's first Black U.S. senator in nearly 150 years. Originally broadcast Nov. 2026.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war"
+        "link": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race"
       },
       {
         "tag": "National",
-        "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-        "summary": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+        "title": "Rep. Nicole Malliotakis, R-N.Y, discusses her support of the U.S. strikes on Cuba",
+        "summary": "NPR's A Martinez talks to Republican Congresswoman Nicole Malliotakis of New York about her support for U.S. strikes on Cuba.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
+        "link": "https://www.npr.org/2026/12/29/nx-s1-6094079/rep-nicole-malliotakis-r-n-y-discusses-her-support-of-the-u-s-strikes-on-cuba"
       },
       {
         "tag": "National",
-        "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
-        "summary": "Singapore brings criminal charges against Megaspeed, a Singapore-based data center company at the center of the Nvidia scandal.",
+        "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+        "summary": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips"
+        "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "Five things to watch as Texas politics enters a new era in 2027 - Dallas News",
+        "title": "These 6 Republicans could shape Texas politics in 2027 - Houston Chronicle",
         "summary": "",
-        "source": "Dallas News",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcFZYeDdfVFBDYnowMUh5eFlBcm5CU3RaWmw2enljeEIwc3o2ODY2dkI0eUlndzdqNkJ1aFpENzdFZWszZk1jcDJzLVROVHg1VmJEenUzcG1INFN2NkhpTTBhZUN6YlNVdmUwRE1uM0x1Z0lSbS1nbFJQN1ZjSlVKYTF4VnotREJqMy1GVmNzVThxckhoZ1oyZml0UDM?oc=5"
+        "source": "Houston Chronicle",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSGIzUUNySnM5YXhTOWFOY0pIQlFVeGRVN0JyR0kxU3FDTUEydXRmbnZLejlHSVVINTJCTFVicWhRbXJwMkhuWW5qRHRrT1BqU2dkOXI4dkFCTTg4NjlQUk1MT09zWkdnQVZhZ1NnN3JKRFRxNTFuRUpxam9yUzdYcFRPSG9Rakh2M0kzbXhlbF83cmt0dGJwNGFxb3BXUUc0SU9QN3FGZEJaVGFUQXcxQnZOZw?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "A look at some of The Texas Tribune’s best reads of 2026 - The Texas Tribune",
+        "title": "Texas data centers are set to receive billions in tax breaks. Some lawmakers want to change that. - Houston Public Media",
         "summary": "",
-        "source": "The Texas Tribune",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yYzEyS1d3MzFMZzJMNi1nM01VR25vcXVITWVIUDV3bnZsNG0wbTg1eHVuSm9ZYmZ4N2FvNHJTYm9LUkxMem05TzdidUFKUGtKUXFHU3lqMGdGZ214N3BVYXZNeFdjcTVFVmcwX2JPQzk2M1dydFVPeHVn?oc=5"
+        "source": "Houston Public Media",
+        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVThPTzZhY1F5TWk0ak5YMXU2ZDFpNVV1TFZVSUlvSUtib2xETHlNS2laMU5oWUJGRFJ4bW9WWVI3RU9mcUxBcUd2d1VhMXlIOTF2SEhBcDhUU3J1R09lcWh3UUNVc2k4M1Q4T0J1elZPM1R4MGFkUjFsdzNTdzhPZTdYU2J5Z0JwOUhXN0NXeUVlaEs3YklKdUpUODlzdmJSVnpaWm9GU2VtUmowMGEtOTREZW9MNHk1am94Z0ZzWktvS1RYQkZqbnFOcTAtRHpHY2JMU3dvczhJYWNxcGhrTW9VNWgzOS0wMkwwX1Jta3RVWVBvemVRbURIT0dCR01jc2fSAYoCQVVfeXFMUGN0U3pNZzBNb05xWF9udURfQ0RlTU85MlZUeXlmNzJ0bVpEMVY5UEU1RFpHZmo3U192TUxFY3N2dmdHYkpCVWZKNGlDc0FsVWU2OXh2QTBlWWkxT2VMSVFNanFEQ2pPdVRGcTB5X2RiTXVWU1p1ZUtTTFZoR0tyMVF0aHgxMUg5SDFxR2UyV0QxckFrVDF6NUNMX2YwWWd1NU9GOG1xZ2x3VFN4R3gtS3hWY29KcFN0U21GaTNyUWpMeFp5NGphdE41Q3hudzVoUlBGbUFVVmxmNnZxaXhfa0FZdGx1VnhZWXZXdk1XX3diUlNJWDBaWGZRTWhZaEtGeWdEdzRZczdKM0E?oc=5"
       }
     ]
   },
@@ -128,6 +128,13 @@
     "items": [
       {
         "tag": "Tracking",
+        "title": "Anti-Muslim, anti-Sikh hate crimes climb to highest levels in years in US - Anadolu Ajansı",
+        "summary": "",
+        "source": "Anadolu Ajansı",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbkpnNXdBSEVqVk9YNkxtaFFGZ213UVdJRnBQOEZ3eFdqWkd2SjdQX0tTSlY2MkQwbWY4WFZDcW1BU3d2d0l5LXpwV2hxbDFkdUFFRFo0dE1FWTZ2ZWtpMGdrTmEtWHpxWDZrWHQyRjd0cDR3UTdSd3lKbkZZY1ByeXluR09WMVZVN25YUVlXMFliWWJSZUJoNXNFMHRfRm5GelNIT001dUYwaEVGOUp5YlJGWGo?oc=5"
+      },
+      {
+        "tag": "Tracking",
         "title": "US Lawmakers Urge Action Against Anti-Indian Hate - South Asian Herald",
         "summary": "",
         "source": "South Asian Herald",
@@ -135,38 +142,31 @@
       },
       {
         "tag": "Tracking",
-        "title": "Indian American Lawmakers Call for Action Against Rising Anti-Indian Hate - INDIA New England News",
+        "title": "Anti-Indian Hate Abroad: Safety of Indians in the West - New India Abroad",
         "summary": "",
-        "source": "INDIA New England News",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbk1OX3lxR3pibUxwbHVvRnpOV1hhc0lITFBDQXlFT3cxa0pxd0RuUlloeUZhRmZ3aWRTRG9hcmVRS20tUXQtR1VOVFdJVTZlWHY2VExfTGxfOVB2SWZZT1gzWFRzX2tuWG02Z2cxQ1Bad21kZ2s3ekJyaURwemlkVVExTlBDWm0tQlpITlZWdFNQTV9PZHpiSG1qR1JvdEZqLU4wNg?oc=5"
-      },
-      {
-        "tag": "Tracking",
-        "title": "Anti-Indian hate to healthcare—what is Indian-American lawmakers’ focus after midterm victory - ThePrint",
-        "summary": "",
-        "source": "ThePrint",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR0RJY3VmamR0V0FFdEh0enR1MC12RG1UNl9pa241bnlOdUp5UG1sT3NfQ2dhVVRiV2JRR2UwdGczUEk0dVk0T2hWR2xCM2hsNGVqOFF6YTM3S2dCM3oyS2VyTlNqN2o2eHQ4czVjcmtlWmktN1FpeWN1LWMyQlhwV1hBbEtoZU1Tb2VKaGp6M2ZYUnhIUDJvUXYwMnhfZEtJRzdr0gGoAUFVX3lxTE1OMFY3YTlKMVk2Zm9Xd1lsdTlhWWk3b0MyZkZvODR5N1prMWRMem1yaklwckFncFVPUWZQbDV0T2wzLW1ndjhBUC0xSGNjTnJjOUc1ZXBqWWZ0bFdYSVBMaGlPeHFmRWtQNEtGcm1fSndFbzNNenNsYkZCb3psalpNZnFHSHZxendpdUFvczJ3OEQ3ZXVzbEtBTF9qeXV0TDhZRkJ4Q0M0ZQ?oc=5"
+        "source": "New India Abroad",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbVM2eER6N3g0cG8wb2NZazdHUXZJMkRpbjBBSzBBbHVzd09qVzk3cGdWbHFWa2pYcUtEQ1MxZ3I2UGVQdDRQRmhGZkRzdnBZRUxHMFRmN1E1dnNBZ1ZGSnVEZUxLS01pWkU1elpyNi1XRXV0Y3JWdW14a3lTcGJ3M0lSeS1YMkRrNUE2N1hLMl9VOVIwTkhRN1Rhc1kzOWxsRjJGMGNlQVBrRzVFN0tUUDUwNW1FdDVfdVdvUGNn?oc=5"
       }
     ]
   },
   "sports": {
     "mavericks": {
-      "headline": "Cooper Flagg Named Player of the Week - NBA.com",
-      "summary": "Cooper Flagg Named Player of the Week NBA.com",
-      "source": "NBA.com",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tNjB2SU5aVllwN1ZGcldleTRXdDVMV19uajF3bUtzNXEwcWlfQ3B3NVp2cXN6NXZWUklxcXh6WlFVcmJXRjdDSXhZUVp1Z3UzTkRkemE3LU0ya3VXQzNoY19lTFgxUk5WZkxTYUMwNklKX211TVE?oc=5"
+      "headline": "Mavericks Would Refuse To Trade Cooper Flagg For Lakers’ Luka Doncic - Yahoo Sports",
+      "summary": "",
+      "source": "Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM1RTakI5VzFndW01M3lrRVgxNlY1NkVmVHRZTjlKWjZNNUlUZVJDQTR3YVZYWlBKMF9qWTJmTmNMRGtzNkFEZ0liTWJZYkk2QkpNaUxIRk5Md25ONEU2SkVIazFRc09HOEJIbFkzbjkwM1FQV0NiTHBFMHdvbmJvWEQxaVVlQzhxY2tTX2syOExEdw?oc=5"
     },
     "cowboys": {
-      "headline": "Dak Prescott on 'frustrating' loss to Jaguars, repeated struggles popping up - Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "headline": "Jerry Jones: 'There will be some changes made' with Cowboys after 2026 season - Dallas Cowboys | Official Site of the Dallas Cowboys",
       "summary": "",
       "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUJYNjZtV1g4dUpzMTVsck00SVRaY09ZUmRBNFVxZUQ0dFNyZ0xWc2haQzRZMWtYVzVFN0p0YlJWQ0EtWXUzRThjbjRCZlgzSzJta2lNTHRodDRpc1FDVmNPeXR3MEJycTA3QkE4em9hRVhKeTlmcVlRaUJQaEpMeWJhR0hWZzZpMGhBdlppMWRUeGRRbDVoVWZIQ2xvZGNleDBHVWZKODlYTjF5?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXI5Uy0zYkhOX0QxYzZ5WUgzaURwS2djMGJ2bThNX0xnMTBxR25hNHRxX1hoUU1hX1NTa0ZfMERrT2hCN3hrcDlZMjhpMFM0YUNuQU5fNzdVTDNTaWgxcFNRdE9vOHNFNjd4aUFPQVFqY25KaGQzU1hQSmZJNlZjdGlrenJKekJRVlVYbngySlhIZVRhX1k5MWFkcEctRFVraEhubzJlWHAzWDRES0E?oc=5"
     },
     "longhorns": {
-      "headline": "No. 5 Texas vs. No. 4 Wake Forest opponent preview: Stout Demon Deacon squad awaits Longhorns in Rose Bowl - Burnt Orange Nation",
+      "headline": "Crunching the Numbers on Wake Forest's offense: Texas Longhorns up against formidable foe in Rose Bowl - 247Sports",
       "summary": "",
-      "source": "Burnt Orange Nation",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb1FqYnUwa2VnNExYY0ZSMkNPamRVMWlVMTdFNHNJcVc1TTI3TXhlSjl2Tm5jbHdsaFBvM3J1SzcxWVlMeVlsY2pFNHdleWJERGhDZkpCNnVzRndPdVdNcXBiYktGTUFJUk9Tbk83YmRJMEE2VmgyaWVtSDZNcy1vVmUySGRSOWhnSFdWa0Y1dXdJMTdYMWNlX0ZDaERLUzUxMDNRdFYtSlN1LXRuOEVlLVQ3c19Fdw?oc=5"
+      "source": "247Sports",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRnU5dGlTNW9LdlEwMHJVZXFfUjVPem1NZFdySWhmVTJOS0lFUWJJOEo4dXVuVWx2d0NqZG50UnVoRF9jNmFJakd2OUpSUU8xQXZCR2hoa0ttTnNLZUQtcFlZSVdud0tnMlhrY2JRYjRZU3g0bzY5c1ZpdFFhM3psdWtoVUd3TXRwZncxMnEzVjBHQU9KenZCd1VmNjAxMHdPY2NxUkVFVldCXzNGcUNfVHJvRGlDajktRDJDR3VSR1VOVWc4cTdVbkh2LU55b0NqT3NfWlFlb0czSXo5TEpIZE5KUEtTZU1DWVhz?oc=5"
     }
   }
 }
