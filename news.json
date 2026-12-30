@@ -1,29 +1,36 @@
 {
-  "updated": "2026-12-29T19:16:54",
+  "updated": "2026-12-30T23:05:52",
   "tech": [
     {
       "tag": "AI",
-      "title": "PlayStation has been training AI on your personal data for months",
-      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December…",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the…",
       "source": "",
-      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
     },
     {
       "tag": "AI",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over…",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius,…",
       "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
     },
     {
       "tag": "AI",
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data…",
+      "title": "The year AI hacked it all",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or…",
       "source": "",
-      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
     }
   ],
   "economy": [
+    {
+      "tag": "Economy",
+      "title": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
+      "summary": "2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections.",
+      "source": "",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices"
+    },
     {
       "tag": "Economy",
       "title": "Brookings Institution's David Wessel shares predictions for the U.S. economy in 2027",
@@ -37,76 +44,69 @@
       "summary": "2026 was a year of low unemployment and high inflation. How did the U.S. economy stack up?",
       "source": "",
       "link": "https://www.npr.org/2026/12/28/nx-s1-6088814/a-look-at-the-u-s-economy-in-2026"
-    },
-    {
-      "tag": "Economy",
-      "title": "The price of oil and gas saw wild fluctuations in 2026",
-      "summary": "The price of oil was one of the biggest stories of the year when gas prices shot up after the U.S. and Israel attacked Iran. We recap the consequences of this in 2026, both political and economic.",
-      "source": "",
-      "link": "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026"
     }
   ],
   "science": [
     {
       "tag": "Science",
-      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
-      "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+      "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+      "summary": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be…",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
     },
     {
       "tag": "Science",
-      "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
-      "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
+      "title": "Life on Mars could be hiding just millimeters beneath the surface",
+      "summary": "",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
     },
     {
       "tag": "Science",
-      "title": "A bizarre contagious cancer is spreading from fish to fish",
-      "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.",
+      "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+      "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
       "source": "",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
+      "link": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm"
     }
   ],
   "politics": {
     "national": [
       {
         "tag": "National",
-        "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
-        "summary": "Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon weigh in on the election of Scott Colom, the state's first Black U.S. senator in nearly 150 years. Originally broadcast Nov. 2026.",
+        "title": "New Mexico lawmakers call for legal changes after probe into Epstein's Zorro Ranch",
+        "summary": "A report by the New Mexico legislature on failures to prevent abuse at Jeffrey Epstein's Zorro Ranch calls for legal changes to help victims seek justice and names ex-officials with ties to Epstein.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race"
+        "link": "https://www.npr.org/2026/12/30/nx-s1-6096173/new-mexico-lawmakers-call-for-legal-changes-after-probe-into-epsteins-zorro-ranch"
       },
       {
         "tag": "National",
-        "title": "Rep. Nicole Malliotakis, R-N.Y, discusses her support of the U.S. strikes on Cuba",
-        "summary": "NPR's A Martinez talks to Republican Congresswoman Nicole Malliotakis of New York about her support for U.S. strikes on Cuba.",
+        "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+        "summary": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/29/nx-s1-6094079/rep-nicole-malliotakis-r-n-y-discusses-her-support-of-the-u-s-strikes-on-cuba"
+        "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
       },
       {
         "tag": "National",
-        "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
-        "summary": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
+        "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+        "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+        "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "These 6 Republicans could shape Texas politics in 2027 - Houston Chronicle",
+        "title": "Democrats' promises to get tough on data centers face a big test in booming Texas - PBS",
         "summary": "",
-        "source": "Houston Chronicle",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSGIzUUNySnM5YXhTOWFOY0pIQlFVeGRVN0JyR0kxU3FDTUEydXRmbnZLejlHSVVINTJCTFVicWhRbXJwMkhuWW5qRHRrT1BqU2dkOXI4dkFCTTg4NjlQUk1MT09zWkdnQVZhZ1NnN3JKRFRxNTFuRUpxam9yUzdYcFRPSG9Rakh2M0kzbXhlbF83cmt0dGJwNGFxb3BXUUc0SU9QN3FGZEJaVGFUQXcxQnZOZw?oc=5"
+        "source": "PBS",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTFNXWjc1blJxSXhxR2lPZXI4RUpOQUJhMWF5bEJaVzZMdlBlLTFjVVVoLVRVT0o2ZWpxbmVrY0JtY3Z1eDYtX0M0OENuX2dpSnN5b1M1dURwd1FyaXFSX2lESU1JYWZLQ25lVk8zNm1EOGVlNmNoaVRoSWg4X2IwWWVHbkJiU0ZKS2NXbnJsd3FDZ3h5OVY0RllrbFdNaFRDMTZrQk56OEhpd0xEQzRZSFBSeWxWQS11TXc?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "Texas data centers are set to receive billions in tax breaks. Some lawmakers want to change that. - Houston Public Media",
+        "title": "The Blue Wave That Upended Texas Politics - Texas Scorecard",
         "summary": "",
-        "source": "Houston Public Media",
-        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVThPTzZhY1F5TWk0ak5YMXU2ZDFpNVV1TFZVSUlvSUtib2xETHlNS2laMU5oWUJGRFJ4bW9WWVI3RU9mcUxBcUd2d1VhMXlIOTF2SEhBcDhUU3J1R09lcWh3UUNVc2k4M1Q4T0J1elZPM1R4MGFkUjFsdzNTdzhPZTdYU2J5Z0JwOUhXN0NXeUVlaEs3YklKdUpUODlzdmJSVnpaWm9GU2VtUmowMGEtOTREZW9MNHk1am94Z0ZzWktvS1RYQkZqbnFOcTAtRHpHY2JMU3dvczhJYWNxcGhrTW9VNWgzOS0wMkwwX1Jta3RVWVBvemVRbURIT0dCR01jc2fSAYoCQVVfeXFMUGN0U3pNZzBNb05xWF9udURfQ0RlTU85MlZUeXlmNzJ0bVpEMVY5UEU1RFpHZmo3U192TUxFY3N2dmdHYkpCVWZKNGlDc0FsVWU2OXh2QTBlWWkxT2VMSVFNanFEQ2pPdVRGcTB5X2RiTXVWU1p1ZUtTTFZoR0tyMVF0aHgxMUg5SDFxR2UyV0QxckFrVDF6NUNMX2YwWWd1NU9GOG1xZ2x3VFN4R3gtS3hWY29KcFN0U21GaTNyUWpMeFp5NGphdE41Q3hudzVoUlBGbUFVVmxmNnZxaXhfa0FZdGx1VnhZWXZXdk1XX3diUlNJWDBaWGZRTWhZaEtGeWdEdzRZczdKM0E?oc=5"
+        "source": "Texas Scorecard",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSm01OF9VQkp3OFpxSmtWRko2RFNMTUNHYUxrY1R6WHdtWm5Pb0ROd0tMZDFWRllfVmtjVU9id3dnS1hsV2tXWHl6T0kwUU5PQkdYem9SRW95aVhUY3RXSnBsZ29YSjNjV0NZcXlHOXF3N2hjbksyM3JON3ZJZUFyTzcxTkNlbC0xUXd0Qw?oc=5"
       }
     ]
   },
@@ -135,38 +135,38 @@
       },
       {
         "tag": "Tracking",
-        "title": "US Lawmakers Urge Action Against Anti-Indian Hate - South Asian Herald",
-        "summary": "",
-        "source": "South Asian Herald",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWEFoOHVxTXdZdElfeWhiTXh5aWJVVE1nOXc3M1lTZFpOYUFyYm1Ib01wdzhMcXNURk9JbTBhcExfdTgwUlhvaEtlcE1ZWDRWR2RDT1RNaUw0VzYzOFBsZkEyMGFNRXJzMk5FX19IRUM5R2hrWWVEUFdDUnRBbWFsZUpfSFhLZw?oc=5"
-      },
-      {
-        "tag": "Tracking",
         "title": "Anti-Indian Hate Abroad: Safety of Indians in the West - New India Abroad",
         "summary": "",
         "source": "New India Abroad",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbVM2eER6N3g0cG8wb2NZazdHUXZJMkRpbjBBSzBBbHVzd09qVzk3cGdWbHFWa2pYcUtEQ1MxZ3I2UGVQdDRQRmhGZkRzdnBZRUxHMFRmN1E1dnNBZ1ZGSnVEZUxLS01pWkU1elpyNi1XRXV0Y3JWdW14a3lTcGJ3M0lSeS1YMkRrNUE2N1hLMl9VOVIwTkhRN1Rhc1kzOWxsRjJGMGNlQVBrRzVFN0tUUDUwNW1FdDVfdVdvUGNn?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTA3aDc5QzNzbzFWUldKV210dEc5UGZXLUpnbUlrOG0zZE9VMDVTRzRqNW1xTUFsbW5YZmVGcTd4aEdwVXl5R2VYcEQ5MHR4VkhhZURTRXN6UGxmaldkM3NqTXYxMXJPd18wazRNUGlZUjdxR2RIWVE4RGVpd2d3WnZKYVpmbnc3blhFb2ZvQS1zbVp1bTh1UTA5aFM2Y1NhR2Q4amFnUXRVbmtUWEJNSExqRWdmcWlPbjVKS1Fad2FfVkU?oc=5"
+      },
+      {
+        "tag": "Tracking",
+        "title": "Anti-Indian Hate in US: Why South Asians Fear Growing Hostility - India Weekly",
+        "summary": "",
+        "source": "India Weekly",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOem5kUF9CM2NfdkFRWlNWX2t5eUkyZmdLRS1KTXE0NVpScG52ZDlLXzVCSDk3WmhYYUpkcFl3d1pHRWJ4VU5TYWdKSTdVODBLZHgzMlBNQUcwZG51TkVuV0dJMmJHNkVOMm4zeWZLMWtPckZtWHJ4Sm8tNElNeFl5Yw?oc=5"
       }
     ]
   },
   "sports": {
     "mavericks": {
-      "headline": "Mavericks Would Refuse To Trade Cooper Flagg For Lakers’ Luka Doncic - Yahoo Sports",
+      "headline": "Cooper Flagg Injury Update After Leaving Late in Mavericks' Win Over Miami Heat - Sports Illustrated",
       "summary": "",
-      "source": "Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM1RTakI5VzFndW01M3lrRVgxNlY1NkVmVHRZTjlKWjZNNUlUZVJDQTR3YVZYWlBKMF9qWTJmTmNMRGtzNkFEZ0liTWJZYkk2QkpNaUxIRk5Md25ONEU2SkVIazFRc09HOEJIbFkzbjkwM1FQV0NiTHBFMHdvbmJvWEQxaVVlQzhxY2tTX2syOExEdw?oc=5"
+      "source": "Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPend6THE5dF9rcFBrTDl1dVRxTGMycTl4b3Z5b2tvUXo4V2FsXzk0Nnl3ZlBsZ3gwQ3ZRM3dtQVU5ZXBMZUp4ME4wM3A4UUV4aDRHZGxVcnQ3TTFNZTBGVUVlVFBkcG5TTWVvN1hUXzgzWVVlYXJzeWZnRi1FcVVHbWlvNzJlemUzNDVwQ0lBcXRHYkJsWjBhMDB4YVVtMmhTdlRaZ0pCZDF0YmZZczRCZ2NzRXpBZmtkWHhzaUl3?oc=5"
     },
     "cowboys": {
-      "headline": "Jerry Jones: 'There will be some changes made' with Cowboys after 2026 season - Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "headline": "Dallas Cowboys star fined $100,000 for not complying with NFL media policy - Fort Worth Star-Telegram",
       "summary": "",
-      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXI5Uy0zYkhOX0QxYzZ5WUgzaURwS2djMGJ2bThNX0xnMTBxR25hNHRxX1hoUU1hX1NTa0ZfMERrT2hCN3hrcDlZMjhpMFM0YUNuQU5fNzdVTDNTaWgxcFNRdE9vOHNFNjd4aUFPQVFqY25KaGQzU1hQSmZJNlZjdGlrenJKekJRVlVYbngySlhIZVRhX1k5MWFkcEctRFVraEhubzJlWHAzWDRES0E?oc=5"
+      "source": "Fort Worth Star-Telegram",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdXNoNXd2dXhodF9KaU9IVVd4VmptVHJ3cHJVM2dQeWU0NndrcFBjNWdtVTJ3R2hMWjFud3k1N2RxeUpxMDZlNFlwUkY4VGVtUGpaQzhRTWdJSVg2RG1kZG91NlJVSmtSTjlXNnAzbElseXUwdHdjRWlJanNMZmRiOVgxSQ?oc=5"
     },
     "longhorns": {
-      "headline": "Crunching the Numbers on Wake Forest's offense: Texas Longhorns up against formidable foe in Rose Bowl - 247Sports",
+      "headline": "Longhorns Daily News: Texas’ Arch Manning could match Colt McCoy milestone in Rose Bowl - Burnt Orange Nation",
       "summary": "",
-      "source": "247Sports",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRnU5dGlTNW9LdlEwMHJVZXFfUjVPem1NZFdySWhmVTJOS0lFUWJJOEo4dXVuVWx2d0NqZG50UnVoRF9jNmFJakd2OUpSUU8xQXZCR2hoa0ttTnNLZUQtcFlZSVdud0tnMlhrY2JRYjRZU3g0bzY5c1ZpdFFhM3psdWtoVUd3TXRwZncxMnEzVjBHQU9KenZCd1VmNjAxMHdPY2NxUkVFVldCXzNGcUNfVHJvRGlDajktRDJDR3VSR1VOVWc4cTdVbkh2LU55b0NqT3NfWlFlb0czSXo5TEpIZE5KUEtTZU1DWVhz?oc=5"
+      "source": "Burnt Orange Nation",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa0VBd2UzR05kU0l3NFdBY3djemdEaDBPalpGT0RydnRmd20yVVdtWWlwUlVwd2RpT3JTSG1KTzlvdGthN1B2RlE1QVd3Yy11NjJfcExITEpYQ1NOdW1WczR5R2c1N3Y1dWVIeUVFZ3YwcFotQVd6bmRoYWJ5SDNlUS05b1QyV2pHNEl5V3A3YXZPYjVMMDlQMWFxSEw2RHJk?oc=5"
     }
   }
 }
