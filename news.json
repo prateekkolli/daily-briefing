@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-30T23:05:52",
+  "updated": "2026-12-31T19:08:14",
   "tech": [
+    {
+      "tag": "AI",
+      "title": "2026’s biggest power play",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans…",
+      "source": "",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+    },
     {
       "tag": "AI",
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -14,13 +21,6 @@
       "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius,…",
       "source": "",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
-    },
-    {
-      "tag": "AI",
-      "title": "The year AI hacked it all",
-      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or…",
-      "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
     }
   ],
   "economy": [
@@ -73,10 +73,10 @@
     "national": [
       {
         "tag": "National",
-        "title": "New Mexico lawmakers call for legal changes after probe into Epstein's Zorro Ranch",
-        "summary": "A report by the New Mexico legislature on failures to prevent abuse at Jeffrey Epstein's Zorro Ranch calls for legal changes to help victims seek justice and names ex-officials with ties to Epstein.",
+        "title": "2026 was the year that AI became impossible to ignore",
+        "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/30/nx-s1-6096173/new-mexico-lawmakers-call-for-legal-changes-after-probe-into-epsteins-zorro-ranch"
+        "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai"
       },
       {
         "tag": "National",
@@ -87,26 +87,26 @@
       },
       {
         "tag": "National",
-        "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-        "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+        "title": "With few federal or state rules on kratom, counties make their own",
+        "summary": "Several counties in New York have passed or are considering banning the sale of the highly addictive drug kratom. The federal government and the state both have restrictions on some — but not all — forms of the drug.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
+        "link": "https://www.npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own"
       }
     ],
     "texas": [
+      {
+        "tag": "Texas",
+        "title": "Texas Standard for Dec. 31, 2026: The year in review - Texas Standard",
+        "summary": "",
+        "source": "Texas Standard",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWVpMTHVOc2xSOVhvYVdWZE1zY0RuSDVyb2MyRVNubDFJVTNxLWt2NXFEMGtHMWFHTWEyWUZWSFRPVXE0ZHdIcW1hY2lZYmZBX1lHSHNycW9LaTZaMHhqR1VhSFZCaDhNVjNwbklIOGlMaDJjNGpxSkpSSHRSZnhPTQ?oc=5"
+      },
       {
         "tag": "Texas",
         "title": "Democrats' promises to get tough on data centers face a big test in booming Texas - PBS",
         "summary": "",
         "source": "PBS",
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTFNXWjc1blJxSXhxR2lPZXI4RUpOQUJhMWF5bEJaVzZMdlBlLTFjVVVoLVRVT0o2ZWpxbmVrY0JtY3Z1eDYtX0M0OENuX2dpSnN5b1M1dURwd1FyaXFSX2lESU1JYWZLQ25lVk8zNm1EOGVlNmNoaVRoSWg4X2IwWWVHbkJiU0ZKS2NXbnJsd3FDZ3h5OVY0RllrbFdNaFRDMTZrQk56OEhpd0xEQzRZSFBSeWxWQS11TXc?oc=5"
-      },
-      {
-        "tag": "Texas",
-        "title": "The Blue Wave That Upended Texas Politics - Texas Scorecard",
-        "summary": "",
-        "source": "Texas Scorecard",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSm01OF9VQkp3OFpxSmtWRko2RFNMTUNHYUxrY1R6WHdtWm5Pb0ROd0tMZDFWRllfVmtjVU9id3dnS1hsV2tXWHl6T0kwUU5PQkdYem9SRW95aVhUY3RXSnBsZ29YSjNjV0NZcXlHOXF3N2hjbksyM3JON3ZJZUFyTzcxTkNlbC0xUXd0Qw?oc=5"
       }
     ]
   },
@@ -135,10 +135,10 @@
       },
       {
         "tag": "Tracking",
-        "title": "Anti-Indian Hate Abroad: Safety of Indians in the West - New India Abroad",
+        "title": "Exclusive: Hate crimes jump in multiple categories in 2026 - Axios",
         "summary": "",
-        "source": "New India Abroad",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTA3aDc5QzNzbzFWUldKV210dEc5UGZXLUpnbUlrOG0zZE9VMDVTRzRqNW1xTUFsbW5YZmVGcTd4aEdwVXl5R2VYcEQ5MHR4VkhhZURTRXN6UGxmaldkM3NqTXYxMXJPd18wazRNUGlZUjdxR2RIWVE4RGVpd2d3WnZKYVpmbnc3blhFb2ZvQS1zbVp1bTh1UTA5aFM2Y1NhR2Q4amFnUXRVbmtUWEJNSExqRWdmcWlPbjVKS1Fad2FfVkU?oc=5"
+        "source": "Axios",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsT1V5d2hEVEpieU9pQ0N6N0syRTBXeXZoOEZMdDdCN1c3RWhieTJUZWRYOUNVSUlUclg4c2VOLUpIUnYzOVNaNm1EVUtCT3U0OHZacXNYQUU4STZQS1RBV0xjNnk0cUxHU0l4VHNITmVod2s?oc=5"
       },
       {
         "tag": "Tracking",
@@ -151,22 +151,22 @@
   },
   "sports": {
     "mavericks": {
-      "headline": "Cooper Flagg Injury Update After Leaving Late in Mavericks' Win Over Miami Heat - Sports Illustrated",
+      "headline": "Mavericks Mock Trade Lands Devin Booker In 12-Player Deal - Dallas Hoops Journal",
       "summary": "",
-      "source": "Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPend6THE5dF9rcFBrTDl1dVRxTGMycTl4b3Z5b2tvUXo4V2FsXzk0Nnl3ZlBsZ3gwQ3ZRM3dtQVU5ZXBMZUp4ME4wM3A4UUV4aDRHZGxVcnQ3TTFNZTBGVUVlVFBkcG5TTWVvN1hUXzgzWVVlYXJzeWZnRi1FcVVHbWlvNzJlemUzNDVwQ0lBcXRHYkJsWjBhMDB4YVVtMmhTdlRaZ0pCZDF0YmZZczRCZ2NzRXpBZmtkWHhzaUl3?oc=5"
+      "source": "Dallas Hoops Journal",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONmhubm16Y3U3eFBxZnZsbTlRcmRVNUJxUC16eWY5WF9FMXZzRVNObEFKdENWRlM2dHJqaHN3dGotUmh4bERMUnVkRXc4ZHRvbXRrVEoyblh6UmZqQ2dCenozWU5aTW5DdmI3OWZBWmo2MWxqR2N4WEJoV095dzNyTWwyemFWZml0V01TLWVCWkYzMlJLVzd4U2R5SHg?oc=5"
     },
     "cowboys": {
-      "headline": "Dallas Cowboys star fined $100,000 for not complying with NFL media policy - Fort Worth Star-Telegram",
+      "headline": "Cowboys' Cooper Beebe humbled by first Pro Bowl honor - Dallas Cowboys | Official Site of the Dallas Cowboys",
       "summary": "",
-      "source": "Fort Worth Star-Telegram",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdXNoNXd2dXhodF9KaU9IVVd4VmptVHJ3cHJVM2dQeWU0NndrcFBjNWdtVTJ3R2hMWjFud3k1N2RxeUpxMDZlNFlwUkY4VGVtUGpaQzhRTWdJSVg2RG1kZG91NlJVSmtSTjlXNnAzbElseXUwdHdjRWlJanNMZmRiOVgxSQ?oc=5"
+      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaW9QTVZ0ZjN4amVZdmc1WnVZaFVzTHNBZTY1dWpqQlhEOWNQaUE5S2RvQ2p5dDhnVVBHNXhkU2dEQ3pLWUl6dllNWFJNdWEweTRRaWdNLV9VX2RkQVVwNHQ3UUJIamR0cGlZbDVScV9fc0dtQW81YnRoZWI4SmpCbXl0aGY3TlJZMUNxcGVybEc?oc=5"
     },
     "longhorns": {
-      "headline": "Longhorns Daily News: Texas’ Arch Manning could match Colt McCoy milestone in Rose Bowl - Burnt Orange Nation",
+      "headline": "Rose Bowl Expert Picks: Longhorns Wire staff predict Texas-Wake Forest - Yahoo Sports",
       "summary": "",
-      "source": "Burnt Orange Nation",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa0VBd2UzR05kU0l3NFdBY3djemdEaDBPalpGT0RydnRmd20yVVdtWWlwUlVwd2RpT3JTSG1KTzlvdGthN1B2RlE1QVd3Yy11NjJfcExITEpYQ1NOdW1WczR5R2c1N3Y1dWVIeUVFZ3YwcFotQVd6bmRoYWJ5SDNlUS05b1QyV2pHNEl5V3A3YXZPYjVMMDlQMWFxSEw2RHJk?oc=5"
+      "source": "Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWkMtdlRROXVkVHZVN2dSbENfWGZjOWdTQV9kdl9XNlFDRDc1RldVYUozYXhlRkhGTkVlUFk2cXZ6RnRHSHA0Vkd4dE03bF8tMVF4eXZLUVlEVWxVZGdRb3ExOWV0UlR4bmxaazFfU2VkWmtCOFo0VDNmWUtxeS1lNDIyY3Q4VXBJQVhjVlF5RHQzTl9RSGQ4V3lWdUdrZ0U?oc=5"
     }
   }
 }
