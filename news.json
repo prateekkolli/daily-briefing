@@ -1,29 +1,36 @@
 {
-  "updated": "2026-12-31T19:08:14",
+  "updated": "2027-01-01T19:08:46",
   "tech": [
+    {
+      "tag": "AI",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and…",
+      "source": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    },
+    {
+      "tag": "AI",
+      "title": "Meet the new tech laws of 2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model…",
+      "source": "",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+    },
     {
       "tag": "AI",
       "title": "2026’s biggest power play",
       "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans…",
       "source": "",
       "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
-    },
-    {
-      "tag": "AI",
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the…",
-      "source": "",
-      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
-    },
-    {
-      "tag": "AI",
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius,…",
-      "source": "",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
     }
   ],
   "economy": [
+    {
+      "tag": "Economy",
+      "title": "Stocks had a volatile ride in 2026. Will things change in the new year?",
+      "summary": "Stocks eked out modest gains for 2026, but it was a volatile -- and difficult -- year amid fears about AI, the Iran war with Iran and the Federal Reserve's rate hikes. So what's in store for 2027?",
+      "source": "",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6095477/stocks-had-a-volatile-ride-in-2026-will-things-change-in-the-new-year"
+    },
     {
       "tag": "Economy",
       "title": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
@@ -37,13 +44,6 @@
       "summary": "NPR's A Martinez speaks with David Wessel of the Brookings Institution about his predictions for the health of the economy in 2027.",
       "source": "",
       "link": "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027"
-    },
-    {
-      "tag": "Economy",
-      "title": "A look at the U.S. economy in 2026",
-      "summary": "2026 was a year of low unemployment and high inflation. How did the U.S. economy stack up?",
-      "source": "",
-      "link": "https://www.npr.org/2026/12/28/nx-s1-6088814/a-look-at-the-u-s-economy-in-2026"
     }
   ],
   "science": [
@@ -73,40 +73,40 @@
     "national": [
       {
         "tag": "National",
-        "title": "2026 was the year that AI became impossible to ignore",
-        "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
+        "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
+        "summary": "President Donald Trump says EPA Administrator Lee Zeldin will also serve as acting U.S. ambassador to the United Nations, the latest example of a Trump cabinet member wearing multiple hats.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai"
+        "link": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n"
       },
       {
         "tag": "National",
-        "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-        "summary": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
+        "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+        "summary": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
+        "link": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
       },
       {
         "tag": "National",
-        "title": "With few federal or state rules on kratom, counties make their own",
-        "summary": "Several counties in New York have passed or are considering banning the sale of the highly addictive drug kratom. The federal government and the state both have restrictions on some — but not all — forms of the drug.",
+        "title": "Federal panel approves Trump's D.C. golf course plans and advances other pet projects",
+        "summary": "A Trump-friendly planning commission approved his D.C. golf course and advanced other projects in a rare New Year's Eve session. But some of the controversial projects are still blocked by a judge.",
         "source": "",
-        "link": "https://www.npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own"
+        "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval"
       }
     ],
     "texas": [
       {
         "tag": "Texas",
-        "title": "Texas Standard for Dec. 31, 2026: The year in review - Texas Standard",
+        "title": "How Texas’ biggest policy battles could change under Democratic leadership in 2027 - The Texas Tribune",
         "summary": "",
-        "source": "Texas Standard",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWVpMTHVOc2xSOVhvYVdWZE1zY0RuSDVyb2MyRVNubDFJVTNxLWt2NXFEMGtHMWFHTWEyWUZWSFRPVXE0ZHdIcW1hY2lZYmZBX1lHSHNycW9LaTZaMHhqR1VhSFZCaDhNVjNwbklIOGlMaDJjNGpxSkpSSHRSZnhPTQ?oc=5"
+        "source": "The Texas Tribune",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYTFuRm1VWHN3X21uODBSY1BQTk5aLVY3YVJZZ0JuREJ2TkFTWHcyWlZZMl9nazEtaVdadXBqanRPQUVOMmlQSFU3LTBUQUp4YUw4MC1naHFTckk4X0RJNW5qbDdaRU9oM1Q5YlFVQlJNbEtaNW1kNERNem04Mm1LempwQkQ0Y05jTUpBaXpRRklfLW5Ub09mMVFn?oc=5"
       },
       {
         "tag": "Texas",
-        "title": "Democrats' promises to get tough on data centers face a big test in booming Texas - PBS",
+        "title": "Key dates to watch in Texas politics for 2027 - San Antonio Report",
         "summary": "",
-        "source": "PBS",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTFNXWjc1blJxSXhxR2lPZXI4RUpOQUJhMWF5bEJaVzZMdlBlLTFjVVVoLVRVT0o2ZWpxbmVrY0JtY3Z1eDYtX0M0OENuX2dpSnN5b1M1dURwd1FyaXFSX2lESU1JYWZLQ25lVk8zNm1EOGVlNmNoaVRoSWg4X2IwWWVHbkJiU0ZKS2NXbnJsd3FDZ3h5OVY0RllrbFdNaFRDMTZrQk56OEhpd0xEQzRZSFBSeWxWQS11TXc?oc=5"
+        "source": "San Antonio Report",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOW0wN3lkMHhhTnhGNHVBYVI3Vkh3ZnVINDZGVnF1eS1RZzlmWGgwRkpDRjI5NTdoN0pSMTh6X042VnhmeXhhY182WVdPbDlZTEFBSXFsazlQYWNWYXlQNm5MRjYxUHdhUDRvZDZoZ21Nc1ozWUltdUtYeEpMMU1mZw?oc=5"
       }
     ]
   },
@@ -135,38 +135,38 @@
       },
       {
         "tag": "Tracking",
-        "title": "Exclusive: Hate crimes jump in multiple categories in 2026 - Axios",
+        "title": "Anti-Indian Hate Abroad: Safety of Indians in the West - New India Abroad",
         "summary": "",
-        "source": "Axios",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsT1V5d2hEVEpieU9pQ0N6N0syRTBXeXZoOEZMdDdCN1c3RWhieTJUZWRYOUNVSUlUclg4c2VOLUpIUnYzOVNaNm1EVUtCT3U0OHZacXNYQUU4STZQS1RBV0xjNnk0cUxHU0l4VHNITmVod2s?oc=5"
+        "source": "New India Abroad",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTA3aDc5QzNzbzFWUldKV210dEc5UGZXLUpnbUlrOG0zZE9VMDVTRzRqNW1xTUFsbW5YZmVGcTd4aEdwVXl5R2VYcEQ5MHR4VkhhZURTRXN6UGxmaldkM3NqTXYxMXJPd18wazRNUGlZUjdxR2RIWVE4RGVpd2d3WnZKYVpmbnc3blhFb2ZvQS1zbVp1bTh1UTA5aFM2Y1NhR2Q4amFnUXRVbmtUWEJNSExqRWdmcWlPbjVKS1Fad2FfVkU?oc=5"
       },
       {
         "tag": "Tracking",
-        "title": "Anti-Indian Hate in US: Why South Asians Fear Growing Hostility - India Weekly",
+        "title": "NAPA flags 27% rise in anti-Sikh hate crimes in US | Hindustan Times - Hindustan Times",
         "summary": "",
-        "source": "India Weekly",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOem5kUF9CM2NfdkFRWlNWX2t5eUkyZmdLRS1KTXE0NVpScG52ZDlLXzVCSDk3WmhYYUpkcFl3d1pHRWJ4VU5TYWdKSTdVODBLZHgzMlBNQUcwZG51TkVuV0dJMmJHNkVOMm4zeWZLMWtPckZtWHJ4Sm8tNElNeFl5Yw?oc=5"
+        "source": "Hindustan Times",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNemVDOG53bDRmeXhnR2Fyd05pbGhJWkowenJLN2ZLX18wcEh2TjJpMUt6RzJNVEdPUWlsUGdxcE45c3pqclN3OEFFZGZmMVBhM2Yta3BXSGhFUU5pS3htYTcwTU5ZNXJ6QUZWc0dlOHFPVnJ5aUN1VmVNTjZxV2RZdnVpU3FPTGo5MDVvNFh6eFR2OFlUNmxyZExWdlJEbjVia3ZLRmh0dENEcnBXWTdkdVd6d0RSUXBLMW1UWkRFWE14d9IBxwFBVV95cUxNMHM5N2c3dlRNc1ZlY3ItSDR1d1E0WFRLcW1ESDd3Wm1tUW0wTVoydTFvMzF3MTNGaUJEbmZtMGF2cG1zMURYMmFxd2ptLWdxLWhnMHkwZmU5MDQ3Wl9iZFVTa20za2hXRHhKYkduN1JTbFFrUWFfR3R6NGIwYWxyWXZUamNwWFlvMU5RUTJoNlZWcURJTE1UQ2Y3cnJib3lKa2VkRXpvenJXaGZEUzAtN3ZsRVYtQ1BLZ01fNlEyYzJhd05RallN?oc=5"
       }
     ]
   },
   "sports": {
     "mavericks": {
-      "headline": "Mavericks Mock Trade Lands Devin Booker In 12-Player Deal - Dallas Hoops Journal",
+      "headline": "Mavericks-Rockets preview: Flagg avoided major injury in scary collision | Dallas Mavericks - NBA.com",
       "summary": "",
-      "source": "Dallas Hoops Journal",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONmhubm16Y3U3eFBxZnZsbTlRcmRVNUJxUC16eWY5WF9FMXZzRVNObEFKdENWRlM2dHJqaHN3dGotUmh4bERMUnVkRXc4ZHRvbXRrVEoyblh6UmZqQ2dCenozWU5aTW5DdmI3OWZBWmo2MWxqR2N4WEJoV095dzNyTWwyemFWZml0V01TLWVCWkYzMlJLVzd4U2R5SHg?oc=5"
+      "source": "NBA.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONlZMNkNhZzNaR3IwbVZfVG5tQW9YVi1sUDd2WGhNTVdjNUZxM19fclJWUWkwQ3NLV25YSDAtX2lSYUg0MHNsdG50ZzJpZXBWWkpxOTFxV2lZbDIxMEdZaVczZVdGREtrd0xqa19MZE1HOFRZUTFFMzJaN0QxUjlOWmpDTVNaTmlrTE5UN1BPMTJ0NUNiSFdZcEZUbW9Jai1BN0lN?oc=5"
     },
     "cowboys": {
-      "headline": "Cowboys' Cooper Beebe humbled by first Pro Bowl honor - Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "headline": "Derrick Ansley to join Auburn coaching staff, will finish 2026 season with Cowboys - Dallas Cowboys | Official Site of the Dallas Cowboys",
       "summary": "",
       "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaW9QTVZ0ZjN4amVZdmc1WnVZaFVzTHNBZTY1dWpqQlhEOWNQaUE5S2RvQ2p5dDhnVVBHNXhkU2dEQ3pLWUl6dllNWFJNdWEweTRRaWdNLV9VX2RkQVVwNHQ3UUJIamR0cGlZbDVScV9fc0dtQW81YnRoZWI4SmpCbXl0aGY3TlJZMUNxcGVybEc?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMVBob3F6ZlY5Uy1KWS1FaDNGQkJnX05JbVY0VEJDUUhFMkZQR0hPZVZzQ2tpemdzOEhtbGRmVnJZVWYxbWNMQ2NjVFBQbEU3TjlMVnltVFpwVTBjYVV5UUxRZXZFWWpCVjN1Z0VkR041Wkw2Z2FDXzAxVm9tZjlvblAxY1lYWGdHM0JQS1FOZmVpaHc3bG4yS0xjb1l4cl95dUNUTE5rd29neG9WcUcydk1yVFRXeTg?oc=5"
     },
     "longhorns": {
-      "headline": "Rose Bowl Expert Picks: Longhorns Wire staff predict Texas-Wake Forest - Yahoo Sports",
+      "headline": "Texas Longhorns' final injury report ahead of second-round CFP game vs. Wake Forest - Hook'em Headlines",
       "summary": "",
-      "source": "Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWkMtdlRROXVkVHZVN2dSbENfWGZjOWdTQV9kdl9XNlFDRDc1RldVYUozYXhlRkhGTkVlUFk2cXZ6RnRHSHA0Vkd4dE03bF8tMVF4eXZLUVlEVWxVZGdRb3ExOWV0UlR4bmxaazFfU2VkWmtCOFo0VDNmWUtxeS1lNDIyY3Q4VXBJQVhjVlF5RHQzTl9RSGQ4V3lWdUdrZ0U?oc=5"
+      "source": "Hook'em Headlines",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOHVqelBnbmtzNHU2WE1NSFQzeXBXNFQwY1MzNXlwd2ZuQnNBanhWX2lqOXpadWRyUkVOWFpKV1VwRnBXTTBLTzl0d0NTRHJqVjJHdUh0Y0FsQ1JpRTA5MWJDNjZLLU1KMndxZWo1ZVc2UFhaNjZxVXJnQXdUb1A0M2ktUlNVaUs0aUNDYXhrcXF0aG9Cdk9tX1BmTjh4T0hVNThtQkhBNHlpdXJkWGc?oc=5"
     }
   }
 }
